@@ -1,4 +1,4 @@
-# EODHD symbol lists (US and LSE, active and delisted) and a counts-only survivorship probe. Names only; no prices.
+# EODHD symbol lists (US and LSE, active and delisted) and a counts-only survivorship probe. Names only; no prices. Needs secret EODHD_API_KEY.
 name: security-master
 
 on:
