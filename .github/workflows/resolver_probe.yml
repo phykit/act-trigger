@@ -1,0 +1,45 @@
+# Entity resolver, counts-only probe (scripts/resolver.py). Fetches GLEIF records only; no prices, no returns.
+name: resolver-probe
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [resolver-probe]
+    paths:
+      - "scripts/resolver.py"
+      - ".github/workflows/resolver_probe.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pandas numpy scipy requests lxml
+      - name: Self-test (synthetic, no network)
+        run: RULINGS_SELFTEST=1 RULINGS_SCRATCH=/tmp/rs python scripts/resolver.py
+      - name: Probe
+        env:
+          RESOLVER_MAX_SECONDS: "17000"
+        run: |
+          mkdir -p data/resolver
+          set -o pipefail
+          python scripts/resolver.py probe 2>&1 | tee data/resolver/probe.log
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/resolver/ 2>/dev/null || exit 0
+          git commit -m "Resolver probe $(date -u +%FT%H:%MZ) [skip ci]" || exit 0
+          ok=0; for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; sleep 10; done; [ "$ok" = 1 ] || { echo "push failed after retries"; exit 1; }
