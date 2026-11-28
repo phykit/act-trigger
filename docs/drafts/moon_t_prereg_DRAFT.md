@@ -4,7 +4,7 @@ Status: draft of 28 November 2026 for operator review. It is not a specification
 
 ## Question
 
-When the party to an appellate or PTAB decision is a subsidiary of a listed company, and the parent's share price makes a large idiosyncratic move over the two days the decision is published, does the move continue over the following five trading days by enough to pay for trading it?
+When the party to a Supreme Court, Federal Circuit or ITC Section 337 merits decision is a listed company or a subsidiary of one, and that company's share price makes a large idiosyncratic move over the two days the decision is published, does the move continue over the following five trading days by enough to pay for trading it? (Pooled scope adopted by the operator on 28 November 2026: neither the appellate pool, about 1,860 matched sides, nor the ITC pool, 1,067 matched party-events of which 859 on US lines, reaches the required count alone.)
 
 ## What the analyst has seen (disclosure)
 
@@ -19,6 +19,7 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
 
 1. Rulings: the Earth v2 universe (`data/appeals/universe.csv`): Supreme Court October Terms 2005 to 2024 from SCDB, and Federal Circuit precedential opinions 1 April 2013 to 30 June 2025 from GovInfo.
 2. PTAB final written decisions are deferred with Tide (operator decision, 28 November 2026: the USPTO key moves to a later phase). Moon-T v1 covers the Supreme Court and the Federal Circuit only; PTAB would enter only as a separately frozen Moon-T v2.
+2a. **ITC Section 337 (pooled, operator decision of 28 November 2026).** Merits events from the USITC Investigations Database System bulk file: the ALJ's initial determination on violation and the Commission's final determination (Violation or No Violation), with complainants and respondents still in the investigation on the event date (`data/itc/`). Day 0 is the date of the determination. The end of the 60-day Presidential review is reported as a variant and never decides. An initial and a final determination in the same investigation are separate events but share one bootstrap cluster (rule 14).
 3. Holdout: decisions dated 1 January 2023 onwards. They are reported separately and never pooled with the primary sample.
 
 ## Parent events (the resolver)
@@ -30,7 +31,7 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
    - **C, AI resolution.** Two independent AI coders, blind to prices, each citing a source document dated before day 0; accepted only if both name the same listed parent.
 5. Where tiers disagree, the highest tier wins (A, then B1, then B2, then C), and the disagreement is counted.
 6. **Calibration events.** Any (ticker, day 0) that appears among Moon run 4's 37 events or Earth v2's reacting events (either arm) is a calibration event. Calibration events are reported but excluded from every confirmatory statistic.
-7. **Security master and prices.** EDGAR's current company list plus EODHD's active and delisted US lists, matched on normalised name and listing dates; daily prices from EODHD. A parent listed only outside the US is out of scope.
+7. **Security master and prices.** EDGAR's current company list plus EODHD's active and delisted US lists, matched on normalised name and listing dates; daily prices from EODHD. A company or parent listed only outside the US is out of scope; US OTC and ADR lines are in scope, subject to the cost gate.
 8. One event per (ticker, day 0); the overlap rule of Tide item 5 applies.
 
 ## Definitions
@@ -43,14 +44,14 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
 
 ## Statistics and decision rule
 
-14. **Inference.** A bootstrap over events clustered by day 0 (all events sharing a date are drawn together), 10,000 draws, seed 20261128; one-sided p is the share of draws at or below zero. The Kolari and Pynnonen adjusted test is reported beside it.
+14. **Inference.** A bootstrap over events clustered by day 0 and, for ITC events, by investigation (all events sharing a date or an investigation are drawn together), 10,000 draws, seed 20261128; one-sided p is the share of draws at or below zero. The Kolari and Pynnonen adjusted test is reported beside it.
 15. **Family.** Moon-T and Tide v1's PTAB final-written-decision arm are one family. Holm at 5%: the smaller p is tested at 0.025, the larger at 0.05. If Moon-T is run before Tide, it is tested at 0.025 now, and Tide later at 0.025 unless Moon-T is not supported, in which case Tide is tested at 0.05.
 16a. **Delisted lines.** A party matched to a delisted EODHD line is used only if that line has a closing price on day 0 and on 260 trading days before it; otherwise the parent link (B1 or B2) applies. Counts of each case are reported.
 16. **Required events.** n* = ((1.645 + 0.842) x D / delta)^2, where D is the reference dispersion (rule 13) and delta is the operator's minimum scaled effect worth trading. It is computed and recorded before any event return is read.
 17. **Support.** Mean SN above zero; Holm-adjusted p below 0.05; median SN above zero; mean SN after removing the largest 5% of events above zero; at least n* confirmatory reacting events with costs.
 18. **SUPPORT (GROSS ONLY)**, **Kill**, **Unscorable** (fewer than n* events) and **Inconclusive**: as Tide.
 19. **Holdout and forward.** A Support goes to paper trading only if the holdout's mean SN is also above zero. From the day this specification is frozen, the resolver runs inside Air, and every forward parent event is logged with its quoted spread and borrow availability from an Interactive Brokers paper account.
-20. **Variants reported, never deciding.** Long-only; raw (unscaled) mean N; by tier (A, B1, B2, C); by court; calibration events alone; GLEIF links without start dates; bootstrap clustered by parent firm; at most five events per parent.
+20. **Variants reported, never deciding.** By forum (Supreme Court, Federal Circuit, ITC initial determination, ITC final determination); ITC Presidential-review end; directly listed parties versus parent-resolved parties; long-only; raw (unscaled) mean N; by tier (A, B1, B2, C); by court; calibration events alone; GLEIF links without start dates; bootstrap clustered by parent firm; at most five events per parent.
 
 ## Known limitations (stated before the run)
 
