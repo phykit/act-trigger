@@ -4,7 +4,7 @@ Status: draft of 28 November 2026 for operator review. It is not a specification
 
 ## Question
 
-When the party to a Supreme Court, Federal Circuit or ITC Section 337 merits decision is a listed company or a subsidiary of one, and that company's share price makes a large idiosyncratic move over the two days the decision is published, does the move continue over the following five trading days by enough to pay for trading it? (Pooled scope adopted by the operator on 28 November 2026: neither the appellate pool, about 1,860 matched sides, nor the ITC pool, 1,067 matched party-events of which 859 on US lines, reaches the required count alone.)
+When the party to a Supreme Court, Federal Circuit or ITC Section 337 merits decision is a listed company or a subsidiary of one, and that company's share price makes a large idiosyncratic move over the two days the decision is published, does the move continue over the following five trading days by enough to pay for trading it? (Pooled scope adopted by the operator on 28 November 2026. Correction of the same evening: the 1,335 Earth v2 matches are calibration under rule 6, so the eligible pool is about 530 new appellate links plus 859 ITC party-events on US lines, about 1,390; PTAB parent-resolved parties are added to close the gap, and the specification is frozen only when the eligible count supports n*.)
 
 ## What the analyst has seen (disclosure)
 
@@ -18,7 +18,7 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
 ## Universe
 
 1. Rulings: the Earth v2 universe (`data/appeals/universe.csv`): Supreme Court October Terms 2005 to 2024 from SCDB, and Federal Circuit precedential opinions 1 April 2013 to 30 June 2025 from GovInfo.
-2. PTAB final written decisions are deferred with Tide (operator decision, 28 November 2026: the USPTO key moves to a later phase). Moon-T v1 covers the Supreme Court and the Federal Circuit only; PTAB would enter only as a separately frozen Moon-T v2.
+2. PTAB final written decisions are added to the pooled scope (operator decision, 28 November 2026, after the eligible count was corrected to about 1,390 against about 2,500 required): parties resolved to a listed parent by a tier other than direct listing. Parties that are themselves listed were read by Tide v1, so their reacting events are calibration events under rule 6. The USPTO key is now required before freezing.
 2a. **ITC Section 337 (pooled, operator decision of 28 November 2026).** Merits events from the USITC Investigations Database System bulk file: the ALJ's initial determination on violation and the Commission's final determination (Violation or No Violation), with complainants and respondents still in the investigation on the event date (`data/itc/`). Day 0 is the date of the determination. The end of the 60-day Presidential review is reported as a variant and never decides. An initial and a final determination in the same investigation are separate events but share one bootstrap cluster (rule 14).
 3. Holdout: decisions dated 1 January 2023 onwards. They are reported separately and never pooled with the primary sample.
 
