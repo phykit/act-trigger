@@ -1,0 +1,1180 @@
+part,ruling,court,date,side,name,via,parent,ticker,note,valid
+acquirer,152,scotus,2008-01-15,respondent,"SCIENTIFIC-ATLANTA, INC., ET AL",SFA,,,no owner,False
+acquirer,164,scotus,2008-03-03,petitioner,"WARNER-LAMBERT CO., LLC, et al.",WLA,Pfizer,PFE,ok,True
+acquirer,198,scotus,2008-06-16,respondent,"PICCADILLY CAFETERIAS, INC.",PICZQ,,,no item,False
+acquirer,381,scotus,2011-02-22,respondent,"WYETH LLC, FKA WYETH, INC., FKA WYETH LABORATORIES, et al.",WYE,,,no item,False
+acquirer,395,scotus,2011-03-22,petitioner,"MATRIXX INITIATIVES, INC., et al., PETITIONERS",MTXX,,,no item,False
+acquirer,486,scotus,2012-04-17,petitioner,"CARACO PHARMACEUTICAL LABORATORIES, LTD., et al., PETITIONERS",CPD,,,no item,False
+acquirer,504,scotus,2012-06-18,respondent,SMITHKLINE BEECHAM CORPORATION DBA GLAXOSMITHKLINE,SBH1,,,no item,False
+acquirer,629,scotus,2014-05-19,respondent,"METRO-GOLDWYN-MAYER, INC.",MGM_old,"Amazon.com, Inc.",AMZN,ok,True
+acquirer,727,scotus,2015-12-14,petitioner,"DIRECTV, INC.",DTV_old,TPG,TPG,ok,False
+acquirer,798,scotus,2017-03-22,respondent,"VARSITY BRANDS, INC.",VBR1,,,no owner,False
+acquirer,812,scotus,2017-02-22,petitioner,LIFE TECHNOLOGIES CORP.,LIFE2,Thermo Fisher Scientific Inc.,TMO,ok,True
+acquirer,909,scotus,2018-06-11,petitioner,"CHINA AGRITECH, INC.",CAGC,,,no item,False
+acquirer,979,scotus,2019-04-23,petitioner,EMULEX CORP.,ELX,,,no owner,False
+acquirer,1006,scotus,2020-04-20,petitioner,ATLANTIC RICHFIELD CO.,ARC_old,Marathon Petroleum,MPC,ok,True
+acquirer,1215,scotus,2023-06-01,respondent,SUPERVALU INC.,SVU,United Natural Foods,UNFI,ok,True
+acquirer,1249,scotus,2024-04-12,petitioner,MACQUARIE INFRASTRUCTURE CORP.,MIC_old,,,no owner,False
+acquirer,1318,scotus,2025-06-05,petitioner,BLOM BANK SAL,BMBZF,,,no item,False
+acquirer,1349,cafc,2013-04-16,petitioner,"Genentech, Inc.",DNA_old,Roche Group,RHHBF,ok,True
+acquirer,1372,cafc,2013-05-10,petitioner,"Genentech, Inc.",DNA_old,Roche Group,RHHBF,ok,True
+acquirer,1392,cafc,2013-06-18,respondent,"Caraco Pharmaceutical Laboratories, Ltd.",CPD,,,no item,False
+acquirer,1425,cafc,2013-08-07,respondent,"Motorola Mobility, Inc.",MMI_old,,,no item,False
+acquirer,1427,cafc,2013-08-09,respondent,Chrysler Group LLC,C_old,,,no item,False
+acquirer,1427,cafc,2013-08-09,respondent,Chrysler LLC,C_old,Stellantis North America,C,ok (wikidata ticker),True
+acquirer,1443,cafc,2013-08-30,respondent,"OptionsXpress Holdings, Inc.",OXPS,,,no item,False
+acquirer,1443,cafc,2013-08-30,respondent,"SunGard Data Systems, Inc.",SDS1,,,no item,False
+acquirer,1443,cafc,2013-08-30,respondent,"TradeStation Group, Inc.",TRAD_old,,,no owner,False
+acquirer,1448,cafc,2013-09-06,respondent,H.J. Heinz Company,HNZ,,,no owner,False
+acquirer,1465,cafc,2013-10-02,respondent,"Sun Microsystems, Inc.",JAVA_old,Oracle Corporation,ORCL,ok,True
+acquirer,1465,cafc,2013-10-02,respondent,"Sybase, Inc.",SY2,SAP,SAP,ok,True
+acquirer,1466,cafc,2013-10-03,respondent,"Motorola Mobility, LLC",MMI_old,,,no item,False
+acquirer,1467,cafc,2013-10-03,petitioner,"Motorola Mobility, LLC",MMI_old,,,no item,False
+acquirer,1500,cafc,2013-12-16,petitioner,"Motorola Mobility, LLC",MMI_old,,,no item,False
+acquirer,1562,cafc,2014-04-07,petitioner,"International Securities Exchange, LLC",ISE,"Nasdaq, Inc.",NDAQ,ok,True
+acquirer,1563,cafc,2014-04-07,respondent,Transit LLC,TRGP1,,,no owner,False
+acquirer,1567,cafc,2014-04-11,petitioner,"Genentech, Inc.",DNA_old,Roche Group,RHHBF,ok,True
+acquirer,1573,cafc,2014-04-22,respondent,"Genentech, Inc.",DNA_old,Roche Group,RHHBF,ok,True
+acquirer,1579,cafc,2014-04-25,respondent,"Motorola Mobility, Inc.",MMI_old,,,no item,False
+acquirer,1590,cafc,2014-05-09,petitioner,"Pioneer Hi-Bred International, Inc.",PHB1,,,no owner,False
+acquirer,1600,cafc,2014-06-03,petitioner,"Evergreen Solar, Inc.",ESLRQ,,,no owner,False
+acquirer,1605,cafc,2014-06-04,respondent,"General Cigar Co., Inc.",MPPA,,,no owner,False
+acquirer,1610,cafc,2014-06-10,petitioner,"Hi-Tech Pharmacal Co., Inc.",HITK,,,no item,False
+acquirer,1618,cafc,2014-06-19,respondent,"Motorola Mobility, LLC",MMI_old,,,no item,False
+acquirer,1624,cafc,2014-06-24,respondent,"Ticketmaster, LLC",TMCS,Live Nation Entertainment,LYV,ok,True
+acquirer,1624,cafc,2014-06-24,respondent,"US Airways, Inc.",LCC,US Airways Group,LCC,ok,False
+acquirer,1634,cafc,2014-07-11,respondent,"Buy.com, Inc.",BUYX,,,no owner,False
+acquirer,1645,cafc,2014-07-25,petitioner,"Lawson Software, Inc.",LWSN,,,no item,False
+acquirer,1652,cafc,2014-08-06,respondent,"Mallinckrodt, Inc.",MKG,,,no owner,False
+acquirer,1666,cafc,2014-09-10,petitioner,"Michaels Stores, Inc.",MIK_old,The Michaels Companies,MIK,ok,True
+acquirer,1691,cafc,2014-11-06,respondent,"Atheros Communications, Inc.",ATHR_old,,,no item,False
+acquirer,1697,cafc,2014-11-20,respondent,"Versata, Inc.",VATA,,,no owner,False
+acquirer,1704,cafc,2014-12-04,petitioner,"Dell, Inc.",DELL_old,,,no owner,False
+acquirer,1704,cafc,2014-12-04,petitioner,"Gateway, Inc.",GTW,,,no owner,False
+acquirer,1707,cafc,2014-12-05,respondent,"Motorola Mobility, Inc.",MMI_old,,,no item,False
+acquirer,1714,cafc,2014-12-15,petitioner,"Applied Biosystems, LLC",ABI_old1,Thermo Fisher Scientific Inc.,TMO,ok,True
+acquirer,1769,cafc,2015-03-20,respondent,"Hi-Tech Pharmacal Co., Inc.",HITK,,,no item,False
+acquirer,1771,cafc,2015-03-23,respondent,Cadence Pharmaceuticals Inc.,CADX,,,no item,False
+acquirer,1773,cafc,2015-03-26,respondent,"Cadence Pharmaceuticals, Inc.",CADX,,,no item,False
+acquirer,1777,cafc,2015-04-03,respondent,"Tibco Software, Inc.",TIBX,,,no item,False
+acquirer,1781,cafc,2015-04-09,respondent,"Inspire Pharmaceuticals, Inc.",ISPH,,,no item,False
+acquirer,1797,cafc,2015-05-06,respondent,Motorola Mobility LLC,MMI_old,,,no item,False
+acquirer,1831,cafc,2015-06-18,petitioner,"Lawson Software, Inc.",LWSN,,,no item,False
+acquirer,1836,cafc,2015-06-23,respondent,"Active Network, Inc.",ACTV_old1,,,owner not US-listed,False
+acquirer,1848,cafc,2015-07-06,respondent,"Capital One, National Association",HIB,,,no item,False
+acquirer,1863,cafc,2015-08-04,petitioner,"Hi-Tech Pharmacal Co., Inc.",HITK,,,no item,False
+acquirer,1865,cafc,2015-08-07,respondent,"Covidien, Inc.",COV,Medtronic (Ireland),MDT,ok,True
+acquirer,1881,cafc,2015-08-28,petitioner,NOVA Chemicals Inc. (Delaware),NCX,,,no owner,False
+acquirer,1888,cafc,2015-09-08,respondent,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,1925,cafc,2015-11-12,petitioner,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,1925,cafc,2015-11-12,respondent,"Cubist Pharmaceuticals, Inc.",CBST,,,no owner,False
+acquirer,1947,cafc,2015-12-28,petitioner,Walgreen Co.,WAG,,,no owner,False
+acquirer,1963,cafc,2016-01-22,petitioner,Wyeth Holdings Corporation,WYE,,,no item,False
+acquirer,1976,cafc,2016-02-10,respondent,Compaq Computer Corp.,CPQ,HP,HPQ,ok,True
+acquirer,1991,cafc,2016-02-29,petitioner,"Zulily, Inc.",ZU,,,no owner,False
+acquirer,2009,cafc,2016-03-15,petitioner,Dell Inc.,DELL_old,,,no owner,False
+acquirer,2019,cafc,2016-03-31,respondent,Chrysler Group LLC,C_old,,,no item,False
+acquirer,2035,cafc,2016-04-19,petitioner,"Coleman Company, Inc.",CLN,Newell Brands,NWL,ok,True
+acquirer,2057,cafc,2016-05-26,respondent,Dell Inc.,DELL_old,,,no owner,False
+acquirer,2057,cafc,2016-05-26,respondent,Motorola Mobility LLC,MMI_old,,,no item,False
+acquirer,2059,cafc,2016-05-31,respondent,"Ruckus Wireless, Inc.",RKUS,CommScope,COMM,ok,True
+acquirer,2077,cafc,2016-07-11,respondent,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2078,cafc,2016-07-11,respondent,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2094,cafc,2016-08-05,respondent,"Pulse Electronics, Inc.",PULS1,Oaktree Capital Management,OAK-A,ok (wikidata ticker),False
+acquirer,2098,cafc,2016-08-10,respondent,Motorola Mobility LLC,MMI_old,,,no item,False
+acquirer,2126,cafc,2016-09-23,respondent,"DIRECTV, LLC",DTV_old,TPG,TPG,ok,False
+acquirer,2158,cafc,2016-11-29,petitioner,"OpenTable, Inc.",OPEN_old,Booking Holdings,BKNG,ok,True
+acquirer,2158,cafc,2016-11-29,respondent,"Orbitz, LLC",ORBZ,Expedia Group,EXPE,ok,True
+acquirer,2158,cafc,2016-11-29,respondent,"Ticketmaster, LLC",TMCS,Live Nation Entertainment,LYV,ok,True
+acquirer,2183,cafc,2017-01-12,petitioner,APP Pharmaceuticals LLC,APPX_old,,,no item,False
+acquirer,2194,cafc,2017-02-13,respondent,"Lexmark International, Inc.",LXK,,,no item,False
+acquirer,2208,cafc,2017-03-07,respondent,"Capital One, National Association",HIB,,,no item,False
+acquirer,2225,cafc,2017-04-04,respondent,"SI International (TOPCO), Inc.",SINT1,,,no item,False
+acquirer,2227,cafc,2017-04-04,respondent,Noven Pharmaceuticals Inc.,NOVN1,,,no owner,False
+acquirer,2253,cafc,2017-05-11,petitioner,NOVA Chemicals Inc. (Delaware),NCX,,,no owner,False
+acquirer,2263,cafc,2017-05-26,petitioner,"Pulse Electronics, Inc.",PULS1,Oaktree Capital Management,OAK-A,ok (wikidata ticker),False
+acquirer,2268,cafc,2017-06-05,petitioner,"Checkpoint Systems, Inc.",CKP,,,no owner,False
+acquirer,2271,cafc,2017-06-07,respondent,"Playboy Enterprises, Inc.",PLA_old,,,no item,False
+acquirer,2295,cafc,2017-07-17,petitioner,"Millennium Pharmaceuticals, Inc.",MLNM,,,no owner,False
+acquirer,2295,cafc,2017-07-17,respondent,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2296,cafc,2017-07-17,petitioner,"Millennium Pharmaceuticals, Inc.",MLNM,,,no owner,False
+acquirer,2297,cafc,2017-07-17,petitioner,"Millennium Pharmaceuticals, Inc.",MLNM,,,no owner,False
+acquirer,2298,cafc,2017-07-17,petitioner,"Millennium Pharmaceuticals, Inc.",MLNM,,,no owner,False
+acquirer,2299,cafc,2017-07-17,petitioner,"Millennium Pharmaceuticals, Inc.",MLNM,,,no owner,False
+acquirer,2300,cafc,2017-07-17,petitioner,"Millennium Pharmaceuticals, Inc.",MLNM,,,no owner,False
+acquirer,2301,cafc,2017-07-17,petitioner,"Millennium Pharmaceuticals, Inc.",MLNM,,,no owner,False
+acquirer,2301,cafc,2017-07-17,respondent,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2302,cafc,2017-07-17,petitioner,"Millennium Pharmaceuticals, Inc.",MLNM,,,no owner,False
+acquirer,2319,cafc,2017-08-10,respondent,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2339,cafc,2017-09-13,petitioner,Motorola Mobility LLC,MMI_old,,,no item,False
+acquirer,2346,cafc,2017-09-26,petitioner,"Smith International, Inc.",SII_old,,,no owner,False
+acquirer,2356,cafc,2017-10-26,respondent,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2364,cafc,2017-11-13,petitioner,"Applied Biosystems, LLC",ABI_old1,Thermo Fisher Scientific Inc.,TMO,ok,True
+acquirer,2379,cafc,2017-12-19,respondent,"Tumi, Inc.",TUMI,,,no owner,False
+acquirer,2391,cafc,2018-01-10,petitioner,"Blue Coat Systems, Inc.",BCSI,NortonLifeLock,NLOK,ok,True
+acquirer,2392,cafc,2018-01-11,respondent,Motorola Mobility LLC,MMI_old,,,no item,False
+acquirer,2396,cafc,2018-01-22,petitioner,Trina Solar (U.S.) Inc.,TSL_old,,,no item,False
+acquirer,2400,cafc,2018-01-24,respondent,Arthrocare Corp.,ARTC_old,,,no owner,False
+acquirer,2407,cafc,2018-02-06,respondent,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2418,cafc,2018-02-20,respondent,Motorola Mobility LLC,MMI_old,,,no item,False
+acquirer,2430,cafc,2018-03-19,petitioner,Dell Inc.,DELL_old,,,no owner,False
+acquirer,2485,cafc,2018-06-04,petitioner,Washington Mutual Inc.,WAMUQ,,,no owner,False
+acquirer,2501,cafc,2018-06-28,respondent,Impax Laboratories Inc.,IPXL,,,no owner,False
+acquirer,2515,cafc,2018-07-20,respondent,"AOL, Inc.",AOL,Q96314827,BSP,ok (wikidata ticker),False
+acquirer,2515,cafc,2018-07-20,respondent,"Yahoo!, Inc.",YHOO,Verizon Communications Inc.,VZ,ok,True
+acquirer,2522,cafc,2018-07-27,respondent,"Scientific-Atlanta, Inc.",SFA,,,no owner,False
+acquirer,2522,cafc,2018-07-27,respondent,Time Warner Cable Inc.,TWC,Charter Communications,CHTR,ok,True
+acquirer,2522,cafc,2018-07-27,respondent,"Time Warner Cable, LLC",TWC,Charter Communications,CHTR,ok,True
+acquirer,2603,cafc,2018-12-12,respondent,Yingli Green Energy Holding Company Limited,YGE,,,no item,False
+acquirer,2632,cafc,2019-02-19,petitioner,"ADC Telecommunications, Inc.",ADCT_old,,,no owner,False
+acquirer,2640,cafc,2019-03-08,petitioner,"Level 3 Communications, LLC",LVLT,,,no owner,False
+acquirer,2641,cafc,2019-03-12,petitioner,Yingli Green Energy Holding Company Limited,YGE,,,no item,False
+acquirer,2643,cafc,2019-03-14,respondent,Forest Laboratories Holdings Ltd.,FRX_old,,,no item,False
+acquirer,2643,cafc,2019-03-14,respondent,"Forest Laboratories, LLC",FRX_old,AbbVie,ABBV,ok,True
+acquirer,2649,cafc,2019-03-28,respondent,"Depomed, Inc.",DEPO,,,no owner,False
+acquirer,2650,cafc,2019-03-28,respondent,Mallinckrodt LLC,MKG,,,no owner,False
+acquirer,2661,cafc,2019-04-18,respondent,"TradeStation Group, Inc.",TRAD_old,,,no owner,False
+acquirer,2668,cafc,2019-04-30,respondent,"TradeStation Group, Inc.",TRAD_old,,,no owner,False
+acquirer,2673,cafc,2019-05-03,respondent,Mallinckrodt LLC,MKG,,,no owner,False
+acquirer,2684,cafc,2019-05-15,respondent,Pozen Inc.,POZN,,,no owner,False
+acquirer,2684,cafc,2019-05-15,respondent,"Pozen, Inc.",POZN,,,no owner,False
+acquirer,2687,cafc,2019-05-22,respondent,ARRIS International plc,ARRS,,,no item,False
+acquirer,2737,cafc,2019-08-09,petitioner,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2743,cafc,2019-08-15,respondent,"Orexigen Therapeutics, Inc.",OREX,,,no owner,False
+acquirer,2746,cafc,2019-08-21,respondent,Arthrocare Corp.,ARTC_old,,,no owner,False
+acquirer,2753,cafc,2019-09-10,petitioner,"Capital One, National Association",HIB,,,no item,False
+acquirer,2768,cafc,2019-10-04,petitioner,"OSI Pharmaceuticals, LLC",OSIP,,,no owner,False
+acquirer,2779,cafc,2019-10-31,respondent,Arthrocare Corp.,ARTC_old,,,no owner,False
+acquirer,2791,cafc,2019-11-15,petitioner,Koninklijke KPN N.V.,KPN,,,no item,False
+acquirer,2795,cafc,2019-11-22,respondent,"Cox Communications, Inc.",COX,Charter Communications,CHTR,ok,True
+acquirer,2805,cafc,2019-12-16,petitioner,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2810,cafc,2019-12-27,petitioner,"Pernix Therapeutics, LLC",PTX,,,no owner,False
+acquirer,2816,cafc,2020-01-09,petitioner,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2817,cafc,2020-01-10,petitioner,"Genentech, Inc.",DNA_old,Roche Group,RHHBF,ok,True
+acquirer,2817,cafc,2020-01-10,respondent,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,2843,cafc,2020-03-02,petitioner,ARRIS International plc,ARRS,,,no item,False
+acquirer,2865,cafc,2020-04-08,respondent,"Valeant Pharmaceuticals International, Inc.",VRX,,,no owner,False
+acquirer,2865,cafc,2020-04-08,respondent,"Salix Pharmaceuticals, Inc.",SLXP,,,no owner,False
+acquirer,2865,cafc,2020-04-08,respondent,Wyeth LLC,WYE,Pfizer,PFE,ok,True
+acquirer,2869,cafc,2020-04-08,petitioner,"Nicor, Inc.",GAS1,,,no owner,False
+acquirer,2922,cafc,2020-06-24,respondent,Yingli Green Energy Holding Company Limited,YGE,,,no item,False
+acquirer,2926,cafc,2020-06-26,petitioner,"B/E Aerospace, Inc.",BEAV,,,no owner,False
+acquirer,2932,cafc,2020-07-06,petitioner,"Genentech, Inc.",DNA_old,Roche Group,RHHBF,ok,True
+acquirer,2938,cafc,2020-07-15,respondent,AK Steel Corp.,AKS,,,no owner,False
+acquirer,2950,cafc,2020-07-31,respondent,"Cavium, LLC",CAVM,,,no owner,False
+acquirer,2950,cafc,2020-07-31,respondent,"Dell, Inc.",DELL_old,,,no owner,False
+acquirer,2976,cafc,2020-08-27,respondent,"Genentech, Inc.",DNA_old,Roche Group,RHHBF,ok,True
+acquirer,2976,cafc,2020-08-27,petitioner,Baxalta Inc.,BXLT,,,no owner,False
+acquirer,2985,cafc,2020-09-03,respondent,Trina Solar (U.S.) Inc.,TSL_old,,,no item,False
+acquirer,2996,cafc,2020-10-13,respondent,Genzyme Corp.,GENZ_old,Sanofi,SNY,ok,True
+acquirer,2999,cafc,2020-10-15,petitioner,"St. Jude Medical, LLC",STJ,Abbott Laboratories,ABT,ok,True
+acquirer,3001,cafc,2020-10-23,respondent,"Sybase, Inc.",SY2,SAP,SAP,ok,True
+acquirer,3007,cafc,2020-11-10,petitioner,C R Bard Inc.,BCR,,,no item,False
+acquirer,3051,cafc,2021-03-01,petitioner,Baxalta Inc.,BXLT,,,no owner,False
+acquirer,3073,cafc,2021-04-06,petitioner,Wi-LAN Inc.,WILN,,,no item,False
+acquirer,3101,cafc,2021-06-03,respondent,"Dell, Inc.",DELL_old,,,no owner,False
+acquirer,3101,cafc,2021-06-03,respondent,"OfficeMax, Inc.",OMX,Office Depot,ODP,ok (wikidata ticker),True
+acquirer,3101,cafc,2021-06-03,respondent,"iMedia Brands, Inc.",EVLV_old,,,no item,False
+acquirer,3145,cafc,2021-08-25,petitioner,"DynCorp International, LLC",DCP_old,,,no item,False
+acquirer,3155,cafc,2021-09-01,respondent,"Hospira, Inc.",HSP,Pfizer,PFE,ok,True
+acquirer,3176,cafc,2021-11-03,petitioner,"Kent International, Inc.",KNTH,,,no owner,False
+acquirer,3212,cafc,2022-02-04,respondent,Wi-LAN Inc.,WILN,,,no item,False
+acquirer,3273,cafc,2022-05-27,respondent,Arthrocare Corp.,ARTC_old,,,no owner,False
+acquirer,3309,cafc,2022-08-26,respondent,"Varian Medical Systems, Inc.",VAR,,,no owner,False
+acquirer,3312,cafc,2022-08-29,respondent,"Varian Medical Systems, Inc.",VAR,,,no owner,False
+acquirer,3333,cafc,2022-11-01,petitioner,Finjan LLC,FNJN,,,no owner,False
+acquirer,3335,cafc,2022-11-04,respondent,Motorola Mobility LLC,MMI_old,,,no item,False
+acquirer,3335,cafc,2022-11-04,respondent,Blackboard Inc.,BBBB_old,,,owner not US-listed,False
+acquirer,3339,cafc,2022-11-15,petitioner,VLSI Technology LLC,VLSI,NXP Semiconductors,NXPI,ok,True
+acquirer,3358,cafc,2022-12-22,petitioner,"Genentech, Inc.",DNA_old,Roche Group,RHHBF,ok,True
+acquirer,3358,cafc,2022-12-22,petitioner,"InterMune, Inc.",ITMN,,,no owner,False
+acquirer,3371,cafc,2023-01-31,petitioner,"Oxford Health Plans (NJ), Inc.",OHP,,,no item,False
+acquirer,3373,cafc,2023-02-07,respondent,"Huttig Building Products, Inc.",HBP,,,no item,False
+acquirer,3410,cafc,2023-04-12,respondent,"Dell, Inc.",DELL_old,,,no owner,False
+acquirer,3410,cafc,2023-04-12,respondent,"Red Hat, Inc.",RHT,"International Business Machines Corporation (Armonk, NY)",IBM,ok,True
+acquirer,3433,cafc,2023-05-23,petitioner,"FMC Technologies, Inc.",FTI1,TechnipFMC,FTI,ok,True
+acquirer,3450,cafc,2023-07-05,respondent,Genus PLC,GGNS,,,no owner,False
+acquirer,3465,cafc,2023-08-11,respondent,"Alere, Inc.",ALR_old,,,no owner,False
+acquirer,3470,cafc,2023-09-01,respondent,"Dell, Inc.",DELL_old,,,no owner,False
+acquirer,3471,cafc,2023-09-07,respondent,"Cornerstone Building Brands, Inc.",CNR_old2,,,no item,False
+acquirer,3472,cafc,2023-09-11,respondent,"DivX, LLC",DIVX,,,no owner,False
+acquirer,3475,cafc,2023-09-20,respondent,"Genentech, Inc.",DNA_old,Roche Group,RHHBF,ok,True
+acquirer,3481,cafc,2023-10-13,petitioner,Finjan LLC,FNJN,,,no owner,False
+acquirer,3481,cafc,2023-10-13,respondent,"SonicWall, Inc.",SNWL,,,owner not US-listed,False
+acquirer,3485,cafc,2023-10-19,petitioner,Genus PLC,GGNS,,,no owner,False
+acquirer,3486,cafc,2023-10-25,respondent,"DivX, LLC",DIVX,,,no owner,False
+acquirer,3497,cafc,2023-12-04,respondent,VLSI Technology LLC,VLSI,NXP Semiconductors,NXPI,ok,True
+acquirer,3499,cafc,2023-12-07,petitioner,H. Lundbeck A/S,HLUKF,,,owner not US-listed,False
+acquirer,3528,cafc,2024-02-26,respondent,"Whole Foods Market, Inc.",WFM,"Amazon.com, Inc.",AMZN,ok,True
+acquirer,3540,cafc,2024-03-27,respondent,"TD Ameritrade, Inc.",AMTD_old,Toronto-Dominion Bank,TD,ok,True
+acquirer,3548,cafc,2024-04-11,petitioner,"Salix Pharmaceuticals, Inc.",SLXP,,,no owner,False
+acquirer,3548,cafc,2024-04-11,petitioner,"Salix Pharmaceuticals, Ltd.",SLXP,,,no owner,False
+acquirer,3561,cafc,2024-05-08,respondent,"Black & Decker (U.S.), Inc.",BDK,,,no item,False
+acquirer,3586,cafc,2024-06-25,respondent,Hikma Pharmaceuticals PLC,HIK,,,no item,False
+acquirer,3596,cafc,2024-07-26,respondent,Motorola Mobility LLC,MMI_old,,,no item,False
+acquirer,3628,cafc,2024-10-08,respondent,"Aetna, Inc.",AET,CVS Health,CVS,ok,True
+acquirer,3635,cafc,2024-10-24,petitioner,Motorola Mobility LLC,MMI_old,,,no item,False
+acquirer,3639,cafc,2024-12-04,respondent,JSR Corp.,JSCPF,,,no owner,False
+acquirer,3643,cafc,2024-12-09,petitioner,"DDR Holdings, LLC",DDR,,,no item,False
+acquirer,3691,cafc,2025-03-06,petitioner,"ImmunoGen, Inc.",IMGN,,,no owner,False
+acquirer,3702,cafc,2025-03-18,respondent,"DivX, LLC",DIVX,,,no owner,False
+acquirer,3708,cafc,2025-03-21,respondent,Abiomed Inc.,ABMD,Johnson & Johnson,JNJ,ok,True
+acquirer,3734,cafc,2025-05-07,respondent,"Concert Pharmaceuticals, Inc.",CNCE,,,no owner,False
+acquirer,3758,cafc,2025-06-16,respondent,"VIZIO, Inc.",VZIO,,,no owner,False
+overseas,42,scotus,2006-05-15,petitioner,S. D. WARREN COMPANY,"LEI, no parent, not US-listed",S. D. WARREN COMPANY,,no US line,False
+overseas,80,scotus,2007-01-09,respondent,"GENENTECH, INC., et al.","LEI, no parent, not US-listed","GENENTECH, INC.",,no US line,False
+overseas,120,scotus,2007-06-04,petitioner,"SAFECO INSURANCE COMPANY OF AMERICA, et al.",parent not US-listed,Liberty Mutual Holding Company Inc.,,no US line,False
+overseas,131,scotus,2007-06-18,petitioner,POWEREX CORP.,parent not US-listed,His Majesty the King in Right of the Province of British Columbia,,no US line,False
+overseas,131,scotus,2007-06-18,respondent,"RELIANT ENERGY SERVICES, INC., et al.","LEI, no parent, not US-listed","RELIANT ENERGY SERVICES, INC.",,no US line,False
+overseas,135,scotus,2007-06-21,petitioner,"TELLABS, INC., et al.","LEI, no parent, not US-listed","TELLABS, INC.",,no US line,False
+overseas,189,scotus,2008-06-09,petitioner,"QUANTA COMPUTER, INC., et al.","LEI, no parent, not US-listed","QUANTA COMPUTER, INC.",,no US line,False
+overseas,189,scotus,2008-06-09,respondent,"LG ELECTRONICS, INC.","LEI, no parent, not US-listed","LG ELECTRONICS, INC.",,no US line,False
+overseas,207,scotus,2008-06-25,petitioner,PLAINS COMMERCE BANK,parent not US-listed,"Plains Commerce Financial, Inc.",,no US line,False
+overseas,215,scotus,2008-11-12,respondent,"NATURAL RESOURCES DEFENSE COUNCIL, INC., et al.","LEI, no parent, not US-listed","NATURAL RESOURCES DEFENSE COUNCIL, INC.",,no US line,False
+overseas,302,scotus,2010-01-13,petitioner,"NRG POWER MARKETING, LLC, et al.","LEI, no parent, not US-listed","NRG POWER MARKETING, LLC",,no US line,False
+overseas,334,scotus,2010-05-24,respondent,RELIANCE STANDARD LIFE INSURANCE COMPANY,parent not US-listed,東京海上ホールディングス株式会社,,no US line,False
+overseas,380,scotus,2011-01-24,respondent,"NORTH AMERICAN STAINLESS, LP","LEI, no parent, not US-listed","NORTH AMERICAN STAINLESS, LP",,no US line,False
+overseas,394,scotus,2011-03-22,respondent,SAINT-GOBAIN PERFORMANCE PLASTICS CORPORATION,"LEI, no parent, not US-listed",SAINT-GOBAIN PERFORMANCE PLASTICS CORPORATION,,no US line,False
+overseas,426,scotus,2011-06-13,petitioner,"JANUS CAPITAL GROUP, INC., et al., PETITIONERS","LEI, no parent, not US-listed","JANUS CAPITAL GROUP, INC.",,no US line,False
+overseas,467,scotus,2012-02-22,petitioner,"PPL MONTANA, LLC, PETITIONER","LEI, no parent, not US-listed","PPL MONTANA, LLC, PETITIONER",,no US line,False
+overseas,474,scotus,2012-03-20,petitioner,"MAYO COLLABORATIVE SERVICES, DBA MAYO MEDICAL LABORATORIES, et al., PETITIONERS",parent not US-listed,Mayo Clinic,,no US line,False
+overseas,497,scotus,2012-05-24,respondent,"QUICKEN LOANS, INC.","LEI, no parent, not US-listed","QUICKEN LOANS, INC.",,no US line,False
+overseas,520,scotus,2013-01-08,respondent,"NATURAL RESOURCES DEFENSE COUNCIL, INC., et al.","LEI, no parent, not US-listed","NATURAL RESOURCES DEFENSE COUNCIL, INC.",,no US line,False
+overseas,526,scotus,2013-02-19,respondent,"PHOEBE PUTNEY HEALTH SYSTEM, INC., et al.","LEI, no parent, not US-listed","PHOEBE PUTNEY HEALTH SYSTEM, INC.",,no US line,False
+overseas,593,scotus,2013-12-10,petitioner,"SPRINT COMMUNICATIONS, INC.","LEI, no parent, not US-listed","SPRINT COMMUNICATIONS, INC.",,no US line,False
+overseas,612,scotus,2014-03-05,petitioner,BG GROUP PLC,"LEI, no parent, not US-listed",BG GROUP PLC,,no US line,False
+overseas,625,scotus,2014-04-29,respondent,"ICON HEALTH & FITNESS, INC.","LEI, no parent, not US-listed","ICON HEALTH & FITNESS, INC.",,no US line,False
+overseas,634,scotus,2014-06-02,petitioner,"LIMELIGHT NETWORKS, INC.","LEI, no parent, not US-listed","LIMELIGHT NETWORKS, INC.",,no US line,False
+overseas,665,scotus,2015-01-20,respondent,"SANDOZ, INC.","LEI, no parent, not US-listed","SANDOZ, INC.",,no US line,False
+overseas,674,scotus,2015-01-26,petitioner,"M&G POLYMERS USA, LLC","LEI, no parent, not US-listed","M&G POLYMERS USA, LLC",,no US line,False
+overseas,717,scotus,2015-05-04,respondent,BLUE HILLS BANK,"LEI, no parent, not US-listed",BLUE HILLS BANK,,no US line,False
+overseas,747,scotus,2016-03-01,respondent,LIBERTY MUTUAL INSURANCE COMPANY,parent not US-listed,Liberty Mutual Holding Company Inc.,,no US line,False
+overseas,836,scotus,2017-05-22,petitioner,TC HEARTLAND LLC,"LEI, no parent, not US-listed",TC HEARTLAND LLC,,no US line,False
+overseas,971,scotus,2019-06-24,petitioner,THE DUTRA GROUP,"LEI, no parent, not US-listed",THE DUTRA GROUP,,no US line,False
+overseas,1019,scotus,2020-06-01,respondent,OUTOKUMPU STAINLESS USA LLC,parent not US-listed,Outokumpu Oyj,OUTFF,figi hit,True
+overseas,1042,scotus,2020-07-09,respondent,"MAZARS USA, LLP","LEI, no parent, not US-listed","MAZARS USA, LLP",,no US line,False
+overseas,1081,scotus,2021-06-21,respondent,ARTHREX INC.,"LEI, no parent, not US-listed",ARTHREX INC.,,no US line,False
+overseas,1096,scotus,2021-06-29,respondent,HOLOGIC INC.,"LEI, no parent, not US-listed",HOLOGIC INC.,,no US line,False
+overseas,1172,scotus,2023-02-22,petitioner,HELIX ENERGY SOLUTIONS GROUP,"LEI, no parent, not US-listed",HELIX ENERGY SOLUTIONS GROUP,,no US line,False
+overseas,1249,scotus,2024-04-12,petitioner,MACQUARIE INFRASTRUCTURE CORP.,"LEI, no parent, not US-listed",MACQUARIE INFRASTRUCTURE CORP.,,no US line,False
+overseas,1249,scotus,2024-04-12,respondent,"MOAB PARTNERS, L.P.","LEI, no parent, not US-listed","MOAB PARTNERS, L.P.",,no US line,False
+overseas,1325,scotus,2025-01-17,petitioner,"TIKTOK, INC.","LEI, no parent, not US-listed","TIKTOK, INC.",,no US line,False
+overseas,1326,scotus,2025-01-15,petitioner,"ROYAL CANIN U.S.A., INC.",parent not US-listed,"MARS, INCORPORATED",,no US line,False
+overseas,1349,cafc,2013-04-16,petitioner,"Genentech, Inc.","LEI, no parent, not US-listed","Genentech, Inc.",,no US line,False
+overseas,1350,cafc,2013-04-16,petitioner,"LG Hausys America, Inc.","LEI, no parent, not US-listed","LG Hausys America, Inc.",,no US line,False
+overseas,1352,cafc,2013-04-16,respondent,"Bayer Healthcare Pharmaceuticals, Inc.",parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,1352,cafc,2013-04-16,petitioner,"Sandoz, Inc.","LEI, no parent, not US-listed","Sandoz, Inc.",,no US line,False
+overseas,1353,cafc,2013-04-16,respondent,"Bayer Healthcare Pharmaceuticals, Inc.",parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,1361,cafc,2013-05-01,petitioner,"Sandoz, Inc.","LEI, no parent, not US-listed","Sandoz, Inc.",,no US line,False
+overseas,1361,cafc,2013-05-01,respondent,"Allergan, Inc.",parent not US-listed,Allergan plc,,no US line,False
+overseas,1361,cafc,2013-05-01,petitioner,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,1371,cafc,2013-05-10,respondent,CLS Bank International,parent not US-listed,CLS UK INTERMEDIATE HOLDINGS LTD.,,no US line,False
+overseas,1372,cafc,2013-05-10,petitioner,"Genentech, Inc.","LEI, no parent, not US-listed","Genentech, Inc.",,no US line,False
+overseas,1373,cafc,2013-05-13,respondent,"Nintendo Co., Ltd.","LEI, no parent, not US-listed","Nintendo Co., Ltd.",NTDOF,figi hit,True
+overseas,1373,cafc,2013-05-13,respondent,Nintendo of America Inc.,"LEI, no parent, not US-listed",Nintendo of America Inc.,,no US line,False
+overseas,1374,cafc,2013-05-16,respondent,Koyo Corporation of U.S.A.,"LEI, no parent, not US-listed",Koyo Corporation of U.S.A.,,no US line,False
+overseas,1374,cafc,2013-05-16,respondent,SKF USA Inc.,"LEI, no parent, not US-listed",SKF USA Inc.,,no US line,False
+overseas,1374,cafc,2013-05-16,respondent,"Schaeffler Group USA, Inc.","LEI, no parent, not US-listed","Schaeffler Group USA, Inc.",,no US line,False
+overseas,1376,cafc,2013-05-20,petitioner,Aventis Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Aventis Pharmaceuticals Inc.,,no US line,False
+overseas,1379,cafc,2013-05-20,petitioner,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,1381,cafc,2013-05-21,respondent,Broetje Automation GMBH,parent not US-listed,Shanghai Electric Group Co.Ltd,SIELY,figi hit,True
+overseas,1384,cafc,2013-06-07,respondent,"LG Electronics, Inc.","LEI, no parent, not US-listed","LG Electronics, Inc.",,no US line,False
+overseas,1387,cafc,2013-06-10,respondent,Monsanto Technology LLC,parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,1389,cafc,2013-06-12,petitioner,"Forever 21, Inc.","LEI, no parent, not US-listed","Forever 21, Inc.",,no US line,False
+overseas,1391,cafc,2013-06-14,respondent,Pylon Manufacturing Corp.,"LEI, no parent, not US-listed",Pylon Manufacturing Corp.,,no US line,False
+overseas,1396,cafc,2013-06-24,petitioner,"AMS Associates, Inc.","LEI, no parent, not US-listed","AMS Associates, Inc.",,no US line,False
+overseas,1400,cafc,2013-07-01,petitioner,"Zip-O-Log Mills, Inc.","LEI, no parent, not US-listed","Zip-O-Log Mills, Inc.",,no US line,False
+overseas,1412,cafc,2013-07-22,petitioner,Novozymes A/S,"LEI, no parent, not US-listed",Novozymes A/S,,no US line,False
+overseas,1413,cafc,2013-07-25,petitioner,"La Crosse Technology, Ltd.","LEI, no parent, not US-listed","La Crosse Technology, Ltd.",,no US line,False
+overseas,1415,cafc,2013-07-26,petitioner,"Sandoz, Inc.","LEI, no parent, not US-listed","Sandoz, Inc.",,no US line,False
+overseas,1415,cafc,2013-07-26,petitioner,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,1415,cafc,2013-07-26,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,1419,cafc,2013-07-31,petitioner,"Plantronics, Inc.","LEI, no parent, not US-listed","Plantronics, Inc.",,no US line,False
+overseas,1424,cafc,2013-08-06,respondent,"Tetra Pak Cheese and Powder Systems, Inc.","LEI, no parent, not US-listed","Tetra Pak Cheese and Powder Systems, Inc.",,no US line,False
+overseas,1425,cafc,2013-08-07,respondent,"Motorola Mobility, Inc.","LEI, no parent, not US-listed","Motorola Mobility, Inc.",,no US line,False
+overseas,1434,cafc,2013-08-19,petitioner,"Ashley Furniture Industries, Inc.","LEI, no parent, not US-listed","Ashley Furniture Industries, Inc.",,no US line,False
+overseas,1439,cafc,2013-08-23,respondent,Histogen Inc.,"LEI, no parent, not US-listed",Histogen Inc.,,no US line,False
+overseas,1440,cafc,2013-08-23,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,1440,cafc,2013-08-23,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,1440,cafc,2013-08-23,respondent,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,1443,cafc,2013-08-30,petitioner,"Trading Technologies International, Inc.","LEI, no parent, not US-listed","Trading Technologies International, Inc.",,no US line,False
+overseas,1443,cafc,2013-08-30,respondent,"Stellar Trading Systems, Inc.","LEI, no parent, not US-listed","Stellar Trading Systems, Inc.",,no US line,False
+overseas,1443,cafc,2013-08-30,respondent,"Stellar Trading Systems, Ltd.","LEI, no parent, not US-listed","Stellar Trading Systems, Ltd.",,no US line,False
+overseas,1443,cafc,2013-08-30,respondent,"TradeStation Group, Inc.","LEI, no parent, not US-listed","TradeStation Group, Inc.",,no US line,False
+overseas,1443,cafc,2013-08-30,respondent,"TradeStation Securities, Inc.","LEI, no parent, not US-listed","TradeStation Securities, Inc.",,no US line,False
+overseas,1446,cafc,2013-09-05,petitioner,"Accenture Global Services, GmbH","LEI, no parent, not US-listed","Accenture Global Services, GmbH",,no US line,False
+overseas,1451,cafc,2013-09-11,respondent,Meijer Inc.,"LEI, no parent, not US-listed",Meijer Inc.,,no US line,False
+overseas,1451,cafc,2013-09-11,respondent,Sears Holdings Corporation,"LEI, no parent, not US-listed",Sears Holdings Corporation,,no US line,False
+overseas,1453,cafc,2013-09-13,petitioner,Rockies Express Pipeline LLC,"LEI, no parent, not US-listed",Rockies Express Pipeline LLC,,no US line,False
+overseas,1456,cafc,2013-09-24,respondent,State Farm Mutual Automobile Insurance Company,"LEI, no parent, not US-listed",State Farm Mutual Automobile Insurance Company,,no US line,False
+overseas,1466,cafc,2013-10-03,respondent,"Motorola Mobility, LLC","LEI, no parent, not US-listed","Motorola Mobility, LLC",,no US line,False
+overseas,1467,cafc,2013-10-03,petitioner,"Motorola Mobility, LLC","LEI, no parent, not US-listed","Motorola Mobility, LLC",,no US line,False
+overseas,1470,cafc,2013-10-10,respondent,"SeaChange International, Inc.","LEI, no parent, not US-listed","SeaChange International, Inc.",SEAC,figi hit,True
+overseas,1479,cafc,2013-10-29,respondent,"Spinal Kinetics, Inc.","LEI, no parent, not US-listed","Spinal Kinetics, Inc.",,no US line,False
+overseas,1482,cafc,2013-11-04,petitioner,Instacare Corp.,"LEI, no parent, not US-listed",Instacare Corp.,,no US line,False
+overseas,1484,cafc,2013-11-05,petitioner,"Wilton Industries, Inc.","LEI, no parent, not US-listed","Wilton Industries, Inc.",,no US line,False
+overseas,1486,cafc,2013-11-18,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,1486,cafc,2013-11-18,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,1486,cafc,2013-11-18,respondent,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,1493,cafc,2013-12-11,petitioner,"Tolmar, Inc.","LEI, no parent, not US-listed","Tolmar, Inc.",,no US line,False
+overseas,1498,cafc,2013-12-13,respondent,"AMS Associates, Inc.","LEI, no parent, not US-listed","AMS Associates, Inc.",,no US line,False
+overseas,1500,cafc,2013-12-16,petitioner,"Motorola Mobility, LLC","LEI, no parent, not US-listed","Motorola Mobility, LLC",,no US line,False
+overseas,1504,cafc,2013-12-30,respondent,"Allergan, Inc.",parent not US-listed,Allergan plc,,no US line,False
+overseas,1512,cafc,2014-01-15,petitioner,"Novartis Vaccines and Diagnostics, Inc.","LEI, no parent, not US-listed","Novartis Vaccines and Diagnostics, Inc.",,no US line,False
+overseas,1518,cafc,2014-02-03,petitioner,"Link Snacks, Inc.","LEI, no parent, not US-listed","Link Snacks, Inc.",,no US line,False
+overseas,1529,cafc,2014-02-19,respondent,Ring & Pinion Service Inc.,"LEI, no parent, not US-listed",Ring & Pinion Service Inc.,,no US line,False
+overseas,1530,cafc,2014-02-20,respondent,"Takeda Pharmaceuticals North America, Inc.",parent not US-listed,武田薬品工業株式会社,,no US line,False
+overseas,1532,cafc,2014-02-21,petitioner,"Universal Lighting Technologies, Inc.","LEI, no parent, not US-listed","Universal Lighting Technologies, Inc.",,no US line,False
+overseas,1536,cafc,2014-02-24,respondent,"Roamware, Inc.","LEI, no parent, not US-listed","Roamware, Inc.",,no US line,False
+overseas,1537,cafc,2014-02-24,petitioner,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,1537,cafc,2014-02-24,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,1541,cafc,2014-03-11,respondent,Novozymes A/S,"LEI, no parent, not US-listed",Novozymes A/S,,no US line,False
+overseas,1544,cafc,2014-03-14,petitioner,"Century Exploration New Orleans, LLC","LEI, no parent, not US-listed","Century Exploration New Orleans, LLC",,no US line,False
+overseas,1546,cafc,2014-03-18,respondent,"SSW Holding Company, Inc.","LEI, no parent, not US-listed","SSW Holding Company, Inc.",,no US line,False
+overseas,1553,cafc,2014-03-26,petitioner,"Stone Lion Capital Partners, L.P.","LEI, no parent, not US-listed","Stone Lion Capital Partners, L.P.",,no US line,False
+overseas,1553,cafc,2014-03-26,respondent,Lion Capital LLP,"LEI, no parent, not US-listed",Lion Capital LLP,,no US line,False
+overseas,1554,cafc,2014-03-28,respondent,"Shire Development, LLC",parent not US-listed,SHIRE PHARMACEUTICALS LLC,,no US line,False
+overseas,1554,cafc,2014-03-28,respondent,"Shire Pharmaceutical Development, Inc.","LEI, no parent, not US-listed","Shire Pharmaceutical Development, Inc.",,no US line,False
+overseas,1556,cafc,2014-03-31,petitioner,"Allergan, Inc.",parent not US-listed,Allergan plc,,no US line,False
+overseas,1556,cafc,2014-03-31,respondent,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,1557,cafc,2014-03-31,respondent,"Hilex Poly Co., LLC","LEI, no parent, not US-listed","Hilex Poly Co., LLC",,no US line,False
+overseas,1563,cafc,2014-04-07,respondent,"Country Motors, Inc.","LEI, no parent, not US-listed","Country Motors, Inc.",,no US line,False
+overseas,1563,cafc,2014-04-07,respondent,"Golden Motors, Inc.","LEI, no parent, not US-listed","Golden Motors, Inc.",,no US line,False
+overseas,1563,cafc,2014-04-07,respondent,"Waco Dodge Sales, Inc.","LEI, no parent, not US-listed","Waco Dodge Sales, Inc.",,no US line,False
+overseas,1567,cafc,2014-04-11,respondent,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,1567,cafc,2014-04-11,petitioner,"Genentech, Inc.","LEI, no parent, not US-listed","Genentech, Inc.",,no US line,False
+overseas,1567,cafc,2014-04-11,respondent,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,1567,cafc,2014-04-11,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,1569,cafc,2014-04-14,respondent,"International Custom Products, Inc.","LEI, no parent, not US-listed","International Custom Products, Inc.",,no US line,False
+overseas,1572,cafc,2014-04-21,petitioner,"Glenmark Pharmaceuticals Inc., USA",parent not US-listed,GLENMARK PHARMACEUTICALS LIMITED,,no US line,False
+overseas,1572,cafc,2014-04-21,respondent,Aventis Pharma S.A.,"LEI, no parent, not US-listed",Aventis Pharma S.A.,,no US line,False
+overseas,1573,cafc,2014-04-22,respondent,F. Hoffmann-La Roche Ltd.,"LEI, no parent, not US-listed",F. Hoffmann-La Roche Ltd.,,no US line,False
+overseas,1573,cafc,2014-04-22,respondent,"Genentech, Inc.","LEI, no parent, not US-listed","Genentech, Inc.",,no US line,False
+overseas,1574,cafc,2014-04-22,respondent,"Braintree Laboratories, Inc.",parent not US-listed,"SEBELA BT HOLDINGS, INC.",,no US line,False
+overseas,1579,cafc,2014-04-25,respondent,"Motorola Mobility, Inc.","LEI, no parent, not US-listed","Motorola Mobility, Inc.",,no US line,False
+overseas,1581,cafc,2014-05-01,petitioner,"GE Lighting Solutions, LLC","LEI, no parent, not US-listed","GE Lighting Solutions, LLC",,no US line,False
+overseas,1590,cafc,2014-05-09,respondent,Monsanto Technology LLC,parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,1606,cafc,2014-06-04,petitioner,"Collins Industries, Inc.","LEI, no parent, not US-listed","Collins Industries, Inc.",,no US line,False
+overseas,1610,cafc,2014-06-10,respondent,"Allergan, Inc.",parent not US-listed,Allergan plc,,no US line,False
+overseas,1610,cafc,2014-06-10,petitioner,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,1610,cafc,2014-06-10,petitioner,"Sandoz, Inc.","LEI, no parent, not US-listed","Sandoz, Inc.",,no US line,False
+overseas,1616,cafc,2014-06-13,respondent,Nintendo of America Inc.,"LEI, no parent, not US-listed",Nintendo of America Inc.,,no US line,False
+overseas,1618,cafc,2014-06-19,respondent,"Motorola Mobility, LLC","LEI, no parent, not US-listed","Motorola Mobility, LLC",,no US line,False
+overseas,1618,cafc,2014-06-19,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,1618,cafc,2014-06-19,respondent,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,1619,cafc,2014-06-20,respondent,Yahoo! Inc.,"LEI, no parent, not US-listed",Yahoo! Inc.,,no US line,False
+overseas,1621,cafc,2014-06-20,respondent,"Resco Products, Inc.","LEI, no parent, not US-listed","Resco Products, Inc.",,no US line,False
+overseas,1622,cafc,2014-06-23,petitioner,"Nordic Naturals, Inc.","LEI, no parent, not US-listed","Nordic Naturals, Inc.",,no US line,False
+overseas,1624,cafc,2014-06-24,respondent,"US Airways, Inc.","LEI, no parent, not US-listed","US Airways, Inc.",,no US line,False
+overseas,1632,cafc,2014-07-10,respondent,"Brooks Brothers Group, Inc.","LEI, no parent, not US-listed","Brooks Brothers Group, Inc.",,no US line,False
+overseas,1632,cafc,2014-07-10,respondent,"Brooks Brothers, Inc.","LEI, no parent, not US-listed","Brooks Brothers, Inc.",,no US line,False
+overseas,1632,cafc,2014-07-10,respondent,"Retail Brand Alliance, Inc.","LEI, no parent, not US-listed","Retail Brand Alliance, Inc.",,no US line,False
+overseas,1634,cafc,2014-07-11,respondent,"Electronics for Imaging, Inc.","LEI, no parent, not US-listed","Electronics for Imaging, Inc.",,no US line,False
+overseas,1634,cafc,2014-07-11,respondent,ASUS Computer International,"LEI, no parent, not US-listed",ASUS Computer International,,no US line,False
+overseas,1634,cafc,2014-07-11,respondent,"Micro Electronics, Inc.","LEI, no parent, not US-listed","Micro Electronics, Inc.",,no US line,False
+overseas,1634,cafc,2014-07-11,respondent,"Overstock.com, Inc.","LEI, no parent, not US-listed","Overstock.com, Inc.",,no US line,False
+overseas,1634,cafc,2014-07-11,respondent,"Ricoh Company, Ltd.","LEI, no parent, not US-listed","Ricoh Company, Ltd.",,no US line,False
+overseas,1634,cafc,2014-07-11,respondent,"Toshiba America Information Systems, Inc.","LEI, no parent, not US-listed","Toshiba America Information Systems, Inc.",,no US line,False
+overseas,1634,cafc,2014-07-11,respondent,"Toshiba America, Inc.","LEI, no parent, not US-listed","Toshiba America, Inc.",,no US line,False
+overseas,1636,cafc,2014-07-11,respondent,"Overstock.com, Inc.","LEI, no parent, not US-listed","Overstock.com, Inc.",,no US line,False
+overseas,1645,cafc,2014-07-25,petitioner,"Lawson Software, Inc.",parent not US-listed,"Koch, Inc.",,no US line,False
+overseas,1655,cafc,2014-08-15,respondent,"UCB, Inc.","LEI, no parent, not US-listed","UCB, Inc.",,no US line,False
+overseas,1655,cafc,2014-08-15,petitioner,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,1658,cafc,2014-08-22,petitioner,Ferring B.V.,"LEI, no parent, not US-listed",Ferring B.V.,,no US line,False
+overseas,1664,cafc,2014-09-10,respondent,Yahoo! Inc.,"LEI, no parent, not US-listed",Yahoo! Inc.,,no US line,False
+overseas,1665,cafc,2014-09-10,respondent,"Vessey and Company, Inc.","LEI, no parent, not US-listed","Vessey and Company, Inc.",,no US line,False
+overseas,1666,cafc,2014-09-10,petitioner,"Michaels Stores, Inc.","LEI, no parent, not US-listed","Michaels Stores, Inc.",,no US line,False
+overseas,1679,cafc,2014-09-26,respondent,"American Honda Motor Co., Inc.",parent not US-listed,本田技研工業株式会社,,no US line,False
+overseas,1684,cafc,2014-10-17,petitioner,VeriFone Systems Inc.,"LEI, no parent, not US-listed",VeriFone Systems Inc.,,no US line,False
+overseas,1693,cafc,2014-11-17,petitioner,Antares Pharma Inc.,"LEI, no parent, not US-listed",Antares Pharma Inc.,,no US line,False
+overseas,1702,cafc,2014-12-03,petitioner,"Par Pharmaceutical, Inc.","LEI, no parent, not US-listed","Par Pharmaceutical, Inc.",,no US line,False
+overseas,1702,cafc,2014-12-03,respondent,"TWi Pharmaceuticals, Inc.","LEI, no parent, not US-listed","TWi Pharmaceuticals, Inc.",,no US line,False
+overseas,1704,cafc,2014-12-04,respondent,Telefonaktiebolaget LM Ericsson,"LEI, no parent, not US-listed",Telefonaktiebolaget LM Ericsson,,no US line,False
+overseas,1704,cafc,2014-12-04,petitioner,"Toshiba America Information Systems, Inc.","LEI, no parent, not US-listed","Toshiba America Information Systems, Inc.",,no US line,False
+overseas,1704,cafc,2014-12-04,respondent,"Wi-Fi One, LLC","LEI, no parent, not US-listed","Wi-Fi One, LLC",,no US line,False
+overseas,1707,cafc,2014-12-05,respondent,"Motorola Mobility, Inc.","LEI, no parent, not US-listed","Motorola Mobility, Inc.",,no US line,False
+overseas,1714,cafc,2014-12-15,petitioner,"Applied Biosystems, LLC","LEI, no parent, not US-listed","Applied Biosystems, LLC",,no US line,False
+overseas,1722,cafc,2014-12-24,respondent,"Hilex Poly Co., LLC","LEI, no parent, not US-listed","Hilex Poly Co., LLC",,no US line,False
+overseas,1723,cafc,2014-12-24,respondent,Escort Inc.,"LEI, no parent, not US-listed",Escort Inc.,,no US line,False
+overseas,1737,cafc,2015-02-02,petitioner,Papst Licensing GmbH & Co. KG,"LEI, no parent, not US-listed",Papst Licensing GmbH & Co. KG,,no US line,False
+overseas,1737,cafc,2015-02-02,respondent,"Nikon, Inc.","LEI, no parent, not US-listed","Nikon, Inc.",,no US line,False
+overseas,1737,cafc,2015-02-02,respondent,Olympus Corp.,"LEI, no parent, not US-listed",Olympus Corp.,OCPNF,figi hit,True
+overseas,1737,cafc,2015-02-02,respondent,Olympus Imaging America Inc.,"LEI, no parent, not US-listed",Olympus Imaging America Inc.,,no US line,False
+overseas,1737,cafc,2015-02-02,respondent,Panasonic Corporation of North America,parent not US-listed,パナソニックホールディングス株式会社,,no US line,False
+overseas,1741,cafc,2015-02-05,respondent,Falcon Marine Exports Limited,parent not US-listed,FALCON HOLDINGS PRIVATE LIMITED,,no US line,False
+overseas,1742,cafc,2015-02-10,respondent,"G4 Media, LLC","LEI, no parent, not US-listed","G4 Media, LLC",,no US line,False
+overseas,1754,cafc,2015-03-02,respondent,"NuVasive, Inc.","LEI, no parent, not US-listed","NuVasive, Inc.",,no US line,False
+overseas,1759,cafc,2015-03-10,respondent,"Chunghwa Picture Tubes, Ltd.","LEI, no parent, not US-listed","Chunghwa Picture Tubes, Ltd.",,no US line,False
+overseas,1766,cafc,2015-03-16,respondent,Enzo Biochem Inc,"LEI, no parent, not US-listed",Enzo Biochem Inc,,no US line,False
+overseas,1766,cafc,2015-03-16,petitioner,"Tropix, Inc.","LEI, no parent, not US-listed","Tropix, Inc.",,no US line,False
+overseas,1769,cafc,2015-03-20,petitioner,"Allergan, Inc.",parent not US-listed,Allergan plc,,no US line,False
+overseas,1774,cafc,2015-03-31,petitioner,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,1774,cafc,2015-03-31,respondent,"Daiichi Sankyo Co., Ltd.","LEI, no parent, not US-listed","Daiichi Sankyo Co., Ltd.",DSKYF,figi hit,True
+overseas,1774,cafc,2015-03-31,respondent,"Daiichi Sankyo, Inc.","LEI, no parent, not US-listed","Daiichi Sankyo, Inc.",,no US line,False
+overseas,1774,cafc,2015-03-31,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,1777,cafc,2015-04-03,respondent,"Tibco Software, Inc.",parent not US-listed,"Cloud Software Group, LLC",,no US line,False
+overseas,1781,cafc,2015-04-09,petitioner,"Sandoz, Inc.","LEI, no parent, not US-listed","Sandoz, Inc.",,no US line,False
+overseas,1785,cafc,2015-04-16,petitioner,Ineos USA LLC,"LEI, no parent, not US-listed",Ineos USA LLC,,no US line,False
+overseas,1790,cafc,2015-04-24,respondent,"Monterey Mushrooms, Inc.","LEI, no parent, not US-listed","Monterey Mushrooms, Inc.",,no US line,False
+overseas,1797,cafc,2015-05-06,respondent,MobiTV Inc.,"LEI, no parent, not US-listed",MobiTV Inc.,,no US line,False
+overseas,1797,cafc,2015-05-06,respondent,Motorola Mobility LLC,"LEI, no parent, not US-listed",Motorola Mobility LLC,,no US line,False
+overseas,1798,cafc,2015-05-06,petitioner,"Takeda Pharmaceuticals U.S.A., Inc.",parent not US-listed,武田薬品工業株式会社,,no US line,False
+overseas,1798,cafc,2015-05-06,respondent,Hikma Pharmaceuticals PLC,"LEI, no parent, not US-listed",Hikma Pharmaceuticals PLC,HKMPF,figi hit,True
+overseas,1799,cafc,2015-05-07,petitioner,JTEKT North America Corporation,"LEI, no parent, not US-listed",JTEKT North America Corporation,,no US line,False
+overseas,1799,cafc,2015-05-07,petitioner,Koyo Corporation of U.S.A.,"LEI, no parent, not US-listed",Koyo Corporation of U.S.A.,,no US line,False
+overseas,1799,cafc,2015-05-07,petitioner,SKF USA Inc.,"LEI, no parent, not US-listed",SKF USA Inc.,,no US line,False
+overseas,1804,cafc,2015-05-12,petitioner,"Resource Investments, Inc.","LEI, no parent, not US-listed","Resource Investments, Inc.",,no US line,False
+overseas,1805,cafc,2015-05-13,respondent,"Limelight Networks, Inc.","LEI, no parent, not US-listed","Limelight Networks, Inc.",,no US line,False
+overseas,1811,cafc,2015-05-18,petitioner,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,1811,cafc,2015-05-18,petitioner,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,1811,cafc,2015-05-18,petitioner,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,1812,cafc,2015-05-19,petitioner,"Schaeffler Group USA, Inc.","LEI, no parent, not US-listed","Schaeffler Group USA, Inc.",,no US line,False
+overseas,1815,cafc,2015-06-03,respondent,"Shire Development, LLC",parent not US-listed,SHIRE PHARMACEUTICALS LLC,,no US line,False
+overseas,1815,cafc,2015-06-03,respondent,"Shire Pharmaceutical Development, Inc.","LEI, no parent, not US-listed","Shire Pharmaceutical Development, Inc.",,no US line,False
+overseas,1816,cafc,2015-06-04,respondent,Swatch AG (Swatch SA) (Swatch Ltd.),"LEI, no parent, not US-listed",Swatch AG (Swatch SA) (Swatch Ltd.),,no US line,False
+overseas,1818,cafc,2015-06-10,respondent,"Mitsubishi Gas Chemical Company, Inc.","LEI, no parent, not US-listed","Mitsubishi Gas Chemical Company, Inc.",,no US line,False
+overseas,1819,cafc,2015-06-10,respondent,"Mitsubishi Gas Chemical Company, Inc.","LEI, no parent, not US-listed","Mitsubishi Gas Chemical Company, Inc.",,no US line,False
+overseas,1820,cafc,2015-06-10,petitioner,"Colonial Press International, Inc.","LEI, no parent, not US-listed","Colonial Press International, Inc.",,no US line,False
+overseas,1823,cafc,2015-06-12,respondent,"Ariosa Diagnostics, Inc","LEI, no parent, not US-listed","Ariosa Diagnostics, Inc",,no US line,False
+overseas,1827,cafc,2015-06-16,respondent,"INTTRA, Inc.","LEI, no parent, not US-listed","INTTRA, Inc.",,no US line,False
+overseas,1830,cafc,2015-06-18,petitioner,"Sandoz, Inc.","LEI, no parent, not US-listed","Sandoz, Inc.",,no US line,False
+overseas,1830,cafc,2015-06-18,petitioner,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,1830,cafc,2015-06-18,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,1831,cafc,2015-06-18,petitioner,"Lawson Software, Inc.",parent not US-listed,"Koch, Inc.",,no US line,False
+overseas,1835,cafc,2015-06-23,petitioner,"Universal Lighting Technologies, Inc.","LEI, no parent, not US-listed","Universal Lighting Technologies, Inc.",,no US line,False
+overseas,1836,cafc,2015-06-23,respondent,"General Automobile Insurance Services, Inc.","LEI, no parent, not US-listed","General Automobile Insurance Services, Inc.",,no US line,False
+overseas,1837,cafc,2015-06-23,respondent,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,1837,cafc,2015-06-23,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,1839,cafc,2015-06-25,petitioner,"Cincinnati Sub-Zero Products, Inc.","LEI, no parent, not US-listed","Cincinnati Sub-Zero Products, Inc.",,no US line,False
+overseas,1843,cafc,2015-06-30,petitioner,"International Custom Products, Inc.","LEI, no parent, not US-listed","International Custom Products, Inc.",,no US line,False
+overseas,1848,cafc,2015-07-06,respondent,"Capital One Bank (USA), N.A.","LEI, no parent, not US-listed","Capital One Bank (USA), N.A.",,no US line,False
+overseas,1848,cafc,2015-07-06,respondent,"Capital One Bank (USA), National Association","LEI, no parent, not US-listed","Capital One Bank (USA), National Association",,no US line,False
+overseas,1849,cafc,2015-07-06,respondent,"SK Innovation Co., Ltd.",parent not US-listed,에스케이(주),,no US line,False
+overseas,1855,cafc,2015-07-13,petitioner,"Metropolitan Hardwood Floors, Inc.","LEI, no parent, not US-listed","Metropolitan Hardwood Floors, Inc.",,no US line,False
+overseas,1863,cafc,2015-08-04,respondent,"Allergan, Inc.",parent not US-listed,Allergan plc,,no US line,False
+overseas,1865,cafc,2015-08-07,respondent,"Covidien, Inc.","LEI, no parent, not US-listed","Covidien, Inc.",,no US line,False
+overseas,1870,cafc,2015-08-13,respondent,"Limelight Networks, Inc.","LEI, no parent, not US-listed","Limelight Networks, Inc.",,no US line,False
+overseas,1871,cafc,2015-08-13,respondent,Samsung Electronics Co Ltd,"LEI, no parent, not US-listed",Samsung Electronics Co Ltd,SSNLF,figi hit,True
+overseas,1871,cafc,2015-08-13,respondent,"Samsung Semiconductor, Inc.","LEI, no parent, not US-listed","Samsung Semiconductor, Inc.",,no US line,False
+overseas,1880,cafc,2015-08-27,petitioner,Inline Plastics Corp.,"LEI, no parent, not US-listed",Inline Plastics Corp.,,no US line,False
+overseas,1880,cafc,2015-08-27,respondent,"EasyPak, LLC","LEI, no parent, not US-listed","EasyPak, LLC",,no US line,False
+overseas,1886,cafc,2015-09-04,respondent,"Capital One Bank (USA), N.A.","LEI, no parent, not US-listed","Capital One Bank (USA), N.A.",,no US line,False
+overseas,1890,cafc,2015-09-17,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,1890,cafc,2015-09-17,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,1890,cafc,2015-09-17,respondent,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,1893,cafc,2015-09-21,petitioner,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,1893,cafc,2015-09-21,petitioner,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,1894,cafc,2015-09-24,petitioner,Johnson Matthey Pharmaceutical Materials,parent not US-listed,JOHNSON MATTHEY PLC,JMATF,figi hit,True
+overseas,1894,cafc,2015-09-24,petitioner,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,1894,cafc,2015-09-24,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,1894,cafc,2015-09-24,respondent,"Shire Development, LLC",parent not US-listed,SHIRE PHARMACEUTICALS LLC,,no US line,False
+overseas,1894,cafc,2015-09-24,respondent,Shire LLC,parent not US-listed,SHIRE US INC.,,no US line,False
+overseas,1901,cafc,2015-10-02,petitioner,"Spectrum Pharmaceuticals, Inc.","LEI, no parent, not US-listed","Spectrum Pharmaceuticals, Inc.",,no US line,False
+overseas,1903,cafc,2015-10-05,respondent,"Schumacher Farms, Inc.","LEI, no parent, not US-listed","Schumacher Farms, Inc.",,no US line,False
+overseas,1911,cafc,2015-10-29,respondent,"Medtronic Minimed, Inc.",parent not US-listed,MEDTRONIC PUBLIC LIMITED COMPANY,,no US line,False
+overseas,1920,cafc,2015-11-10,respondent,"Cipla, Ltd.","LEI, no parent, not US-listed","Cipla, Ltd.",,no US line,False
+overseas,1921,cafc,2015-11-10,respondent,"Leggett & Platt, Inc.",parent not US-listed,"LEGGETT & PLATT, INCORPORATED",,no US line,False
+overseas,1925,cafc,2015-11-12,respondent,"Cubist Pharmaceuticals, Inc.","LEI, no parent, not US-listed","Cubist Pharmaceuticals, Inc.",,no US line,False
+overseas,1927,cafc,2015-11-16,respondent,"Limelight Networks, Inc.","LEI, no parent, not US-listed","Limelight Networks, Inc.",,no US line,False
+overseas,1933,cafc,2015-12-02,petitioner,VeriFone Systems Inc.,"LEI, no parent, not US-listed",VeriFone Systems Inc.,,no US line,False
+overseas,1936,cafc,2015-12-04,petitioner,"Prolitec, Inc.","LEI, no parent, not US-listed","Prolitec, Inc.",,no US line,False
+overseas,1938,cafc,2015-12-14,respondent,"SH Trading, Inc.","LEI, no parent, not US-listed","SH Trading, Inc.",,no US line,False
+overseas,1941,cafc,2015-12-16,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,1941,cafc,2015-12-16,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,1941,cafc,2015-12-16,respondent,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,1942,cafc,2015-12-17,respondent,Gnosis S.P.A.,"LEI, no parent, not US-listed",Gnosis S.P.A.,,no US line,False
+overseas,1943,cafc,2015-12-17,respondent,Gnosis S.P.A.,"LEI, no parent, not US-listed",Gnosis S.P.A.,,no US line,False
+overseas,1951,cafc,2016-01-08,petitioner,"Wi-LAN, Inc.","LEI, no parent, not US-listed","Wi-LAN, Inc.",,no US line,False
+overseas,1961,cafc,2016-01-19,petitioner,"Nan Ya Plastics Corporation, Ltd.","LEI, no parent, not US-listed","Nan Ya Plastics Corporation, Ltd.",,no US line,False
+overseas,1965,cafc,2016-01-29,petitioner,"Avid Technology, Inc.","LEI, no parent, not US-listed","Avid Technology, Inc.",,no US line,False
+overseas,1967,cafc,2016-01-29,petitioner,"Akzo Nobel Coatings, Inc.",parent not US-listed,Akzo Nobel N.V.,AKZOF,figi hit,True
+overseas,1968,cafc,2016-02-01,respondent,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,1968,cafc,2016-02-01,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,1986,cafc,2016-02-22,respondent,"ABBYY USA Software House, Inc.","LEI, no parent, not US-listed","ABBYY USA Software House, Inc.",,no US line,False
+overseas,1986,cafc,2016-02-22,respondent,Abbyy USA Software House,"LEI, no parent, not US-listed",Abbyy USA Software House,,no US line,False
+overseas,1989,cafc,2016-02-26,petitioner,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,1989,cafc,2016-02-26,petitioner,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,1989,cafc,2016-02-26,petitioner,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,1990,cafc,2016-02-29,petitioner,"Silver Spring Networks, Inc.","LEI, no parent, not US-listed","Silver Spring Networks, Inc.",,no US line,False
+overseas,1991,cafc,2016-02-29,petitioner,"Von Maur, Inc.","LEI, no parent, not US-listed","Von Maur, Inc.",,no US line,False
+overseas,1991,cafc,2016-02-29,petitioner,"Zulily, Inc.","LEI, no parent, not US-listed","Zulily, Inc.",,no US line,False
+overseas,1993,cafc,2016-03-01,respondent,"Avid Technology, Inc.","LEI, no parent, not US-listed","Avid Technology, Inc.",,no US line,False
+overseas,1994,cafc,2016-03-01,respondent,"Nintendo Co., Ltd.","LEI, no parent, not US-listed","Nintendo Co., Ltd.",NTDOF,figi hit,True
+overseas,1994,cafc,2016-03-01,respondent,Nintendo of America Inc.,"LEI, no parent, not US-listed",Nintendo of America Inc.,,no US line,False
+overseas,1995,cafc,2016-03-01,petitioner,"Blue Calypso, LLC.","LEI, no parent, not US-listed","Blue Calypso, LLC.",,no US line,False
+overseas,2005,cafc,2016-03-10,petitioner,"Trading Technologies International, Inc.","LEI, no parent, not US-listed","Trading Technologies International, Inc.",,no US line,False
+overseas,2010,cafc,2016-03-18,petitioner,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,2010,cafc,2016-03-18,respondent,Acorda Therapeutics Inc.,"LEI, no parent, not US-listed",Acorda Therapeutics Inc.,,no US line,False
+overseas,2010,cafc,2016-03-18,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2018,cafc,2016-03-31,respondent,"Macy's Retail Holdings, Inc.","LEI, no parent, not US-listed","Macy's Retail Holdings, Inc.",,no US line,False
+overseas,2035,cafc,2016-04-19,petitioner,"Coleman Company, Inc.","LEI, no parent, not US-listed","Coleman Company, Inc.",,no US line,False
+overseas,2038,cafc,2016-04-22,respondent,"Fandango, LLC","LEI, no parent, not US-listed","Fandango, LLC",,no US line,False
+overseas,2046,cafc,2016-05-12,respondent,"Wright Medical Technology, Inc.",parent not US-listed,WRIGHT MEDICAL GROUP N.V.,,no US line,False
+overseas,2049,cafc,2016-05-13,respondent,Bayer HealthCare Pharmaceuticals Inc.,parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,2050,cafc,2016-05-16,petitioner,"Glenmark Pharmaceuticals Inc., USA",parent not US-listed,GLENMARK PHARMACEUTICALS LIMITED,,no US line,False
+overseas,2050,cafc,2016-05-16,respondent,Bayer HealthCare Pharmaceuticals Inc.,parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,2051,cafc,2016-05-17,respondent,"AV Automotive, L.L.C.","LEI, no parent, not US-listed","AV Automotive, L.L.C.",,no US line,False
+overseas,2051,cafc,2016-05-17,respondent,"Hall Automotive, LLC","LEI, no parent, not US-listed","Hall Automotive, LLC",,no US line,False
+overseas,2051,cafc,2016-05-17,respondent,"Shutterfly, Inc.","LEI, no parent, not US-listed","Shutterfly, Inc.",,no US line,False
+overseas,2051,cafc,2016-05-17,respondent,"Twitter, Inc.","LEI, no parent, not US-listed","Twitter, Inc.",,no US line,False
+overseas,2051,cafc,2016-05-17,respondent,Yahoo! Inc.,"LEI, no parent, not US-listed",Yahoo! Inc.,,no US line,False
+overseas,2052,cafc,2016-05-17,respondent,"Nissan North America, Inc.",parent not US-listed,日産自動車株式会社,,no US line,False
+overseas,2056,cafc,2016-05-25,respondent,"Zodiac Pool Systems, Inc.",parent not US-listed,FLUIDRA S.A.,,no US line,False
+overseas,2057,cafc,2016-05-26,respondent,Motorola Mobility LLC,"LEI, no parent, not US-listed",Motorola Mobility LLC,,no US line,False
+overseas,2057,cafc,2016-05-26,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,2057,cafc,2016-05-26,respondent,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,2059,cafc,2016-05-31,respondent,"Ruckus Wireless, Inc.","LEI, no parent, not US-listed","Ruckus Wireless, Inc.",,no US line,False
+overseas,2060,cafc,2016-06-03,respondent,"NuVasive, Inc.","LEI, no parent, not US-listed","NuVasive, Inc.",,no US line,False
+overseas,2075,cafc,2016-07-05,petitioner,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,2084,cafc,2016-07-20,petitioner,Polar Electro Oy,"LEI, no parent, not US-listed",Polar Electro Oy,,no US line,False
+overseas,2087,cafc,2016-07-26,respondent,"Ariosa Diagnostics, Inc","LEI, no parent, not US-listed","Ariosa Diagnostics, Inc",,no US line,False
+overseas,2089,cafc,2016-08-01,petitioner,"Wi-LAN, Inc.","LEI, no parent, not US-listed","Wi-LAN, Inc.",,no US line,False
+overseas,2090,cafc,2016-08-01,respondent,"Psymetrix, Ltd.","LEI, no parent, not US-listed","Psymetrix, Ltd.",,no US line,False
+overseas,2092,cafc,2016-08-01,respondent,"Daifuku Co., Ltd.","LEI, no parent, not US-listed","Daifuku Co., Ltd.",DAIUF,figi hit,True
+overseas,2095,cafc,2016-08-09,respondent,"NuVasive, Inc.","LEI, no parent, not US-listed","NuVasive, Inc.",,no US line,False
+overseas,2098,cafc,2016-08-10,respondent,Motorola Mobility LLC,"LEI, no parent, not US-listed",Motorola Mobility LLC,,no US line,False
+overseas,2106,cafc,2016-08-24,respondent,"Otter Products, LLC","LEI, no parent, not US-listed","Otter Products, LLC",,no US line,False
+overseas,2109,cafc,2016-08-30,petitioner,Veritas Technologies LLC,"LEI, no parent, not US-listed",Veritas Technologies LLC,,no US line,False
+overseas,2110,cafc,2016-09-08,respondent,Asetek Danmark A/S,parent not US-listed,ASETEK A/S,,no US line,False
+overseas,2111,cafc,2016-09-08,respondent,"UCB, Inc.","LEI, no parent, not US-listed","UCB, Inc.",,no US line,False
+overseas,2116,cafc,2016-09-13,respondent,"Activision Publishing, Inc.","LEI, no parent, not US-listed","Activision Publishing, Inc.",,no US line,False
+overseas,2116,cafc,2016-09-13,respondent,"Codemasters, Inc.","LEI, no parent, not US-listed","Codemasters, Inc.",,no US line,False
+overseas,2116,cafc,2016-09-13,respondent,Electronic Arts Inc.,"LEI, no parent, not US-listed",Electronic Arts Inc.,,no US line,False
+overseas,2116,cafc,2016-09-13,respondent,"Konami Digital Entertainment, Inc.",parent not US-listed,コナミグループ株式会社,,no US line,False
+overseas,2118,cafc,2016-09-16,petitioner,"Wi-Fi One, LLC","LEI, no parent, not US-listed","Wi-Fi One, LLC",,no US line,False
+overseas,2126,cafc,2016-09-23,respondent,"NBA Media Ventures, LLC","LEI, no parent, not US-listed","NBA Media Ventures, LLC",,no US line,False
+overseas,2126,cafc,2016-09-23,respondent,"NHL Enterprises, L.P.","LEI, no parent, not US-listed","NHL Enterprises, L.P.",,no US line,False
+overseas,2128,cafc,2016-09-23,respondent,"Cox Communications, Inc.","LEI, no parent, not US-listed","Cox Communications, Inc.",,no US line,False
+overseas,2133,cafc,2016-09-30,respondent,"CBS Interactive, Inc.",parent not US-listed,PARAMOUNT GLOBAL,,no US line,False
+overseas,2137,cafc,2016-10-07,petitioner,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,2137,cafc,2016-10-07,petitioner,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,2137,cafc,2016-10-07,petitioner,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,2140,cafc,2016-10-13,respondent,Children's Medical Center Corporation,"LEI, no parent, not US-listed",Children's Medical Center Corporation,,no US line,False
+overseas,2142,cafc,2016-10-14,respondent,"API Industries, Inc.","LEI, no parent, not US-listed","API Industries, Inc.",,no US line,False
+overseas,2147,cafc,2016-11-08,respondent,Neste Oil Oyj,"LEI, no parent, not US-listed",Neste Oil Oyj,,no US line,False
+overseas,2148,cafc,2016-11-09,petitioner,"NuVasive, Inc.","LEI, no parent, not US-listed","NuVasive, Inc.",,no US line,False
+overseas,2152,cafc,2016-11-15,respondent,"Olympus America, Inc.","LEI, no parent, not US-listed","Olympus America, Inc.",,no US line,False
+overseas,2154,cafc,2016-11-17,respondent,"Advanced Bionics, LLC",parent not US-listed,Sonova Holding AG,SONVY,figi hit,True
+overseas,2154,cafc,2016-11-17,petitioner,Cochlear Ltd.,"LEI, no parent, not US-listed",Cochlear Ltd.,CHEOF,figi hit,True
+overseas,2158,cafc,2016-11-29,petitioner,"Fandango, LLC","LEI, no parent, not US-listed","Fandango, LLC",,no US line,False
+overseas,2158,cafc,2016-11-29,respondent,"Eventbrite, Inc.","LEI, no parent, not US-listed","Eventbrite, Inc.",,no US line,False
+overseas,2158,cafc,2016-11-29,respondent,"Usablenet, Inc.","LEI, no parent, not US-listed","Usablenet, Inc.",,no US line,False
+overseas,2161,cafc,2016-12-06,respondent,Asetek Danmark A/S,parent not US-listed,ASETEK A/S,,no US line,False
+overseas,2163,cafc,2016-12-07,petitioner,"NuVasive, Inc.","LEI, no parent, not US-listed","NuVasive, Inc.",,no US line,False
+overseas,2166,cafc,2016-12-12,respondent,"Jobvite, Inc.","LEI, no parent, not US-listed","Jobvite, Inc.",,no US line,False
+overseas,2168,cafc,2016-12-15,petitioner,"U.S. Water Services, Inc.","LEI, no parent, not US-listed","U.S. Water Services, Inc.",,no US line,False
+overseas,2168,cafc,2016-12-15,respondent,Novozymes A/S,"LEI, no parent, not US-listed",Novozymes A/S,,no US line,False
+overseas,2169,cafc,2016-12-15,respondent,"International Custom Products, Inc.","LEI, no parent, not US-listed","International Custom Products, Inc.",,no US line,False
+overseas,2171,cafc,2016-12-15,petitioner,"Kyocera Solar, Inc.","LEI, no parent, not US-listed","Kyocera Solar, Inc.",,no US line,False
+overseas,2173,cafc,2016-12-16,petitioner,Papierfabrik August Koehler SE,"LEI, no parent, not US-listed",Papierfabrik August Koehler SE,,no US line,False
+overseas,2173,cafc,2016-12-16,respondent,Appleton Papers Inc.,"LEI, no parent, not US-listed",Appleton Papers Inc.,,no US line,False
+overseas,2173,cafc,2016-12-16,respondent,"Appvion, Inc.","LEI, no parent, not US-listed","Appvion, Inc.",,no US line,False
+overseas,2179,cafc,2017-01-05,respondent,"Herff Jones, Inc.","LEI, no parent, not US-listed","Herff Jones, Inc.",,no US line,False
+overseas,2180,cafc,2017-01-06,respondent,HSN Inc.,"LEI, no parent, not US-listed",HSN Inc.,,no US line,False
+overseas,2182,cafc,2017-01-09,respondent,"Immunogen, Inc.","LEI, no parent, not US-listed","Immunogen, Inc.",,no US line,False
+overseas,2188,cafc,2017-01-26,petitioner,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,2192,cafc,2017-02-10,respondent,"Shire Development, LLC",parent not US-listed,SHIRE PHARMACEUTICALS LLC,,no US line,False
+overseas,2192,cafc,2017-02-10,respondent,"Shire Pharmaceutical Development, Inc.","LEI, no parent, not US-listed","Shire Pharmaceutical Development, Inc.",,no US line,False
+overseas,2198,cafc,2017-02-15,respondent,Papst Licensing GmbH & Co. KG,"LEI, no parent, not US-listed",Papst Licensing GmbH & Co. KG,,no US line,False
+overseas,2201,cafc,2017-02-21,respondent,Nationwide Bank,parent not US-listed,NATIONWIDE MUTUAL INSURANCE COMPANY,,no US line,False
+overseas,2205,cafc,2017-03-03,respondent,"Huawei Technologies Co., Ltd.","LEI, no parent, not US-listed","Huawei Technologies Co., Ltd.",,no US line,False
+overseas,2205,cafc,2017-03-03,respondent,"LG Electronics U.S.A., Inc.",parent not US-listed,LG전자(주),,no US line,False
+overseas,2205,cafc,2017-03-03,respondent,"LG Electronics, Inc.","LEI, no parent, not US-listed","LG Electronics, Inc.",,no US line,False
+overseas,2205,cafc,2017-03-03,respondent,"Nintendo Co., Ltd","LEI, no parent, not US-listed","Nintendo Co., Ltd",NTDOF,figi hit,True
+overseas,2205,cafc,2017-03-03,respondent,"Nintendo of America, Inc.","LEI, no parent, not US-listed","Nintendo of America, Inc.",,no US line,False
+overseas,2205,cafc,2017-03-03,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,2208,cafc,2017-03-07,respondent,"Capital One Bank (USA), National Association","LEI, no parent, not US-listed","Capital One Bank (USA), National Association",,no US line,False
+overseas,2209,cafc,2017-03-07,respondent,Erie Family Life Insurance Company,parent not US-listed,Erie Insurance Exchange,,no US line,False
+overseas,2209,cafc,2017-03-07,respondent,Flagship City Insurance Company,parent not US-listed,Erie Insurance Exchange,,no US line,False
+overseas,2217,cafc,2017-03-17,petitioner,Bayer S.A.S.,parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,2220,cafc,2017-03-21,respondent,"McAfee, Inc.","LEI, no parent, not US-listed","McAfee, Inc.",,no US line,False
+overseas,2224,cafc,2017-04-03,respondent,Asetek Danmark A/S,parent not US-listed,ASETEK A/S,,no US line,False
+overseas,2226,cafc,2017-04-04,petitioner,Agility Public Warehousing Company KSCP,"LEI, no parent, not US-listed",Agility Public Warehousing Company KSCP,,no US line,False
+overseas,2227,cafc,2017-04-04,petitioner,LTS Lohmann Therapie-Systeme AG,"LEI, no parent, not US-listed",LTS Lohmann Therapie-Systeme AG,,no US line,False
+overseas,2227,cafc,2017-04-04,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2228,cafc,2017-04-06,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2228,cafc,2017-04-06,petitioner,"Mylan, Inc.","LEI, no parent, not US-listed","Mylan, Inc.",,no US line,False
+overseas,2231,cafc,2017-04-12,respondent,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,2231,cafc,2017-04-12,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2233,cafc,2017-04-17,petitioner,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,2233,cafc,2017-04-17,petitioner,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,2233,cafc,2017-04-17,petitioner,"Samsung Telecommunications America, LLC","LEI, no parent, not US-listed","Samsung Telecommunications America, LLC",,no US line,False
+overseas,2234,cafc,2017-04-17,respondent,Airlite Plastics Co.,"LEI, no parent, not US-listed",Airlite Plastics Co.,,no US line,False
+overseas,2234,cafc,2017-04-17,respondent,"Airlite Plastics, Inc.","LEI, no parent, not US-listed","Airlite Plastics, Inc.",,no US line,False
+overseas,2239,cafc,2017-04-28,respondent,"Nintendo Co., Ltd.","LEI, no parent, not US-listed","Nintendo Co., Ltd.",NTDOF,figi hit,True
+overseas,2239,cafc,2017-04-28,respondent,"Nintendo of America, Inc.","LEI, no parent, not US-listed","Nintendo of America, Inc.",,no US line,False
+overseas,2240,cafc,2017-04-28,respondent,"Everlight Electronics Co., Ltd.","LEI, no parent, not US-listed","Everlight Electronics Co., Ltd.",,no US line,False
+overseas,2246,cafc,2017-05-08,petitioner,Boomerang Tube LLC,"LEI, no parent, not US-listed",Boomerang Tube LLC,,no US line,False
+overseas,2252,cafc,2017-05-10,respondent,"LG Electronics, Inc.","LEI, no parent, not US-listed","LG Electronics, Inc.",,no US line,False
+overseas,2259,cafc,2017-05-24,petitioner,"Joseph Phelps Vineyards, LLC","LEI, no parent, not US-listed","Joseph Phelps Vineyards, LLC",,no US line,False
+overseas,2259,cafc,2017-05-24,respondent,"Fairmont Holdings, LLC","LEI, no parent, not US-listed","Fairmont Holdings, LLC",,no US line,False
+overseas,2264,cafc,2017-05-30,respondent,Boomerang Tube LLC,"LEI, no parent, not US-listed",Boomerang Tube LLC,,no US line,False
+overseas,2268,cafc,2017-06-05,petitioner,"Checkpoint Systems, Inc.","LEI, no parent, not US-listed","Checkpoint Systems, Inc.",,no US line,False
+overseas,2271,cafc,2017-06-07,respondent,"MindGeek, s.a.r.l.","LEI, no parent, not US-listed","MindGeek, s.a.r.l.",,no US line,False
+overseas,2271,cafc,2017-06-07,respondent,"Playboy Enterprises, Inc.","LEI, no parent, not US-listed","Playboy Enterprises, Inc.",,no US line,False
+overseas,2275,cafc,2017-06-08,petitioner,"New World International, Inc.","LEI, no parent, not US-listed","New World International, Inc.",,no US line,False
+overseas,2275,cafc,2017-06-08,petitioner,"National Auto Parts, Inc.","LEI, no parent, not US-listed","National Auto Parts, Inc.",,no US line,False
+overseas,2278,cafc,2017-06-12,respondent,"Blueant Wireless Pty, Ltd.","LEI, no parent, not US-listed","Blueant Wireless Pty, Ltd.",,no US line,False
+overseas,2278,cafc,2017-06-12,respondent,GN Netcom A/S,"LEI, no parent, not US-listed",GN Netcom A/S,,no US line,False
+overseas,2278,cafc,2017-06-12,respondent,"Sony Electronics, Inc.","LEI, no parent, not US-listed","Sony Electronics, Inc.",,no US line,False
+overseas,2280,cafc,2017-06-15,respondent,"Volkswagen Group of America, Inc.",parent not US-listed,VOLKSWAGEN AKTIENGESELLSCHAFT,,no US line,False
+overseas,2282,cafc,2017-06-16,respondent,Geox S.p.A.,parent not US-listed,LIR S.R.L.,,no US line,False
+overseas,2292,cafc,2017-07-12,petitioner,Asvini Fisheries Private Limited,"LEI, no parent, not US-listed",Asvini Fisheries Private Limited,,no US line,False
+overseas,2292,cafc,2017-07-12,petitioner,Blue Park Seafoods Private Limited,"LEI, no parent, not US-listed",Blue Park Seafoods Private Limited,,no US line,False
+overseas,2292,cafc,2017-07-12,petitioner,Five Star Marine Exports Private Limited,"LEI, no parent, not US-listed",Five Star Marine Exports Private Limited,,no US line,False
+overseas,2292,cafc,2017-07-12,petitioner,Kader Exports Private Limited,"LEI, no parent, not US-listed",Kader Exports Private Limited,,no US line,False
+overseas,2292,cafc,2017-07-12,petitioner,SAI Marine Exports Private Limited,"LEI, no parent, not US-listed",SAI Marine Exports Private Limited,,no US line,False
+overseas,2292,cafc,2017-07-12,petitioner,Sagar Grandhi Exports Private Limited,"LEI, no parent, not US-listed",Sagar Grandhi Exports Private Limited,,no US line,False
+overseas,2292,cafc,2017-07-12,petitioner,Sprint Exports Private Limited,"LEI, no parent, not US-listed",Sprint Exports Private Limited,,no US line,False
+overseas,2292,cafc,2017-07-12,petitioner,Star Agro Marine Exports Private Limited,"LEI, no parent, not US-listed",Star Agro Marine Exports Private Limited,,no US line,False
+overseas,2292,cafc,2017-07-12,petitioner,Universal Cold Storage Private Limited,"LEI, no parent, not US-listed",Universal Cold Storage Private Limited,,no US line,False
+overseas,2293,cafc,2017-07-12,petitioner,Asvini Fisheries Private Limited,"LEI, no parent, not US-listed",Asvini Fisheries Private Limited,,no US line,False
+overseas,2293,cafc,2017-07-12,petitioner,Choice Trading Corporation Private Limited,"LEI, no parent, not US-listed",Choice Trading Corporation Private Limited,,no US line,False
+overseas,2293,cafc,2017-07-12,petitioner,Falcon Marine Exports Limited,parent not US-listed,FALCON HOLDINGS PRIVATE LIMITED,,no US line,False
+overseas,2293,cafc,2017-07-12,petitioner,Five Star Marine Exports Private Limited,"LEI, no parent, not US-listed",Five Star Marine Exports Private Limited,,no US line,False
+overseas,2293,cafc,2017-07-12,petitioner,K.R. Enterprises,"LEI, no parent, not US-listed",K.R. Enterprises,,no US line,False
+overseas,2293,cafc,2017-07-12,petitioner,Kader Exports Private Limited,"LEI, no parent, not US-listed",Kader Exports Private Limited,,no US line,False
+overseas,2293,cafc,2017-07-12,petitioner,Kader Investment and Trading Company Private Limited,"LEI, no parent, not US-listed",Kader Investment and Trading Company Private Limited,,no US line,False
+overseas,2293,cafc,2017-07-12,petitioner,Nila Sea Foods Private Limited,"LEI, no parent, not US-listed",Nila Sea Foods Private Limited,,no US line,False
+overseas,2293,cafc,2017-07-12,petitioner,Sagar Grandhi Exports Private Limited,"LEI, no parent, not US-listed",Sagar Grandhi Exports Private Limited,,no US line,False
+overseas,2293,cafc,2017-07-12,petitioner,Universal Cold Storage Private Limited,"LEI, no parent, not US-listed",Universal Cold Storage Private Limited,,no US line,False
+overseas,2295,cafc,2017-07-17,respondent,Actavis Inc.,"LEI, no parent, not US-listed",Actavis Inc.,,no US line,False
+overseas,2295,cafc,2017-07-17,respondent,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,2295,cafc,2017-07-17,respondent,"Glenmark Generics Inc., USA",parent not US-listed,GLENMARK PHARMACEUTICALS LIMITED,,no US line,False
+overseas,2295,cafc,2017-07-17,respondent,Sun Pharma Global FZE,"LEI, no parent, not US-listed",Sun Pharma Global FZE,,no US line,False
+overseas,2295,cafc,2017-07-17,respondent,Sun Pharmaceutical Industries Limited,"LEI, no parent, not US-listed",Sun Pharmaceutical Industries Limited,,no US line,False
+overseas,2298,cafc,2017-07-17,respondent,Sun Pharma Global FZE,"LEI, no parent, not US-listed",Sun Pharma Global FZE,,no US line,False
+overseas,2298,cafc,2017-07-17,respondent,Sun Pharmaceutical Industries Limited,"LEI, no parent, not US-listed",Sun Pharmaceutical Industries Limited,,no US line,False
+overseas,2299,cafc,2017-07-17,respondent,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,2300,cafc,2017-07-17,respondent,"Glenmark Generics Inc., USA",parent not US-listed,GLENMARK PHARMACEUTICALS LIMITED,,no US line,False
+overseas,2303,cafc,2017-07-17,petitioner,"Petro-Hunt, L.L.C.","LEI, no parent, not US-listed","Petro-Hunt, L.L.C.",,no US line,False
+overseas,2308,cafc,2017-07-27,respondent,Merus N.V.,"LEI, no parent, not US-listed",Merus N.V.,,no US line,False
+overseas,2311,cafc,2017-08-01,petitioner,Holland L.P.,"LEI, no parent, not US-listed",Holland L.P.,,no US line,False
+overseas,2317,cafc,2017-08-09,petitioner,"Macy's Retail Holdings, Inc.","LEI, no parent, not US-listed","Macy's Retail Holdings, Inc.",,no US line,False
+overseas,2333,cafc,2017-09-07,respondent,"Kellogg USA, Inc.","LEI, no parent, not US-listed","Kellogg USA, Inc.",,no US line,False
+overseas,2339,cafc,2017-09-13,petitioner,Motorola Mobility LLC,"LEI, no parent, not US-listed",Motorola Mobility LLC,,no US line,False
+overseas,2340,cafc,2017-09-13,petitioner,"Allied Mineral Products, Inc.","LEI, no parent, not US-listed","Allied Mineral Products, Inc.",,no US line,False
+overseas,2340,cafc,2017-09-13,respondent,"Stellar Materials, Inc.","LEI, no parent, not US-listed","Stellar Materials, Inc.",,no US line,False
+overseas,2340,cafc,2017-09-13,respondent,"Stellar Materials, LLC","LEI, no parent, not US-listed","Stellar Materials, LLC",,no US line,False
+overseas,2343,cafc,2017-09-15,petitioner,"Idemitsu Kosan Co., Ltd.","LEI, no parent, not US-listed","Idemitsu Kosan Co., Ltd.",IDKOF,figi hit,True
+overseas,2349,cafc,2017-10-04,respondent,"Zodiac Pool Systems, Inc.",parent not US-listed,FLUIDRA S.A.,,no US line,False
+overseas,2350,cafc,2017-10-05,petitioner,Aventisub LLC,"LEI, no parent, not US-listed",Aventisub LLC,,no US line,False
+overseas,2350,cafc,2017-10-05,petitioner,"Sanofi-Aventis U.S., LLC","LEI, no parent, not US-listed","Sanofi-Aventis U.S., LLC",,no US line,False
+overseas,2358,cafc,2017-11-01,respondent,"Bayer Healthcare Pharmaceuticals, Inc.",parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,2358,cafc,2017-11-01,respondent,Bayer Intellectual Property GmbH,parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,2360,cafc,2017-11-03,petitioner,"Gifford Medical Center, Inc.","LEI, no parent, not US-listed","Gifford Medical Center, Inc.",,no US line,False
+overseas,2363,cafc,2017-11-09,respondent,"Sanofi-Aventis U.S., LLC","LEI, no parent, not US-listed","Sanofi-Aventis U.S., LLC",,no US line,False
+overseas,2364,cafc,2017-11-13,petitioner,"Applied Biosystems, LLC","LEI, no parent, not US-listed","Applied Biosystems, LLC",,no US line,False
+overseas,2371,cafc,2017-12-07,petitioner,Bombardier Recreational Products Inc.,"LEI, no parent, not US-listed",Bombardier Recreational Products Inc.,,no US line,False
+overseas,2371,cafc,2017-12-07,respondent,Arctic Cat Inc.,"LEI, no parent, not US-listed",Arctic Cat Inc.,,no US line,False
+overseas,2378,cafc,2017-12-18,petitioner,"LG Electronics U.S.A., Inc.",parent not US-listed,LG전자(주),,no US line,False
+overseas,2378,cafc,2017-12-18,petitioner,"LG Electronics, Inc.","LEI, no parent, not US-listed","LG Electronics, Inc.",,no US line,False
+overseas,2379,cafc,2017-12-19,respondent,"Travel Sentry, Inc.","LEI, no parent, not US-listed","Travel Sentry, Inc.",,no US line,False
+overseas,2379,cafc,2017-12-19,respondent,"Victorinox Swiss Army, Inc.","LEI, no parent, not US-listed","Victorinox Swiss Army, Inc.",,no US line,False
+overseas,2383,cafc,2017-12-28,respondent,"Biscotti, Inc.","LEI, no parent, not US-listed","Biscotti, Inc.",,no US line,False
+overseas,2387,cafc,2018-01-05,petitioner,Monsanto Technology LLC,parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,2388,cafc,2018-01-05,petitioner,"Pleasure-Way Industries, Inc.","LEI, no parent, not US-listed","Pleasure-Way Industries, Inc.",,no US line,False
+overseas,2389,cafc,2018-01-08,petitioner,"Wi-Fi One, LLC","LEI, no parent, not US-listed","Wi-Fi One, LLC",,no US line,False
+overseas,2392,cafc,2018-01-11,respondent,Motorola Mobility LLC,"LEI, no parent, not US-listed",Motorola Mobility LLC,,no US line,False
+overseas,2393,cafc,2018-01-12,petitioner,"Briggs & Stratton Power Products Group, LLC","LEI, no parent, not US-listed","Briggs & Stratton Power Products Group, LLC",,no US line,False
+overseas,2401,cafc,2018-01-25,petitioner,"LG Electronics, Inc.","LEI, no parent, not US-listed","LG Electronics, Inc.",,no US line,False
+overseas,2412,cafc,2018-02-09,respondent,"Arctic Cat, Inc.","LEI, no parent, not US-listed","Arctic Cat, Inc.",,no US line,False
+overseas,2415,cafc,2018-02-12,petitioner,"Aureus Asset Managers, Ltd.","LEI, no parent, not US-listed","Aureus Asset Managers, Ltd.",,no US line,False
+overseas,2415,cafc,2018-02-12,petitioner,New York Marine and General Insurance Company,"LEI, no parent, not US-listed",New York Marine and General Insurance Company,,no US line,False
+overseas,2415,cafc,2018-02-12,petitioner,"Riverstone Insurance (Uk), Ltd.",parent not US-listed,RIVERSTONE INTERNATIONAL HOLDINGS LIMITED,,no US line,False
+overseas,2418,cafc,2018-02-20,respondent,Motorola Mobility LLC,"LEI, no parent, not US-listed",Motorola Mobility LLC,,no US line,False
+overseas,2418,cafc,2018-02-20,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,2427,cafc,2018-03-13,respondent,"Steuben Foods, Inc.","LEI, no parent, not US-listed","Steuben Foods, Inc.",,no US line,False
+overseas,2427,cafc,2018-03-13,petitioner,"Nestle USA, Inc.",parent not US-listed,NESTLÉ S.A.,,no US line,False
+overseas,2428,cafc,2018-03-13,petitioner,"Steuben Foods, Inc.","LEI, no parent, not US-listed","Steuben Foods, Inc.",,no US line,False
+overseas,2428,cafc,2018-03-13,respondent,"Nestle USA, Inc.",parent not US-listed,NESTLÉ S.A.,,no US line,False
+overseas,2429,cafc,2018-03-14,petitioner,"Hologic, Inc.","LEI, no parent, not US-listed","Hologic, Inc.",,no US line,False
+overseas,2445,cafc,2018-04-16,petitioner,"Invagen Pharmaceuticals, Inc.",parent not US-listed,CIPLA LIMITED,,no US line,False
+overseas,2446,cafc,2018-04-17,respondent,Kamstrup A/S,"LEI, no parent, not US-listed",Kamstrup A/S,,no US line,False
+overseas,2448,cafc,2018-04-19,respondent,E*TRADE Bank,"LEI, no parent, not US-listed",E*TRADE Bank,,no US line,False
+overseas,2450,cafc,2018-04-20,petitioner,"Wi-Fi One, LLC","LEI, no parent, not US-listed","Wi-Fi One, LLC",,no US line,False
+overseas,2452,cafc,2018-04-20,respondent,"j2 Cloud Services, LLC","LEI, no parent, not US-listed","j2 Cloud Services, LLC",,no US line,False
+overseas,2453,cafc,2018-04-20,respondent,Election Systems & Software LLC,"LEI, no parent, not US-listed",Election Systems & Software LLC,,no US line,False
+overseas,2455,cafc,2018-04-25,petitioner,Boomerang Tube LLC,"LEI, no parent, not US-listed",Boomerang Tube LLC,,no US line,False
+overseas,2456,cafc,2018-04-26,petitioner,"01 Communique Laboratory, Inc.","LEI, no parent, not US-listed","01 Communique Laboratory, Inc.",,no US line,False
+overseas,2469,cafc,2018-05-11,petitioner,"AIDS Healthcare Foundation, Inc.","LEI, no parent, not US-listed","AIDS Healthcare Foundation, Inc.",,no US line,False
+overseas,2469,cafc,2018-05-11,respondent,Japan Tobacco Inc.,"LEI, no parent, not US-listed",Japan Tobacco Inc.,JAPAF,figi hit,True
+overseas,2476,cafc,2018-05-23,respondent,"XY, LLC","LEI, no parent, not US-listed","XY, LLC",,no US line,False
+overseas,2477,cafc,2018-05-23,petitioner,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,2477,cafc,2018-05-23,petitioner,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,2477,cafc,2018-05-23,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2477,cafc,2018-05-23,respondent,"Research Corporation Technologies, Inc.","LEI, no parent, not US-listed","Research Corporation Technologies, Inc.",,no US line,False
+overseas,2477,cafc,2018-05-23,petitioner,Sun Pharma Global FZE,"LEI, no parent, not US-listed",Sun Pharma Global FZE,,no US line,False
+overseas,2477,cafc,2018-05-23,respondent,"UCB, Inc.","LEI, no parent, not US-listed","UCB, Inc.",,no US line,False
+overseas,2477,cafc,2018-05-23,petitioner,Actavis Inc.,"LEI, no parent, not US-listed",Actavis Inc.,,no US line,False
+overseas,2479,cafc,2018-05-29,petitioner,Ericsson Inc.,parent not US-listed,Telefonaktiebolaget L M Ericssons Stiftelse för främjandet av elektroteknisk forskning,,no US line,False
+overseas,2479,cafc,2018-05-29,petitioner,Telefonaktiebolaget LM Ericsson,"LEI, no parent, not US-listed",Telefonaktiebolaget LM Ericsson,,no US line,False
+overseas,2485,cafc,2018-06-04,petitioner,WMI Holdings Corp.,"LEI, no parent, not US-listed",WMI Holdings Corp.,,no US line,False
+overseas,2487,cafc,2018-06-07,petitioner,PGS Geophysical AS,parent not US-listed,TGS ASA,TGSNF,figi hit,True
+overseas,2493,cafc,2018-06-11,petitioner,Cook Medical LLC,"LEI, no parent, not US-listed",Cook Medical LLC,,no US line,False
+overseas,2496,cafc,2018-06-14,respondent,"Moda Health Plan, Inc.","LEI, no parent, not US-listed","Moda Health Plan, Inc.",,no US line,False
+overseas,2497,cafc,2018-06-15,petitioner,"Silfab Solar, Inc.","LEI, no parent, not US-listed","Silfab Solar, Inc.",,no US line,False
+overseas,2497,cafc,2018-06-15,petitioner,"Heliene, Inc.","LEI, no parent, not US-listed","Heliene, Inc.",,no US line,False
+overseas,2498,cafc,2018-06-19,petitioner,Sirona Dental Systems GmbH,"LEI, no parent, not US-listed",Sirona Dental Systems GmbH,,no US line,False
+overseas,2501,cafc,2018-06-28,petitioner,Lannett Company Inc.,"LEI, no parent, not US-listed",Lannett Company Inc.,,no US line,False
+overseas,2511,cafc,2018-07-13,respondent,"Par Pharmaceutical, Inc.","LEI, no parent, not US-listed","Par Pharmaceutical, Inc.",,no US line,False
+overseas,2512,cafc,2018-07-13,respondent,Bayer Intellectual Property GmbH,parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,2515,cafc,2018-07-20,respondent,"Yahoo!, Inc.","LEI, no parent, not US-listed","Yahoo!, Inc.",,no US line,False
+overseas,2517,cafc,2018-07-20,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2517,cafc,2018-07-20,respondent,"Akorn, Inc.","LEI, no parent, not US-listed","Akorn, Inc.",,no US line,False
+overseas,2517,cafc,2018-07-20,petitioner,"Allergan, Inc.",parent not US-listed,Allergan plc,,no US line,False
+overseas,2518,cafc,2018-07-25,petitioner,"Everlight Electronics Co., Ltd.","LEI, no parent, not US-listed","Everlight Electronics Co., Ltd.",,no US line,False
+overseas,2518,cafc,2018-07-25,petitioner,Lite-On Technology Corporation,"LEI, no parent, not US-listed",Lite-On Technology Corporation,,no US line,False
+overseas,2522,cafc,2018-07-27,respondent,"CSC Holdings, Inc.","LEI, no parent, not US-listed","CSC Holdings, Inc.",,no US line,False
+overseas,2522,cafc,2018-07-27,respondent,"Thomson, Inc.",parent not US-listed,Vantiva,,no US line,False
+overseas,2522,cafc,2018-07-27,respondent,Time Warner Cable Inc.,"LEI, no parent, not US-listed",Time Warner Cable Inc.,,no US line,False
+overseas,2531,cafc,2018-08-15,respondent,Hyosung TNS Inc.,parent not US-listed,HYOSUNG CORPORATION,,no US line,False
+overseas,2542,cafc,2018-08-27,petitioner,Ericsson Inc.,parent not US-listed,Telefonaktiebolaget L M Ericssons Stiftelse för främjandet av elektroteknisk forskning,,no US line,False
+overseas,2542,cafc,2018-08-27,petitioner,Telefonaktiebolaget LM Ericsson,"LEI, no parent, not US-listed",Telefonaktiebolaget LM Ericsson,,no US line,False
+overseas,2544,cafc,2018-09-04,respondent,Ericsson Inc.,parent not US-listed,Telefonaktiebolaget L M Ericssons Stiftelse för främjandet av elektroteknisk forskning,,no US line,False
+overseas,2544,cafc,2018-09-04,respondent,Telefonaktiebolaget LM Ericsson,"LEI, no parent, not US-listed",Telefonaktiebolaget LM Ericsson,,no US line,False
+overseas,2549,cafc,2018-09-10,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,2549,cafc,2018-09-10,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,2552,cafc,2018-09-10,petitioner,Acorda Therapeutics Inc.,"LEI, no parent, not US-listed",Acorda Therapeutics Inc.,,no US line,False
+overseas,2552,cafc,2018-09-10,petitioner,"Acorda Therapeutics, Inc.","LEI, no parent, not US-listed","Acorda Therapeutics, Inc.",,no US line,False
+overseas,2552,cafc,2018-09-10,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2555,cafc,2018-09-13,petitioner,Nobel Biocare Services AG,"LEI, no parent, not US-listed",Nobel Biocare Services AG,,no US line,False
+overseas,2559,cafc,2018-09-21,petitioner,Real Foods Pty Ltd.,"LEI, no parent, not US-listed",Real Foods Pty Ltd.,,no US line,False
+overseas,2566,cafc,2018-10-01,respondent,"Woodbolt Distribution, LLC.","LEI, no parent, not US-listed","Woodbolt Distribution, LLC.",,no US line,False
+overseas,2570,cafc,2018-10-12,respondent,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,2570,cafc,2018-10-12,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2570,cafc,2018-10-12,respondent,Synthon B.V.,parent not US-listed,Synthon International Holding B.V.,,no US line,False
+overseas,2571,cafc,2018-10-12,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2573,cafc,2018-10-17,petitioner,Winston-Salem Industries For The Blind,"LEI, no parent, not US-listed",Winston-Salem Industries For The Blind,,no US line,False
+overseas,2574,cafc,2018-10-30,respondent,"New Balance Athletics, Inc.",parent not US-listed,"NEW BALANCE HOLDING, INC.",,no US line,False
+overseas,2574,cafc,2018-10-30,respondent,"Skechers U.S.A., Inc.","LEI, no parent, not US-listed","Skechers U.S.A., Inc.",,no US line,False
+overseas,2581,cafc,2018-11-06,respondent,Electronic Arts Inc.,"LEI, no parent, not US-listed",Electronic Arts Inc.,,no US line,False
+overseas,2590,cafc,2018-11-15,respondent,"Greater Omaha Packing Co., Inc.","LEI, no parent, not US-listed","Greater Omaha Packing Co., Inc.",,no US line,False
+overseas,2597,cafc,2018-12-07,petitioner,First National Bank Of Sonora,"LEI, no parent, not US-listed",First National Bank Of Sonora,,no US line,False
+overseas,2597,cafc,2018-12-07,petitioner,"Green Bancorp, Inc.","LEI, no parent, not US-listed","Green Bancorp, Inc.",,no US line,False
+overseas,2598,cafc,2018-12-07,respondent,"Par Pharmaceutical, Inc.","LEI, no parent, not US-listed","Par Pharmaceutical, Inc.",,no US line,False
+overseas,2599,cafc,2018-12-07,petitioner,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,2599,cafc,2018-12-07,respondent,Mitsubishi Tanabe Pharma Corporation,"LEI, no parent, not US-listed",Mitsubishi Tanabe Pharma Corporation,,no US line,False
+overseas,2600,cafc,2018-12-07,petitioner,Laerdal Medical AS,"LEI, no parent, not US-listed",Laerdal Medical AS,,no US line,False
+overseas,2604,cafc,2018-12-14,petitioner,"Wright Medical Technology, Inc.",parent not US-listed,WRIGHT MEDICAL GROUP N.V.,,no US line,False
+overseas,2605,cafc,2018-12-28,petitioner,Marco Guldenaar Holding B.V.,"LEI, no parent, not US-listed",Marco Guldenaar Holding B.V.,,no US line,False
+overseas,2610,cafc,2019-01-10,respondent,"HP Enterprise Services, LLC","LEI, no parent, not US-listed","HP Enterprise Services, LLC",,no US line,False
+overseas,2612,cafc,2019-01-11,respondent,UCB Pharma GmbH,parent not US-listed,U C B,,no US line,False
+overseas,2620,cafc,2019-02-01,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2620,cafc,2019-02-01,respondent,"Research Corporation Technologies, Inc.","LEI, no parent, not US-listed","Research Corporation Technologies, Inc.",,no US line,False
+overseas,2622,cafc,2019-02-06,respondent,"Mayo Collaborative Services, LLC",parent not US-listed,Mayo Clinic,,no US line,False
+overseas,2643,cafc,2019-03-14,petitioner,Hikma Pharmaceuticals PLC,"LEI, no parent, not US-listed",Hikma Pharmaceuticals PLC,HKMPF,figi hit,True
+overseas,2646,cafc,2019-03-18,petitioner,Permasteelisa Hong Kong Limited,"LEI, no parent, not US-listed",Permasteelisa Hong Kong Limited,,no US line,False
+overseas,2646,cafc,2019-03-18,petitioner,Permasteelisa North America Corp.,"LEI, no parent, not US-listed",Permasteelisa North America Corp.,,no US line,False
+overseas,2647,cafc,2019-03-20,respondent,"SRI International, Inc.","LEI, no parent, not US-listed","SRI International, Inc.",,no US line,False
+overseas,2648,cafc,2019-03-26,petitioner,Arctic Cat Inc.,"LEI, no parent, not US-listed",Arctic Cat Inc.,,no US line,False
+overseas,2649,cafc,2019-03-28,respondent,"Assertio Therapeutics, Inc.","LEI, no parent, not US-listed","Assertio Therapeutics, Inc.",,no US line,False
+overseas,2649,cafc,2019-03-28,respondent,"Depomed, Inc.","LEI, no parent, not US-listed","Depomed, Inc.",,no US line,False
+overseas,2650,cafc,2019-03-28,respondent,Mallinckrodt LLC,"LEI, no parent, not US-listed",Mallinckrodt LLC,,no US line,False
+overseas,2656,cafc,2019-04-08,petitioner,CalAmp Corp.,"LEI, no parent, not US-listed",CalAmp Corp.,,no US line,False
+overseas,2658,cafc,2019-04-11,respondent,"LG Electronics, Inc.","LEI, no parent, not US-listed","LG Electronics, Inc.",,no US line,False
+overseas,2660,cafc,2019-04-17,petitioner,Unifrax I LLC,"LEI, no parent, not US-listed",Unifrax I LLC,,no US line,False
+overseas,2661,cafc,2019-04-18,petitioner,"Trading Technologies International, Inc.","LEI, no parent, not US-listed","Trading Technologies International, Inc.",,no US line,False
+overseas,2661,cafc,2019-04-18,respondent,"TradeStation Group, Inc.","LEI, no parent, not US-listed","TradeStation Group, Inc.",,no US line,False
+overseas,2661,cafc,2019-04-18,respondent,"TradeStation Securities, Inc.","LEI, no parent, not US-listed","TradeStation Securities, Inc.",,no US line,False
+overseas,2665,cafc,2019-04-26,petitioner,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,2668,cafc,2019-04-30,petitioner,"Trading Technologies International, Inc.","LEI, no parent, not US-listed","Trading Technologies International, Inc.",,no US line,False
+overseas,2668,cafc,2019-04-30,respondent,"TradeStation Group, Inc.","LEI, no parent, not US-listed","TradeStation Group, Inc.",,no US line,False
+overseas,2668,cafc,2019-04-30,respondent,"TradeStation Securities, Inc.","LEI, no parent, not US-listed","TradeStation Securities, Inc.",,no US line,False
+overseas,2669,cafc,2019-05-01,respondent,DSM Marine Lipids Peru S.A.C.,parent not US-listed,O³ Holding GmbH,,no US line,False
+overseas,2669,cafc,2019-05-01,respondent,"Nordic Naturals, Inc.","LEI, no parent, not US-listed","Nordic Naturals, Inc.",,no US line,False
+overseas,2669,cafc,2019-05-01,respondent,Pharmavite LLC,parent not US-listed,"OTSUKA AMERICA, INC.",,no US line,False
+overseas,2670,cafc,2019-05-01,respondent,"Vital Pharmaceuticals, Inc","LEI, no parent, not US-listed","Vital Pharmaceuticals, Inc",,no US line,False
+overseas,2673,cafc,2019-05-03,respondent,Mallinckrodt LLC,"LEI, no parent, not US-listed",Mallinckrodt LLC,,no US line,False
+overseas,2678,cafc,2019-05-09,petitioner,BMW of North America LLC,"LEI, no parent, not US-listed",BMW of North America LLC,,no US line,False
+overseas,2683,cafc,2019-05-14,respondent,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,2683,cafc,2019-05-14,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2684,cafc,2019-05-15,respondent,Nuvo Pharmaceuticals (Ireland) Designated Activity Company,"LEI, no parent, not US-listed",Nuvo Pharmaceuticals (Ireland) Designated Activity Company,,no US line,False
+overseas,2684,cafc,2019-05-15,respondent,"Horizon Pharma, Inc.","LEI, no parent, not US-listed","Horizon Pharma, Inc.",,no US line,False
+overseas,2684,cafc,2019-05-15,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2684,cafc,2019-05-15,petitioner,"Mylan, Inc.","LEI, no parent, not US-listed","Mylan, Inc.",,no US line,False
+overseas,2687,cafc,2019-05-22,respondent,ARRIS International plc,"LEI, no parent, not US-listed",ARRIS International plc,,no US line,False
+overseas,2688,cafc,2019-05-23,petitioner,Papst Licensing GmbH & Co. KG,"LEI, no parent, not US-listed",Papst Licensing GmbH & Co. KG,,no US line,False
+overseas,2688,cafc,2019-05-23,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,2688,cafc,2019-05-23,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,2691,cafc,2019-06-12,petitioner,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,2694,cafc,2019-06-14,respondent,Ericsson Inc.,parent not US-listed,Telefonaktiebolaget L M Ericssons Stiftelse för främjandet av elektroteknisk forskning,,no US line,False
+overseas,2694,cafc,2019-06-14,respondent,Telefonaktiebolaget LM Ericsson,"LEI, no parent, not US-listed",Telefonaktiebolaget LM Ericsson,,no US line,False
+overseas,2695,cafc,2019-06-17,petitioner,Hyosung TNS Inc.,parent not US-listed,HYOSUNG CORPORATION,,no US line,False
+overseas,2701,cafc,2019-06-21,respondent,"Riot Games, Inc.",parent not US-listed,騰訊控股有限公司,,no US line,False
+overseas,2703,cafc,2019-06-24,respondent,UCB Manufacturing Ireland Limited,parent not US-listed,U C B,,no US line,False
+overseas,2703,cafc,2019-06-24,respondent,LTS Lohmann Therapie-Systeme AG,"LEI, no parent, not US-listed",LTS Lohmann Therapie-Systeme AG,,no US line,False
+overseas,2703,cafc,2019-06-24,respondent,UCB Pharma GmbH,parent not US-listed,U C B,,no US line,False
+overseas,2703,cafc,2019-06-24,respondent,"UCB, Inc.","LEI, no parent, not US-listed","UCB, Inc.",,no US line,False
+overseas,2704,cafc,2019-06-25,respondent,"Fitbit, Inc.","LEI, no parent, not US-listed","Fitbit, Inc.",,no US line,False
+overseas,2704,cafc,2019-06-25,respondent,"Canon U.S.A., Inc.","LEI, no parent, not US-listed","Canon U.S.A., Inc.",,no US line,False
+overseas,2704,cafc,2019-06-25,respondent,"Moov, Inc.","LEI, no parent, not US-listed","Moov, Inc.",,no US line,False
+overseas,2704,cafc,2019-06-25,respondent,Panasonic Corporation of North America,parent not US-listed,パナソニックホールディングス株式会社,,no US line,False
+overseas,2707,cafc,2019-07-02,petitioner,"Kolcraft Enterprises, Inc.","LEI, no parent, not US-listed","Kolcraft Enterprises, Inc.",,no US line,False
+overseas,2714,cafc,2019-07-10,petitioner,"ARRIS Group, Inc.",parent not US-listed,ARRIS INTERNATIONAL LIMITED,,no US line,False
+overseas,2716,cafc,2019-07-12,respondent,"SRI International, Inc.","LEI, no parent, not US-listed","SRI International, Inc.",,no US line,False
+overseas,2717,cafc,2019-07-12,petitioner,IntelGenX Technologies Corp.,"LEI, no parent, not US-listed",IntelGenX Technologies Corp.,,no US line,False
+overseas,2717,cafc,2019-07-12,petitioner,"Par Pharmaceutical, Inc.","LEI, no parent, not US-listed","Par Pharmaceutical, Inc.",,no US line,False
+overseas,2718,cafc,2019-07-12,petitioner,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,2723,cafc,2019-07-22,petitioner,"Erwin Hymer Group North America, Inc.","LEI, no parent, not US-listed","Erwin Hymer Group North America, Inc.",,no US line,False
+overseas,2734,cafc,2019-08-06,petitioner,"Ajinomoto Co., Inc.","LEI, no parent, not US-listed","Ajinomoto Co., Inc.",AJINF,figi hit,True
+overseas,2734,cafc,2019-08-06,petitioner,Ajinomoto Heartland Inc.,"LEI, no parent, not US-listed",Ajinomoto Heartland Inc.,,no US line,False
+overseas,2734,cafc,2019-08-06,respondent,"CJ America, Inc.","LEI, no parent, not US-listed","CJ America, Inc.",,no US line,False
+overseas,2734,cafc,2019-08-06,respondent,CJ CheilJedang Corp.,"LEI, no parent, not US-listed",CJ CheilJedang Corp.,,no US line,False
+overseas,2735,cafc,2019-08-06,respondent,Black Box Corporation of Pennsylvania,"LEI, no parent, not US-listed",Black Box Corporation of Pennsylvania,,no US line,False
+overseas,2739,cafc,2019-08-12,respondent,Ericsson Inc.,parent not US-listed,Telefonaktiebolaget L M Ericssons Stiftelse för främjandet av elektroteknisk forskning,,no US line,False
+overseas,2742,cafc,2019-08-14,respondent,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,2742,cafc,2019-08-14,petitioner,Aventis Pharma S.A.,"LEI, no parent, not US-listed",Aventis Pharma S.A.,,no US line,False
+overseas,2742,cafc,2019-08-14,respondent,"Sandoz, Inc.","LEI, no parent, not US-listed","Sandoz, Inc.",,no US line,False
+overseas,2742,cafc,2019-08-14,petitioner,"Sanofi-Aventis U.S., LLC","LEI, no parent, not US-listed","Sanofi-Aventis U.S., LLC",,no US line,False
+overseas,2742,cafc,2019-08-14,respondent,"BPI Labs, LLC","LEI, no parent, not US-listed","BPI Labs, LLC",,no US line,False
+overseas,2742,cafc,2019-08-14,respondent,"Belcher Pharmaceuticals, LLC","LEI, no parent, not US-listed","Belcher Pharmaceuticals, LLC",,no US line,False
+overseas,2742,cafc,2019-08-14,respondent,"Glenmark Pharmaceuticals Inc., USA",parent not US-listed,GLENMARK PHARMACEUTICALS LIMITED,,no US line,False
+overseas,2743,cafc,2019-08-15,respondent,"Orexigen Therapeutics, Inc.","LEI, no parent, not US-listed","Orexigen Therapeutics, Inc.",,no US line,False
+overseas,2748,cafc,2019-08-21,respondent,"Chamberlain Group, Inc.","LEI, no parent, not US-listed","Chamberlain Group, Inc.",,no US line,False
+overseas,2751,cafc,2019-08-29,petitioner,"Sandoz, Inc.","LEI, no parent, not US-listed","Sandoz, Inc.",,no US line,False
+overseas,2751,cafc,2019-08-29,respondent,"Allergan Sales, LLC","LEI, no parent, not US-listed","Allergan Sales, LLC",,no US line,False
+overseas,2751,cafc,2019-08-29,respondent,"Allergan, Inc.",parent not US-listed,Allergan plc,,no US line,False
+overseas,2753,cafc,2019-09-10,petitioner,"Capital One Bank (USA), National Association","LEI, no parent, not US-listed","Capital One Bank (USA), National Association",,no US line,False
+overseas,2760,cafc,2019-09-25,petitioner,"SIPCO, LLC","LEI, no parent, not US-listed","SIPCO, LLC",,no US line,False
+overseas,2762,cafc,2019-09-26,petitioner,"Trinity Manufacturing, LLC","LEI, no parent, not US-listed","Trinity Manufacturing, LLC",,no US line,False
+overseas,2763,cafc,2019-10-01,respondent,Arkema Inc.,"LEI, no parent, not US-listed",Arkema Inc.,,no US line,False
+overseas,2767,cafc,2019-10-03,respondent,Neapco Holdings LLC,"LEI, no parent, not US-listed",Neapco Holdings LLC,,no US line,False
+overseas,2768,cafc,2019-10-04,respondent,Apotex Inc.,"LEI, no parent, not US-listed",Apotex Inc.,,no US line,False
+overseas,2773,cafc,2019-10-17,respondent,"L'Oreal USA, Inc.",parent not US-listed,L'OREAL,LRLCF,figi hit,True
+overseas,2774,cafc,2019-10-17,petitioner,"Charleston Area Medical Center, Inc.","LEI, no parent, not US-listed","Charleston Area Medical Center, Inc.",,no US line,False
+overseas,2777,cafc,2019-10-29,petitioner,"Guarantee Company of North America, USA","LEI, no parent, not US-listed","Guarantee Company of North America, USA",,no US line,False
+overseas,2783,cafc,2019-11-07,petitioner,Telefonaktiebolaget LM Ericsson,"LEI, no parent, not US-listed",Telefonaktiebolaget LM Ericsson,,no US line,False
+overseas,2787,cafc,2019-11-08,petitioner,"Industrial Chemicals, Inc.","LEI, no parent, not US-listed","Industrial Chemicals, Inc.",,no US line,False
+overseas,2790,cafc,2019-11-14,petitioner,"John Anderson Farms, Inc.","LEI, no parent, not US-listed","John Anderson Farms, Inc.",,no US line,False
+overseas,2791,cafc,2019-11-15,petitioner,Koninklijke KPN N.V.,"LEI, no parent, not US-listed",Koninklijke KPN N.V.,,no US line,False
+overseas,2791,cafc,2019-11-15,respondent,Gemalto M2M GmbH,"LEI, no parent, not US-listed",Gemalto M2M GmbH,,no US line,False
+overseas,2791,cafc,2019-11-15,respondent,"LG Electronics, Inc.","LEI, no parent, not US-listed","LG Electronics, Inc.",,no US line,False
+overseas,2791,cafc,2019-11-15,respondent,"Telit Wireless Solutions, Inc.",parent not US-listed,TELIT COMMUNICATIONS PLC,,no US line,False
+overseas,2793,cafc,2019-11-19,respondent,Wargaming Group Limited,"LEI, no parent, not US-listed",Wargaming Group Limited,,no US line,False
+overseas,2795,cafc,2019-11-22,respondent,"ARRIS Group, Inc.",parent not US-listed,ARRIS INTERNATIONAL LIMITED,,no US line,False
+overseas,2795,cafc,2019-11-22,respondent,"Cox Communications, Inc.","LEI, no parent, not US-listed","Cox Communications, Inc.",,no US line,False
+overseas,2801,cafc,2019-12-05,petitioner,Telefonaktiebolaget LM Ericsson,"LEI, no parent, not US-listed",Telefonaktiebolaget LM Ericsson,,no US line,False
+overseas,2801,cafc,2019-12-05,petitioner,Ericsson Inc.,parent not US-listed,Telefonaktiebolaget L M Ericssons Stiftelse för främjandet av elektroteknisk forskning,,no US line,False
+overseas,2803,cafc,2019-12-12,respondent,"Chamberlain Group, Inc.","LEI, no parent, not US-listed","Chamberlain Group, Inc.",,no US line,False
+overseas,2803,cafc,2019-12-12,petitioner,Et Technology (Wuxi) Co. Ltd.,"LEI, no parent, not US-listed",Et Technology (Wuxi) Co. Ltd.,,no US line,False
+overseas,2806,cafc,2019-12-17,petitioner,"Chamberlain Group, Inc.","LEI, no parent, not US-listed","Chamberlain Group, Inc.",,no US line,False
+overseas,2808,cafc,2019-12-18,respondent,"SRAM, LLC","LEI, no parent, not US-listed","SRAM, LLC",,no US line,False
+overseas,2810,cafc,2019-12-27,petitioner,"Pernix Therapeutics, LLC","LEI, no parent, not US-listed","Pernix Therapeutics, LLC",,no US line,False
+overseas,2811,cafc,2019-12-27,petitioner,"DAI Global, LLC","LEI, no parent, not US-listed","DAI Global, LLC",,no US line,False
+overseas,2817,cafc,2020-01-10,petitioner,"Genentech, Inc.","LEI, no parent, not US-listed","Genentech, Inc.",,no US line,False
+overseas,2825,cafc,2020-01-30,petitioner,Koninklijke Philips N.V.,"LEI, no parent, not US-listed",Koninklijke Philips N.V.,,no US line,False
+overseas,2827,cafc,2020-02-04,petitioner,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,2836,cafc,2020-02-13,petitioner,"Serta Simmons Bedding, LLC","LEI, no parent, not US-listed","Serta Simmons Bedding, LLC",,no US line,False
+overseas,2839,cafc,2020-02-19,petitioner,Arctic Cat Inc.,"LEI, no parent, not US-listed",Arctic Cat Inc.,,no US line,False
+overseas,2839,cafc,2020-02-19,respondent,Bombardier Recreational Products Inc.,"LEI, no parent, not US-listed",Bombardier Recreational Products Inc.,,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,Adkins Energy LLC,"LEI, no parent, not US-listed",Adkins Energy LLC,,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"ACE Ethanol, LLC","LEI, no parent, not US-listed","ACE Ethanol, LLC",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"Big River Resources Galva, LLC","LEI, no parent, not US-listed","Big River Resources Galva, LLC",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"Big River Resources West Burlington, LLC","LEI, no parent, not US-listed","Big River Resources West Burlington, LLC",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"Bushmills Ethanol, Inc.","LEI, no parent, not US-listed","Bushmills Ethanol, Inc.",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"Cardinal Ethanol, LLC","LEI, no parent, not US-listed","Cardinal Ethanol, LLC",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"Flottweg Separation Technology, Inc.","LEI, no parent, not US-listed","Flottweg Separation Technology, Inc.",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"GEA Mechanical Equipment US, Inc.",parent not US-listed,GEA Group Aktiengesellschaft,,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"Guardian Energy, LLC","LEI, no parent, not US-listed","Guardian Energy, LLC",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"Iroquois Bio-Energy Company, LLC","LEI, no parent, not US-listed","Iroquois Bio-Energy Company, LLC",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"Lincolnland Agri-Energy, LLC","LEI, no parent, not US-listed","Lincolnland Agri-Energy, LLC",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"Lincolnway Energy, LLC","LEI, no parent, not US-listed","Lincolnway Energy, LLC",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"United Wisconsin Grain Producers, LLC","LEI, no parent, not US-listed","United Wisconsin Grain Producers, LLC",,no US line,False
+overseas,2842,cafc,2020-03-02,respondent,"Western New York Energy, LLC","LEI, no parent, not US-listed","Western New York Energy, LLC",,no US line,False
+overseas,2843,cafc,2020-03-02,petitioner,"ARRIS Group, Inc.",parent not US-listed,ARRIS INTERNATIONAL LIMITED,,no US line,False
+overseas,2843,cafc,2020-03-02,petitioner,ARRIS International plc,"LEI, no parent, not US-listed",ARRIS International plc,,no US line,False
+overseas,2843,cafc,2020-03-02,petitioner,"Technicolor USA, Inc.",parent not US-listed,Vantiva,,no US line,False
+overseas,2853,cafc,2020-03-13,petitioner,"Communications Test Design, Inc.","LEI, no parent, not US-listed","Communications Test Design, Inc.",,no US line,False
+overseas,2853,cafc,2020-03-13,respondent,"Contec, LLC",parent not US-listed,"CHL, LTD.",,no US line,False
+overseas,2855,cafc,2020-03-17,respondent,"Ariosa Diagnostics, Inc.","LEI, no parent, not US-listed","Ariosa Diagnostics, Inc.",,no US line,False
+overseas,2859,cafc,2020-03-27,respondent,"Harmoni International Spice, Inc.","LEI, no parent, not US-listed","Harmoni International Spice, Inc.",,no US line,False
+overseas,2859,cafc,2020-03-27,respondent,"Vessey and Company, Inc.","LEI, no parent, not US-listed","Vessey and Company, Inc.",,no US line,False
+overseas,2864,cafc,2020-04-07,respondent,Keith Manufacturing Co.,"LEI, no parent, not US-listed",Keith Manufacturing Co.,,no US line,False
+overseas,2865,cafc,2020-04-08,petitioner,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,2865,cafc,2020-04-08,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2865,cafc,2020-04-08,petitioner,"Mylan Pharmaceuticals, Inc.","LEI, no parent, not US-listed","Mylan Pharmaceuticals, Inc.",,no US line,False
+overseas,2865,cafc,2020-04-08,respondent,"Progenics Pharmaceuticals, Inc.","LEI, no parent, not US-listed","Progenics Pharmaceuticals, Inc.",,no US line,False
+overseas,2865,cafc,2020-04-08,respondent,"Salix Pharmaceuticals, Inc.","LEI, no parent, not US-listed","Salix Pharmaceuticals, Inc.",,no US line,False
+overseas,2869,cafc,2020-04-08,respondent,Lighting Science Group Corporation,"LEI, no parent, not US-listed",Lighting Science Group Corporation,,no US line,False
+overseas,2869,cafc,2020-04-08,petitioner,"Nicor, Inc.","LEI, no parent, not US-listed","Nicor, Inc.",,no US line,False
+overseas,2871,cafc,2020-04-09,petitioner,Nevro Corp.,"LEI, no parent, not US-listed",Nevro Corp.,,no US line,False
+overseas,2876,cafc,2020-04-14,respondent,Ericsson Inc.,parent not US-listed,Telefonaktiebolaget L M Ericssons Stiftelse för främjandet av elektroteknisk forskning,,no US line,False
+overseas,2876,cafc,2020-04-14,respondent,Telefonaktiebolaget LM Ericsson,"LEI, no parent, not US-listed",Telefonaktiebolaget LM Ericsson,,no US line,False
+overseas,2877,cafc,2020-04-14,petitioner,"Stratus Networks, Inc.","LEI, no parent, not US-listed","Stratus Networks, Inc.",,no US line,False
+overseas,2877,cafc,2020-04-14,respondent,UBTA-UBET Communications Inc.,"LEI, no parent, not US-listed",UBTA-UBET Communications Inc.,,no US line,False
+overseas,2880,cafc,2020-04-17,petitioner,"Cardionet, LLC","LEI, no parent, not US-listed","Cardionet, LLC",,no US line,False
+overseas,2887,cafc,2020-04-22,petitioner,"Hologic, Inc.","LEI, no parent, not US-listed","Hologic, Inc.",,no US line,False
+overseas,2893,cafc,2020-04-30,respondent,"LG Electronics, Inc.","LEI, no parent, not US-listed","LG Electronics, Inc.",,no US line,False
+overseas,2898,cafc,2020-05-08,petitioner,Eagle Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Eagle Pharmaceuticals Inc.,EGRX,figi hit,True
+overseas,2900,cafc,2020-05-14,respondent,"JA-RU, Inc.","LEI, no parent, not US-listed","JA-RU, Inc.",,no US line,False
+overseas,2900,cafc,2020-05-14,respondent,"Toys ""R"" Us-Delaware, Inc.",parent not US-listed,"Toys ""R"" Us, Inc.",,no US line,False
+overseas,2901,cafc,2020-05-15,respondent,William Demant Holding A/S,parent not US-listed,WILLIAM DEMANT FONDEN,,no US line,False
+overseas,2906,cafc,2020-05-20,respondent,"Activision Publishing, Inc.","LEI, no parent, not US-listed","Activision Publishing, Inc.",,no US line,False
+overseas,2922,cafc,2020-06-24,respondent,Canadian Solar International Limited,"LEI, no parent, not US-listed",Canadian Solar International Limited,,no US line,False
+overseas,2922,cafc,2020-06-24,respondent,"Canadian Solar Manufacturing (Changshu), Inc.","LEI, no parent, not US-listed","Canadian Solar Manufacturing (Changshu), Inc.",,no US line,False
+overseas,2926,cafc,2020-06-26,respondent,"C&D Zodiac, Inc","LEI, no parent, not US-listed","C&D Zodiac, Inc",,no US line,False
+overseas,2928,cafc,2020-07-01,petitioner,"Minted, LLC","LEI, no parent, not US-listed","Minted, LLC",,no US line,False
+overseas,2932,cafc,2020-07-06,petitioner,"Genentech, Inc.","LEI, no parent, not US-listed","Genentech, Inc.",,no US line,False
+overseas,2933,cafc,2020-07-08,petitioner,"Fitbit, Inc.","LEI, no parent, not US-listed","Fitbit, Inc.",,no US line,False
+overseas,2936,cafc,2020-07-14,petitioner,"Ono Pharmaceutical Co., Ltd.","LEI, no parent, not US-listed","Ono Pharmaceutical Co., Ltd.",OPHLF,figi hit,True
+overseas,2936,cafc,2020-07-14,respondent,"Dana-Farber Cancer Institute, Inc.","LEI, no parent, not US-listed","Dana-Farber Cancer Institute, Inc.",,no US line,False
+overseas,2938,cafc,2020-07-15,petitioner,"Yieh Phui Enterprise Co., Ltd.","LEI, no parent, not US-listed","Yieh Phui Enterprise Co., Ltd.",,no US line,False
+overseas,2949,cafc,2020-07-31,respondent,Neapco Holdings LLC,"LEI, no parent, not US-listed",Neapco Holdings LLC,,no US line,False
+overseas,2950,cafc,2020-07-31,respondent,"Cavium, LLC","LEI, no parent, not US-listed","Cavium, LLC",,no US line,False
+overseas,2951,cafc,2020-07-31,petitioner,"XY, LLC","LEI, no parent, not US-listed","XY, LLC",,no US line,False
+overseas,2951,cafc,2020-07-31,petitioner,"Inguran, LLC","LEI, no parent, not US-listed","Inguran, LLC",,no US line,False
+overseas,2953,cafc,2020-07-31,petitioner,"Takeda Pharmaceuticals U.S.A., Inc.",parent not US-listed,武田薬品工業株式会社,,no US line,False
+overseas,2953,cafc,2020-07-31,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,2954,cafc,2020-08-03,respondent,"Ariosa Diagnostics, Inc.","LEI, no parent, not US-listed","Ariosa Diagnostics, Inc.",,no US line,False
+overseas,2968,cafc,2020-08-20,petitioner,"Security People, Inc.","LEI, no parent, not US-listed","Security People, Inc.",,no US line,False
+overseas,2976,cafc,2020-08-27,respondent,"Genentech, Inc.","LEI, no parent, not US-listed","Genentech, Inc.",,no US line,False
+overseas,2980,cafc,2020-08-28,respondent,"OMG, Inc.","LEI, no parent, not US-listed","OMG, Inc.",,no US line,False
+overseas,2996,cafc,2020-10-13,respondent,Sanofi-Aventis U.S. LLC,"LEI, no parent, not US-listed",Sanofi-Aventis U.S. LLC,,no US line,False
+overseas,3004,cafc,2020-11-05,respondent,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,3004,cafc,2020-11-05,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,3007,cafc,2020-11-10,petitioner,C R Bard Inc.,"LEI, no parent, not US-listed",C R Bard Inc.,,no US line,False
+overseas,3008,cafc,2020-11-10,petitioner,Ferring B.V.,"LEI, no parent, not US-listed",Ferring B.V.,,no US line,False
+overseas,3008,cafc,2020-11-10,petitioner,Ferring International Center SA,"LEI, no parent, not US-listed",Ferring International Center SA,,no US line,False
+overseas,3008,cafc,2020-11-10,petitioner,Ferring Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Ferring Pharmaceuticals Inc.,,no US line,False
+overseas,3010,cafc,2020-11-17,petitioner,"SIPCO, LLC","LEI, no parent, not US-listed","SIPCO, LLC",,no US line,False
+overseas,3014,cafc,2020-11-25,respondent,"Twitter, Inc.","LEI, no parent, not US-listed","Twitter, Inc.",,no US line,False
+overseas,3019,cafc,2020-12-07,petitioner,Hamamatsu Photonics K.K.,"LEI, no parent, not US-listed",Hamamatsu Photonics K.K.,,no US line,False
+overseas,3028,cafc,2021-01-05,petitioner,Hong Kong uCloudlink Network Technology Limited,"LEI, no parent, not US-listed",Hong Kong uCloudlink Network Technology Limited,,no US line,False
+overseas,3035,cafc,2021-02-01,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,3039,cafc,2021-02-08,respondent,Maritz Holdings Inc.,"LEI, no parent, not US-listed",Maritz Holdings Inc.,,no US line,False
+overseas,3043,cafc,2021-02-11,respondent,Aventisub LLC,"LEI, no parent, not US-listed",Aventisub LLC,,no US line,False
+overseas,3043,cafc,2021-02-11,respondent,Sanofi-Aventis U.S. LLC,"LEI, no parent, not US-listed",Sanofi-Aventis U.S. LLC,,no US line,False
+overseas,3044,cafc,2021-02-12,petitioner,"Synchronoss Technologies, Inc.","LEI, no parent, not US-listed","Synchronoss Technologies, Inc.",,no US line,False
+overseas,3047,cafc,2021-02-19,respondent,"Morris & Associates, Inc.","LEI, no parent, not US-listed","Morris & Associates, Inc.",,no US line,False
+overseas,3050,cafc,2021-02-26,petitioner,"Creative Management Services, LLC","LEI, no parent, not US-listed","Creative Management Services, LLC",,no US line,False
+overseas,3051,cafc,2021-03-01,respondent,Bayer HealthCare LLC,parent not US-listed,Bayer Aktiengesellschaft,,no US line,False
+overseas,3051,cafc,2021-03-01,petitioner,Baxalta US Inc.,parent not US-listed,BAXALTA INCORPORATED,,no US line,False
+overseas,3053,cafc,2021-03-02,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,3053,cafc,2021-03-02,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,3058,cafc,2021-03-09,respondent,LG Electronics Inc.,"LEI, no parent, not US-listed",LG Electronics Inc.,,no US line,False
+overseas,3073,cafc,2021-04-06,petitioner,Wi-LAN Inc.,"LEI, no parent, not US-listed",Wi-LAN Inc.,,no US line,False
+overseas,3076,cafc,2021-04-13,petitioner,Deacero S.A.P.I. de C.V.,"LEI, no parent, not US-listed",Deacero S.A.P.I. de C.V.,,no US line,False
+overseas,3087,cafc,2021-05-11,respondent,"Oxford Nanopore Technologies, Inc.","LEI, no parent, not US-listed","Oxford Nanopore Technologies, Inc.",,no US line,False
+overseas,3087,cafc,2021-05-11,respondent,"Oxford Nanopore Technologies, Ltd.","LEI, no parent, not US-listed","Oxford Nanopore Technologies, Ltd.",,no US line,False
+overseas,3101,cafc,2021-06-03,respondent,"Overstock.com, Inc.","LEI, no parent, not US-listed","Overstock.com, Inc.",,no US line,False
+overseas,3101,cafc,2021-06-03,respondent,"Recreational Equipment, Inc.","LEI, no parent, not US-listed","Recreational Equipment, Inc.",,no US line,False
+overseas,3101,cafc,2021-06-03,respondent,"iMedia Brands, Inc.","LEI, no parent, not US-listed","iMedia Brands, Inc.",,no US line,False
+overseas,3108,cafc,2021-06-10,respondent,"China Manufacturers Alliance, LLC","LEI, no parent, not US-listed","China Manufacturers Alliance, LLC",,no US line,False
+overseas,3109,cafc,2021-06-11,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,3109,cafc,2021-06-11,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,3115,cafc,2021-07-13,respondent,Borusan Mannesmann Pipe U.S. Inc.,"LEI, no parent, not US-listed",Borusan Mannesmann Pipe U.S. Inc.,,no US line,False
+overseas,3116,cafc,2021-07-13,respondent,Sony Interactive Entertainment LLC,"LEI, no parent, not US-listed",Sony Interactive Entertainment LLC,,no US line,False
+overseas,3117,cafc,2021-07-14,petitioner,"TR International Trading Company, Inc.","LEI, no parent, not US-listed","TR International Trading Company, Inc.",,no US line,False
+overseas,3122,cafc,2021-07-20,petitioner,American Cast Iron Pipe Company,"LEI, no parent, not US-listed",American Cast Iron Pipe Company,,no US line,False
+overseas,3122,cafc,2021-07-20,petitioner,JSW Steel (USA) Inc.,parent not US-listed,JSW STEEL LIMITED,,no US line,False
+overseas,3122,cafc,2021-07-20,petitioner,Trinity Products LLC,"LEI, no parent, not US-listed",Trinity Products LLC,,no US line,False
+overseas,3128,cafc,2021-08-03,petitioner,LG Electronics Inc.,"LEI, no parent, not US-listed",LG Electronics Inc.,,no US line,False
+overseas,3128,cafc,2021-08-03,respondent,"Maxell, Ltd.","LEI, no parent, not US-listed","Maxell, Ltd.",MXLLF,figi hit,False
+overseas,3133,cafc,2021-08-11,respondent,Magseis FF LLC,"LEI, no parent, not US-listed",Magseis FF LLC,,no US line,False
+overseas,3142,cafc,2021-08-19,petitioner,"Trinity Manufacturing, LLC","LEI, no parent, not US-listed","Trinity Manufacturing, LLC",,no US line,False
+overseas,3144,cafc,2021-08-24,respondent,Dali Wireless Inc.,"LEI, no parent, not US-listed",Dali Wireless Inc.,,no US line,False
+overseas,3145,cafc,2021-08-25,petitioner,"DynCorp International, LLC","LEI, no parent, not US-listed","DynCorp International, LLC",,no US line,False
+overseas,3152,cafc,2021-08-31,petitioner,"Webco Industries, Inc.","LEI, no parent, not US-listed","Webco Industries, Inc.",WEBC,figi hit,True
+overseas,3152,cafc,2021-08-31,petitioner,"Zekelman Industries, Inc.","LEI, no parent, not US-listed","Zekelman Industries, Inc.",,no US line,False
+overseas,3155,cafc,2021-09-01,petitioner,"Belcher Pharmaceuticals, LLC","LEI, no parent, not US-listed","Belcher Pharmaceuticals, LLC",,no US line,False
+overseas,3158,cafc,2021-09-14,petitioner,CalAmp Corp.,"LEI, no parent, not US-listed",CalAmp Corp.,,no US line,False
+overseas,3159,cafc,2021-09-28,petitioner,"SRI International, Inc.","LEI, no parent, not US-listed","SRI International, Inc.",,no US line,False
+overseas,3160,cafc,2021-09-29,petitioner,"Vivint, Inc.","LEI, no parent, not US-listed","Vivint, Inc.",,no US line,False
+overseas,3166,cafc,2021-10-04,respondent,ABB Enterprise Software Inc.,parent not US-listed,株式会社 日立製作所,,no US line,False
+overseas,3167,cafc,2021-10-07,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,3167,cafc,2021-10-07,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,3169,cafc,2021-10-12,respondent,Nokia Solutions and Networks Oy,parent not US-listed,Nokia Oyj,NOKBF,figi hit,True
+overseas,3169,cafc,2021-10-12,respondent,Nokia of America Corporation,"LEI, no parent, not US-listed",Nokia of America Corporation,,no US line,False
+overseas,3178,cafc,2021-11-05,respondent,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,3178,cafc,2021-11-05,respondent,Mylan N.V.,"LEI, no parent, not US-listed",Mylan N.V.,,no US line,False
+overseas,3178,cafc,2021-11-05,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,3180,cafc,2021-11-12,petitioner,"Galperti, Inc.","LEI, no parent, not US-listed","Galperti, Inc.",,no US line,False
+overseas,3184,cafc,2021-11-30,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,3188,cafc,2021-12-08,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,3205,cafc,2022-01-21,respondent,Koki Holdings America Ltd.,"LEI, no parent, not US-listed",Koki Holdings America Ltd.,,no US line,False
+overseas,3207,cafc,2022-01-28,petitioner,Canadian Solar International Limited,"LEI, no parent, not US-listed",Canadian Solar International Limited,,no US line,False
+overseas,3207,cafc,2022-01-28,petitioner,"Canadian Solar Manufacturing (Changshu), Inc.","LEI, no parent, not US-listed","Canadian Solar Manufacturing (Changshu), Inc.",,no US line,False
+overseas,3212,cafc,2022-02-04,respondent,Wi-LAN Inc.,"LEI, no parent, not US-listed",Wi-LAN Inc.,,no US line,False
+overseas,3216,cafc,2022-02-09,petitioner,"Aspen Consulting, LLC","LEI, no parent, not US-listed","Aspen Consulting, LLC",,no US line,False
+overseas,3223,cafc,2022-02-22,petitioner,"Fairholme Funds, Inc.","LEI, no parent, not US-listed","Fairholme Funds, Inc.",,no US line,False
+overseas,3223,cafc,2022-02-22,petitioner,Appaloosa Investment Limited Partnership I,"LEI, no parent, not US-listed",Appaloosa Investment Limited Partnership I,,no US line,False
+overseas,3223,cafc,2022-02-22,petitioner,Azteca Partners LLC,"LEI, no parent, not US-listed",Azteca Partners LLC,,no US line,False
+overseas,3223,cafc,2022-02-22,petitioner,Mason Capital L.P.,"LEI, no parent, not US-listed",Mason Capital L.P.,,no US line,False
+overseas,3223,cafc,2022-02-22,petitioner,"Owl Creek Asia Master Fund, Ltd.","LEI, no parent, not US-listed","Owl Creek Asia Master Fund, Ltd.",,no US line,False
+overseas,3223,cafc,2022-02-22,petitioner,"Owl Creek Credit Opportunities Master Fund, L.P.","LEI, no parent, not US-listed","Owl Creek Credit Opportunities Master Fund, L.P.",,no US line,False
+overseas,3223,cafc,2022-02-22,petitioner,"Owl Creek Overseas Master Fund, Ltd.","LEI, no parent, not US-listed","Owl Creek Overseas Master Fund, Ltd.",,no US line,False
+overseas,3223,cafc,2022-02-22,petitioner,"Owl Creek SRI Master Fund, Ltd.","LEI, no parent, not US-listed","Owl Creek SRI Master Fund, Ltd.",,no US line,False
+overseas,3223,cafc,2022-02-22,petitioner,Palomino Fund Ltd.,"LEI, no parent, not US-listed",Palomino Fund Ltd.,,no US line,False
+overseas,3223,cafc,2022-02-22,petitioner,Palomino Master Ltd.,"LEI, no parent, not US-listed",Palomino Master Ltd.,,no US line,False
+overseas,3234,cafc,2022-03-08,respondent,"DENSO International America, Inc.",parent not US-listed,株式会社デンソー,,no US line,False
+overseas,3234,cafc,2022-03-08,respondent,DENSO TEN America Limited,parent not US-listed,株式会社デンソー,,no US line,False
+overseas,3234,cafc,2022-03-08,respondent,Panasonic Corporation of North America,parent not US-listed,パナソニックホールディングス株式会社,,no US line,False
+overseas,3234,cafc,2022-03-08,respondent,"Toyota Motor North America, Inc.","LEI, no parent, not US-listed","Toyota Motor North America, Inc.",,no US line,False
+overseas,3234,cafc,2022-03-08,respondent,"Toyota Motor Sales, U.S.A., Inc.","LEI, no parent, not US-listed","Toyota Motor Sales, U.S.A., Inc.",,no US line,False
+overseas,3235,cafc,2022-03-09,respondent,MPH Technologies Oy,"LEI, no parent, not US-listed",MPH Technologies Oy,,no US line,False
+overseas,3238,cafc,2022-03-14,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,3239,cafc,2022-03-15,respondent,Grains Research and Development Corporation,"LEI, no parent, not US-listed",Grains Research and Development Corporation,,no US line,False
+overseas,3242,cafc,2022-03-24,petitioner,"Hunting Titan, Inc.",parent not US-listed,HUNTING PLC,HNTIF,figi hit,True
+overseas,3248,cafc,2022-04-01,respondent,"Nintendo Co., Ltd.","LEI, no parent, not US-listed","Nintendo Co., Ltd.",NTDOF,figi hit,True
+overseas,3248,cafc,2022-04-01,respondent,Nintendo of America Inc.,"LEI, no parent, not US-listed",Nintendo of America Inc.,,no US line,False
+overseas,3248,cafc,2022-04-01,respondent,"Nintendo of America, Inc.","LEI, no parent, not US-listed","Nintendo of America, Inc.",,no US line,False
+overseas,3249,cafc,2022-04-04,petitioner,"Littelfuse, Inc.","LEI, no parent, not US-listed","Littelfuse, Inc.",LFUS,figi hit,True
+overseas,3260,cafc,2022-04-29,petitioner,"U.S. Oil Co., Inc.","LEI, no parent, not US-listed","U.S. Oil Co., Inc.",,no US line,False
+overseas,3260,cafc,2022-04-29,respondent,Sunoco Partners Marketing & Terminals L.P.,"LEI, no parent, not US-listed",Sunoco Partners Marketing & Terminals L.P.,,no US line,False
+overseas,3260,cafc,2022-04-29,petitioner,"U.S. Venture, Inc.","LEI, no parent, not US-listed","U.S. Venture, Inc.",,no US line,False
+overseas,3272,cafc,2022-05-24,respondent,Hitachi Energy USA Inc.,parent not US-listed,株式会社 日立製作所,,no US line,False
+overseas,3272,cafc,2022-05-24,respondent,ABB Enterprise Software Inc.,parent not US-listed,株式会社 日立製作所,,no US line,False
+overseas,3278,cafc,2022-06-09,petitioner,Borusan Mannesmann Pipe U.S. Inc.,"LEI, no parent, not US-listed",Borusan Mannesmann Pipe U.S. Inc.,,no US line,False
+overseas,3279,cafc,2022-06-13,respondent,"L'Oreal USA, Inc.",parent not US-listed,L'OREAL,LRLCF,figi hit,True
+overseas,3288,cafc,2022-07-06,petitioner,"Shanxi Pioneer Hardware Industrial Co., Ltd.","LEI, no parent, not US-listed","Shanxi Pioneer Hardware Industrial Co., Ltd.",,no US line,False
+overseas,3288,cafc,2022-07-06,petitioner,"Shanxi Yuci Broad Wire Products Co., Ltd.","LEI, no parent, not US-listed","Shanxi Yuci Broad Wire Products Co., Ltd.",,no US line,False
+overseas,3289,cafc,2022-07-11,petitioner,LG Electronics Inc.,"LEI, no parent, not US-listed",LG Electronics Inc.,,no US line,False
+overseas,3290,cafc,2022-07-13,respondent,Koninklijke Philips N.V.,"LEI, no parent, not US-listed",Koninklijke Philips N.V.,,no US line,False
+overseas,3290,cafc,2022-07-13,respondent,Philips RS North America LLC,parent not US-listed,Koninklijke Philips N.V.,,no US line,False
+overseas,3301,cafc,2022-08-11,petitioner,"Hologic, Inc.","LEI, no parent, not US-listed","Hologic, Inc.",,no US line,False
+overseas,3305,cafc,2022-08-12,petitioner,Kamstrup A/S,"LEI, no parent, not US-listed",Kamstrup A/S,,no US line,False
+overseas,3307,cafc,2022-08-18,petitioner,"Par Pharmaceutical, Inc.","LEI, no parent, not US-listed","Par Pharmaceutical, Inc.",,no US line,False
+overseas,3307,cafc,2022-08-18,respondent,"Eagle Pharmaceuticals, Inc.","LEI, no parent, not US-listed","Eagle Pharmaceuticals, Inc.",EGRX,figi hit,True
+overseas,3309,cafc,2022-08-26,petitioner,"Best Medical International, Inc.","LEI, no parent, not US-listed","Best Medical International, Inc.",,no US line,False
+overseas,3310,cafc,2022-08-29,petitioner,"Sutong Tire Resources, Inc.","LEI, no parent, not US-listed","Sutong Tire Resources, Inc.",,no US line,False
+overseas,3312,cafc,2022-08-29,petitioner,"Best Medical International, Inc.","LEI, no parent, not US-listed","Best Medical International, Inc.",,no US line,False
+overseas,3315,cafc,2022-09-07,respondent,LG Electronics Inc.,"LEI, no parent, not US-listed",LG Electronics Inc.,,no US line,False
+overseas,3317,cafc,2022-09-08,respondent,AM/NS Calvert LLC,"LEI, no parent, not US-listed",AM/NS Calvert LLC,,no US line,False
+overseas,3317,cafc,2022-09-08,respondent,"Edro Specialty Steels, Inc.",parent not US-listed,voestalpine AG,VLPNF,figi hit,True
+overseas,3317,cafc,2022-09-08,respondent,"Valbruna Slater Stainless, Inc.","LEI, no parent, not US-listed","Valbruna Slater Stainless, Inc.",,no US line,False
+overseas,3322,cafc,2022-09-23,petitioner,"Shanxi Pioneer Hardware Industrial Co., Ltd.","LEI, no parent, not US-listed","Shanxi Pioneer Hardware Industrial Co., Ltd.",,no US line,False
+overseas,3326,cafc,2022-09-28,respondent,"Kollective Technology, Inc.","LEI, no parent, not US-listed","Kollective Technology, Inc.",,no US line,False
+overseas,3327,cafc,2022-09-29,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,3335,cafc,2022-11-04,respondent,Motorola Mobility LLC,"LEI, no parent, not US-listed",Motorola Mobility LLC,,no US line,False
+overseas,3335,cafc,2022-11-04,respondent,Blackboard Inc.,"LEI, no parent, not US-listed",Blackboard Inc.,,no US line,False
+overseas,3337,cafc,2022-11-09,petitioner,"Sunset Healthcare Solutions, Inc.","LEI, no parent, not US-listed","Sunset Healthcare Solutions, Inc.",,no US line,False
+overseas,3355,cafc,2022-12-19,petitioner,"Plastipak Packaging, Inc.","LEI, no parent, not US-listed","Plastipak Packaging, Inc.",,no US line,False
+overseas,3355,cafc,2022-12-19,respondent,"Premium Waters, Inc.","LEI, no parent, not US-listed","Premium Waters, Inc.",,no US line,False
+overseas,3356,cafc,2022-12-20,respondent,LE Holdings LLC,"LEI, no parent, not US-listed",LE Holdings LLC,,no US line,False
+overseas,3358,cafc,2022-12-22,petitioner,"Genentech, Inc.","LEI, no parent, not US-listed","Genentech, Inc.",,no US line,False
+overseas,3358,cafc,2022-12-22,petitioner,"InterMune, Inc.","LEI, no parent, not US-listed","InterMune, Inc.",,no US line,False
+overseas,3371,cafc,2023-01-31,petitioner,Kaiser Foundation Health Plan Inc.,"LEI, no parent, not US-listed",Kaiser Foundation Health Plan Inc.,,no US line,False
+overseas,3373,cafc,2023-02-07,respondent,"Huttig Building Products, Inc.","LEI, no parent, not US-listed","Huttig Building Products, Inc.",,no US line,False
+overseas,3374,cafc,2023-02-08,respondent,"Huawei Device (Hong Kong) Co., Ltd.","LEI, no parent, not US-listed","Huawei Device (Hong Kong) Co., Ltd.",,no US line,False
+overseas,3374,cafc,2023-02-08,respondent,"Huawei Tech. Investment Co., Ltd.","LEI, no parent, not US-listed","Huawei Tech. Investment Co., Ltd.",,no US line,False
+overseas,3374,cafc,2023-02-08,respondent,"Huawei Technologies Co., Ltd.","LEI, no parent, not US-listed","Huawei Technologies Co., Ltd.",,no US line,False
+overseas,3374,cafc,2023-02-08,respondent,LG Electronics Inc.,"LEI, no parent, not US-listed",LG Electronics Inc.,,no US line,False
+overseas,3374,cafc,2023-02-08,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,3375,cafc,2023-02-08,petitioner,"Fishermen's Finest, Inc.","LEI, no parent, not US-listed","Fishermen's Finest, Inc.",,no US line,False
+overseas,3375,cafc,2023-02-08,petitioner,"North Pacific Fishing, Inc.",parent not US-listed,"FISHERMEN'S FINEST, INC.",,no US line,False
+overseas,3380,cafc,2023-02-15,respondent,"Hologic, Inc.","LEI, no parent, not US-listed","Hologic, Inc.",,no US line,False
+overseas,3382,cafc,2023-02-17,petitioner,"American Municipal Power, Inc.","LEI, no parent, not US-listed","American Municipal Power, Inc.",,no US line,False
+overseas,3395,cafc,2023-03-15,petitioner,Borusan Mannesmann Pipe U.S. Inc.,"LEI, no parent, not US-listed",Borusan Mannesmann Pipe U.S. Inc.,,no US line,False
+overseas,3408,cafc,2023-04-12,petitioner,UCB Pharma GmbH,parent not US-listed,U C B,,no US line,False
+overseas,3408,cafc,2023-04-12,petitioner,LTS Lohmann Therapie-Systeme AG,"LEI, no parent, not US-listed",LTS Lohmann Therapie-Systeme AG,,no US line,False
+overseas,3408,cafc,2023-04-12,petitioner,"UCB, Inc.","LEI, no parent, not US-listed","UCB, Inc.",,no US line,False
+overseas,3411,cafc,2023-04-12,petitioner,Al Ghurair Iron & Steel LLC,"LEI, no parent, not US-listed",Al Ghurair Iron & Steel LLC,,no US line,False
+overseas,3415,cafc,2023-04-19,respondent,Annora Pharma Private Limited,parent not US-listed,HETERO LABS LIMITED,,no US line,False
+overseas,3415,cafc,2023-04-19,respondent,Macleods Pharmaceuticals Ltd.,"LEI, no parent, not US-listed",Macleods Pharmaceuticals Ltd.,,no US line,False
+overseas,3415,cafc,2023-04-19,respondent,Pharmascience Inc.,"LEI, no parent, not US-listed",Pharmascience Inc.,,no US line,False
+overseas,3415,cafc,2023-04-19,respondent,Torrent Pharmaceuticals Ltd.,"LEI, no parent, not US-listed",Torrent Pharmaceuticals Ltd.,,no US line,False
+overseas,3417,cafc,2023-04-20,petitioner,Panduit Corp.,"LEI, no parent, not US-listed",Panduit Corp.,,no US line,False
+overseas,3418,cafc,2023-04-25,petitioner,Marcel Lauzon Inc.,"LEI, no parent, not US-listed",Marcel Lauzon Inc.,,no US line,False
+overseas,3418,cafc,2023-04-25,petitioner,Mobilier Rustique (Beauce) Inc.,"LEI, no parent, not US-listed",Mobilier Rustique (Beauce) Inc.,,no US line,False
+overseas,3418,cafc,2023-04-25,petitioner,Scierie Alexandre Lemay & Fils Inc.,"LEI, no parent, not US-listed",Scierie Alexandre Lemay & Fils Inc.,,no US line,False
+overseas,3426,cafc,2023-05-09,respondent,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,3427,cafc,2023-05-09,respondent,Sony Interactive Entertainment LLC,"LEI, no parent, not US-listed",Sony Interactive Entertainment LLC,,no US line,False
+overseas,3433,cafc,2023-05-23,respondent,OneSubsea LLC,"LEI, no parent, not US-listed",OneSubsea LLC,,no US line,False
+overseas,3442,cafc,2023-06-12,respondent,LG Electronics Inc.,"LEI, no parent, not US-listed",LG Electronics Inc.,,no US line,False
+overseas,3442,cafc,2023-06-12,respondent,"Samsung Electronics America, Inc.","LEI, no parent, not US-listed","Samsung Electronics America, Inc.",,no US line,False
+overseas,3442,cafc,2023-06-12,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,3446,cafc,2023-06-26,petitioner,"Spireon, Inc.","LEI, no parent, not US-listed","Spireon, Inc.",,no US line,False
+overseas,3447,cafc,2023-06-27,respondent,Nestle S.A.,"LEI, no parent, not US-listed",Nestle S.A.,,no US line,False
+overseas,3450,cafc,2023-07-05,petitioner,"Inguran, LLC","LEI, no parent, not US-listed","Inguran, LLC",,no US line,False
+overseas,3450,cafc,2023-07-05,respondent,Genus PLC,"LEI, no parent, not US-listed",Genus PLC,GENSF,figi hit,True
+overseas,3471,cafc,2023-09-07,respondent,"Cornerstone Building Brands, Inc.","LEI, no parent, not US-listed","Cornerstone Building Brands, Inc.",,no US line,False
+overseas,3475,cafc,2023-09-20,respondent,"Genentech, Inc.","LEI, no parent, not US-listed","Genentech, Inc.",,no US line,False
+overseas,3485,cafc,2023-10-19,petitioner,Genus PLC,"LEI, no parent, not US-listed",Genus PLC,GENSF,figi hit,True
+overseas,3489,cafc,2023-11-06,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,3492,cafc,2023-11-13,respondent,"EDF Renewables, Inc.","LEI, no parent, not US-listed","EDF Renewables, Inc.",,no US line,False
+overseas,3492,cafc,2023-11-13,respondent,Invenergy Renewables LLC,"LEI, no parent, not US-listed",Invenergy Renewables LLC,,no US line,False
+overseas,3499,cafc,2023-12-07,petitioner,H. Lundbeck A/S,parent not US-listed,LUNDBECKFONDEN,,no US line,False
+overseas,3499,cafc,2023-12-07,respondent,Macleods Pharmaceuticals Ltd.,"LEI, no parent, not US-listed",Macleods Pharmaceuticals Ltd.,,no US line,False
+overseas,3499,cafc,2023-12-07,petitioner,Takeda Pharmaceuticals International AG,parent not US-listed,武田薬品工業株式会社,,no US line,False
+overseas,3499,cafc,2023-12-07,petitioner,"Takeda Pharmaceuticals U.S.A., Inc.",parent not US-listed,武田薬品工業株式会社,,no US line,False
+overseas,3505,cafc,2023-12-26,petitioner,K-fee System GmbH,parent not US-listed,Krüger GmbH & Co. Kommanditgesellschaft,,no US line,False
+overseas,3507,cafc,2024-01-03,petitioner,"Philadelphia Energy Solutions Refining and Marketing, LLC","LEI, no parent, not US-listed","Philadelphia Energy Solutions Refining and Marketing, LLC",,no US line,False
+overseas,3511,cafc,2024-01-18,respondent,LG Electronics Inc.,"LEI, no parent, not US-listed",LG Electronics Inc.,,no US line,False
+overseas,3532,cafc,2024-03-05,respondent,Sanofi Pasteur Inc.,"LEI, no parent, not US-listed",Sanofi Pasteur Inc.,,no US line,False
+overseas,3532,cafc,2024-03-05,respondent,"SK Chemicals Co., Ltd.","LEI, no parent, not US-listed","SK Chemicals Co., Ltd.",,no US line,False
+overseas,3535,cafc,2024-03-06,petitioner,"Maxell, Ltd.","LEI, no parent, not US-listed","Maxell, Ltd.",MXLLF,figi hit,True
+overseas,3540,cafc,2024-03-27,respondent,"Stellar Trading Systems, Inc.","LEI, no parent, not US-listed","Stellar Trading Systems, Inc.",,no US line,False
+overseas,3540,cafc,2024-03-27,respondent,"Stellar Trading Systems, Ltd.","LEI, no parent, not US-listed","Stellar Trading Systems, Ltd.",,no US line,False
+overseas,3541,cafc,2024-03-27,petitioner,Inline Plastics Corp.,"LEI, no parent, not US-listed",Inline Plastics Corp.,,no US line,False
+overseas,3541,cafc,2024-03-27,respondent,"Lacerta Group, Inc.","LEI, no parent, not US-listed","Lacerta Group, Inc.",,no US line,False
+overseas,3541,cafc,2024-03-27,respondent,"Lacerta Group, LLC","LEI, no parent, not US-listed","Lacerta Group, LLC",,no US line,False
+overseas,3546,cafc,2024-04-04,respondent,"Mach7 Technologies, Inc.","LEI, no parent, not US-listed","Mach7 Technologies, Inc.",,no US line,False
+overseas,3548,cafc,2024-04-11,petitioner,"Salix Pharmaceuticals, Inc.","LEI, no parent, not US-listed","Salix Pharmaceuticals, Inc.",,no US line,False
+overseas,3548,cafc,2024-04-11,petitioner,Alfasigma S.p.A.,parent not US-listed,TURYTES S.P.A.,,no US line,False
+overseas,3548,cafc,2024-04-11,petitioner,"Salix Pharmaceuticals, Ltd.","LEI, no parent, not US-listed","Salix Pharmaceuticals, Ltd.",,no US line,False
+overseas,3564,cafc,2024-05-14,petitioner,Puritan Medical Products Company I LP,"LEI, no parent, not US-listed",Puritan Medical Products Company I LP,,no US line,False
+overseas,3572,cafc,2024-05-21,respondent,Nokia of America Corporation,"LEI, no parent, not US-listed",Nokia of America Corporation,,no US line,False
+overseas,3582,cafc,2024-06-21,petitioner,Marmen Energie Inc.,"LEI, no parent, not US-listed",Marmen Energie Inc.,,no US line,False
+overseas,3582,cafc,2024-06-21,petitioner,Marmen Inc.,"LEI, no parent, not US-listed",Marmen Inc.,,no US line,False
+overseas,3584,cafc,2024-06-21,respondent,Kindred Group plc,"LEI, no parent, not US-listed",Kindred Group plc,KNDGF,figi hit,True
+overseas,3586,cafc,2024-06-25,respondent,Hikma Pharmaceuticals PLC,"LEI, no parent, not US-listed",Hikma Pharmaceuticals PLC,HKMPF,figi hit,True
+overseas,3586,cafc,2024-06-25,petitioner,Amarin Pharmaceuticals Ireland Limited,"LEI, no parent, not US-listed",Amarin Pharmaceuticals Ireland Limited,,no US line,False
+overseas,3586,cafc,2024-06-25,petitioner,"Mochida Pharmaceutical Co., Ltd.","LEI, no parent, not US-listed","Mochida Pharmaceutical Co., Ltd.",MCPMF,figi hit,False
+overseas,3590,cafc,2024-07-15,petitioner,"Hilex Poly Co., LLC","LEI, no parent, not US-listed","Hilex Poly Co., LLC",,no US line,False
+overseas,3590,cafc,2024-07-15,petitioner,"L & J G Stickley, Inc.","LEI, no parent, not US-listed","L & J G Stickley, Inc.",,no US line,False
+overseas,3590,cafc,2024-07-15,petitioner,"Monterey Mushrooms, Inc.","LEI, no parent, not US-listed","Monterey Mushrooms, Inc.",,no US line,False
+overseas,3590,cafc,2024-07-15,petitioner,Roplast Industries Inc.,"LEI, no parent, not US-listed",Roplast Industries Inc.,,no US line,False
+overseas,3596,cafc,2024-07-26,respondent,Motorola Mobility LLC,"LEI, no parent, not US-listed",Motorola Mobility LLC,,no US line,False
+overseas,3604,cafc,2024-08-07,petitioner,"Encantada Apartments, LLC","LEI, no parent, not US-listed","Encantada Apartments, LLC",,no US line,False
+overseas,3604,cafc,2024-08-07,petitioner,"Intercoastal Yacht Club, LLC","LEI, no parent, not US-listed","Intercoastal Yacht Club, LLC",,no US line,False
+overseas,3604,cafc,2024-08-07,petitioner,"Villa Monterey Properties, LLC","LEI, no parent, not US-listed","Villa Monterey Properties, LLC",,no US line,False
+overseas,3608,cafc,2024-08-13,respondent,"EDF Renewables, Inc.","LEI, no parent, not US-listed","EDF Renewables, Inc.",,no US line,False
+overseas,3608,cafc,2024-08-13,respondent,Invenergy Renewables LLC,"LEI, no parent, not US-listed",Invenergy Renewables LLC,,no US line,False
+overseas,3609,cafc,2024-08-13,respondent,"MSN Pharmaceuticals, Inc.","LEI, no parent, not US-listed","MSN Pharmaceuticals, Inc.",,no US line,False
+overseas,3609,cafc,2024-08-13,respondent,Sun Pharmaceutical Industries Limited,"LEI, no parent, not US-listed",Sun Pharmaceutical Industries Limited,,no US line,False
+overseas,3623,cafc,2024-09-18,petitioner,"Astellas Pharma, Inc.","LEI, no parent, not US-listed","Astellas Pharma, Inc.",ALPMF,figi hit,True
+overseas,3624,cafc,2024-10-02,petitioner,Textor Maschinenbau GmbH,"LEI, no parent, not US-listed",Textor Maschinenbau GmbH,,no US line,False
+overseas,3624,cafc,2024-10-02,petitioner,Weber Maschinenbau GmbH Breidenbach,"LEI, no parent, not US-listed",Weber Maschinenbau GmbH Breidenbach,,no US line,False
+overseas,3624,cafc,2024-10-02,petitioner,Weber Maschinenbau GmbH Neubrandenburg,"LEI, no parent, not US-listed",Weber Maschinenbau GmbH Neubrandenburg,,no US line,False
+overseas,3634,cafc,2024-10-24,petitioner,"NexStep, Inc.","LEI, no parent, not US-listed","NexStep, Inc.",,no US line,False
+overseas,3635,cafc,2024-10-24,respondent,Telefonaktiebolaget LM Ericsson,"LEI, no parent, not US-listed",Telefonaktiebolaget LM Ericsson,,no US line,False
+overseas,3635,cafc,2024-10-24,petitioner,Motorola Mobility LLC,"LEI, no parent, not US-listed",Motorola Mobility LLC,,no US line,False
+overseas,3642,cafc,2024-12-06,respondent,Lupin Inc.,"LEI, no parent, not US-listed",Lupin Inc.,,no US line,False
+overseas,3644,cafc,2024-12-09,respondent,Canadian Solar International Limited,"LEI, no parent, not US-listed",Canadian Solar International Limited,,no US line,False
+overseas,3644,cafc,2024-12-09,respondent,"Canadian Solar Manufacturing (Changshu), Inc.","LEI, no parent, not US-listed","Canadian Solar Manufacturing (Changshu), Inc.",,no US line,False
+overseas,3660,cafc,2025-01-02,respondent,"3G Licensing, S.A.","LEI, no parent, not US-listed","3G Licensing, S.A.",,no US line,False
+overseas,3660,cafc,2025-01-02,petitioner,TCT Mobile International Limited,"LEI, no parent, not US-listed",TCT Mobile International Limited,,no US line,False
+overseas,3661,cafc,2025-01-03,respondent,CoorsTek Bioceramics LLC,"LEI, no parent, not US-listed",CoorsTek Bioceramics LLC,,no US line,False
+overseas,3665,cafc,2025-01-10,respondent,"MSN Pharmaceuticals, Inc.","LEI, no parent, not US-listed","MSN Pharmaceuticals, Inc.",,no US line,False
+overseas,3666,cafc,2025-01-13,respondent,Lancium LLC,"LEI, no parent, not US-listed",Lancium LLC,,no US line,False
+overseas,3667,cafc,2025-01-14,respondent,"Samsung Electronics Co., Ltd.","LEI, no parent, not US-listed","Samsung Electronics Co., Ltd.",SSNLF,figi hit,True
+overseas,3669,cafc,2025-01-24,petitioner,"Steuben Foods, Inc.","LEI, no parent, not US-listed","Steuben Foods, Inc.",,no US line,False
+overseas,3669,cafc,2025-01-24,respondent,HP Hood LLC,"LEI, no parent, not US-listed",HP Hood LLC,,no US line,False
+overseas,3670,cafc,2025-01-27,respondent,LG Electronics Inc.,"LEI, no parent, not US-listed",LG Electronics Inc.,,no US line,False
+overseas,3677,cafc,2025-02-07,petitioner,Trudell Medical International,"LEI, no parent, not US-listed",Trudell Medical International,,no US line,False
+overseas,3680,cafc,2025-02-11,petitioner,Pirelli Tire LLC,"LEI, no parent, not US-listed",Pirelli Tire LLC,,no US line,False
+overseas,3681,cafc,2025-02-13,respondent,"Iljin Holdings Co., Ltd.","LEI, no parent, not US-listed","Iljin Holdings Co., Ltd.",,no US line,False
+overseas,3683,cafc,2025-02-27,respondent,"CP Kelco U.S., Inc.","LEI, no parent, not US-listed","CP Kelco U.S., Inc.",,no US line,False
+overseas,3686,cafc,2025-03-04,respondent,LG Electronics Inc.,"LEI, no parent, not US-listed",LG Electronics Inc.,,no US line,False
+overseas,3688,cafc,2025-03-05,respondent,"KISS Nail Products, Inc.","LEI, no parent, not US-listed","KISS Nail Products, Inc.",,no US line,False
+overseas,3688,cafc,2025-03-05,respondent,Qingdao Hollyren Cosmetics Co. Ltd.,"LEI, no parent, not US-listed",Qingdao Hollyren Cosmetics Co. Ltd.,,no US line,False
+overseas,3691,cafc,2025-03-06,petitioner,"ImmunoGen, Inc.","LEI, no parent, not US-listed","ImmunoGen, Inc.",,no US line,False
+overseas,3696,cafc,2025-03-10,petitioner,TCT Mobile International Limited,"LEI, no parent, not US-listed",TCT Mobile International Limited,,no US line,False
+overseas,3699,cafc,2025-03-13,petitioner,Mylan Inc.,"LEI, no parent, not US-listed",Mylan Inc.,,no US line,False
+overseas,3699,cafc,2025-03-13,petitioner,Mylan Pharmaceuticals Inc.,"LEI, no parent, not US-listed",Mylan Pharmaceuticals Inc.,,no US line,False
+overseas,3699,cafc,2025-03-13,petitioner,Sun Pharmaceutical Industries Limited,"LEI, no parent, not US-listed",Sun Pharmaceutical Industries Limited,,no US line,False
+overseas,3703,cafc,2025-03-19,petitioner,"Dollar Financial Group, Inc.","LEI, no parent, not US-listed","Dollar Financial Group, Inc.",,no US line,False
+overseas,3705,cafc,2025-03-19,respondent,"DMF, Inc.","LEI, no parent, not US-listed","DMF, Inc.",,no US line,False
+overseas,3706,cafc,2025-03-19,petitioner,"Associated Energy Group, LLC","LEI, no parent, not US-listed","Associated Energy Group, LLC",,no US line,False
+overseas,3711,cafc,2025-03-24,petitioner,"Barlow Family Farms, L.P.","LEI, no parent, not US-listed","Barlow Family Farms, L.P.",,no US line,False
+overseas,3717,cafc,2025-04-08,petitioner,"Azurity Pharmaceuticals, Inc.","LEI, no parent, not US-listed","Azurity Pharmaceuticals, Inc.",,no US line,False
+overseas,3723,cafc,2025-04-22,petitioner,Marmen Energie Inc.,"LEI, no parent, not US-listed",Marmen Energie Inc.,,no US line,False
+overseas,3723,cafc,2025-04-22,petitioner,Marmen Inc.,"LEI, no parent, not US-listed",Marmen Inc.,,no US line,False
+overseas,3734,cafc,2025-05-07,respondent,"Concert Pharmaceuticals, Inc.","LEI, no parent, not US-listed","Concert Pharmaceuticals, Inc.",,no US line,False
+overseas,3747,cafc,2025-06-05,petitioner,La Molisana S.p.A.,parent not US-listed,FRATELLI FERRO - SEMOLERIE MOLISANE S.R.L.,,no US line,False
+overseas,3758,cafc,2025-06-16,respondent,"Nintendo Co., Ltd.","LEI, no parent, not US-listed","Nintendo Co., Ltd.",NTDOF,figi hit,True
+overseas,3758,cafc,2025-06-16,respondent,Nintendo of America Inc.,"LEI, no parent, not US-listed",Nintendo of America Inc.,,no US line,False
+overseas,3759,cafc,2025-06-17,petitioner,Ilsenburger Grobblech GmbH,parent not US-listed,Salzgitter Aktiengesellschaft,,no US line,False
+overseas,3759,cafc,2025-06-17,petitioner,Salzgitter Flachstahl GmbH,parent not US-listed,Salzgitter Aktiengesellschaft,,no US line,False
+overseas,3759,cafc,2025-06-17,petitioner,Salzgitter Mannesmann Grobblech GmbH,parent not US-listed,Salzgitter Aktiengesellschaft,,no US line,False
