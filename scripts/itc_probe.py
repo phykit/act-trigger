@@ -68,7 +68,8 @@ def listed_index():
     idx: dict[str, list] = {}
     e = pd.read_csv("data/appeals/edgar_company_tickers.csv", dtype=str)
     for r in e.itertuples():
-        idx.setdefault(normalise_v2(r.title), []).append((r.ticker.replace(".", "-"), "US"))
+        if isinstance(r.ticker, str) and isinstance(r.title, str):   # some EDGAR rows have no ticker
+            idx.setdefault(normalise_v2(r.title), []).append((r.ticker.replace(".", "-"), "US"))
     for ex in EXCH:
         for kind in ("", "&delisted=1"):
             f = OUT / f"eodhd_{ex}{'_delisted' if kind else ''}.csv"
