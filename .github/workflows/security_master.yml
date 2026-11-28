@@ -1,0 +1,45 @@
+# EODHD symbol lists (US and LSE, active and delisted) and a counts-only survivorship probe. Names only; no prices.
+name: security-master
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [resolver-probe]
+    paths:
+      - "scripts/security_master.py"
+      - ".github/workflows/security_master.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  master:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      EODHD_API_KEY: ${{ secrets.EODHD_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pandas numpy scipy requests lxml
+      - name: Check key (never prints the value)
+        run: if [ -n "$EODHD_API_KEY" ]; then echo "EODHD_API_KEY present"; else echo "EODHD_API_KEY missing: add it under Settings, Secrets and variables, Actions"; exit 1; fi
+      - name: Fetch lists and probe
+        run: |
+          mkdir -p data/resolver
+          set -o pipefail
+          python scripts/security_master.py 2>&1 | tee data/resolver/security_master.log
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/resolver/ 2>/dev/null || exit 0
+          git commit -m "Security master and survivorship probe $(date -u +%FT%H:%MZ) [skip ci]" || exit 0
+          ok=0; for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; sleep 10; done; [ "$ok" = 1 ] || { echo "push failed after retries"; exit 1; }
