@@ -26,6 +26,8 @@ OUT = Path("data/eu"); OUT.mkdir(parents=True, exist_ok=True)
 EP = "https://publications.europa.eu/webapi/rdf/sparql"
 UA = {"User-Agent": "act-trigger research", "Accept": "application/sparql-results+json"}
 YEARS = range(2003, 2027)
+T0 = time.time()
+GLEIF_SECONDS = float(__import__("os").environ.get("EU_GLEIF_SECONDS", 1.5 * 3600))  # after this, tier N only
 INSTITUTIONS = r"(European (Union )?Intellectual Property Office|Office for Harmonisation|European Commission|Commission|Council|European Parliament|European Central Bank|Single Resolution Board|European Chemicals Agency|European Medicines Agency|Kingdom|Republic|Federal Republic|Ireland|Hungary|Romania|Luxembourg|Grand Duchy|EUIPO|OHIM)"
 
 
@@ -94,7 +96,8 @@ def main():
                 hit = ip.live_line(idx.get(normalise_v2(nm), []), j.date)
                 if hit:
                     tier, (code, ex) = "N", hit
-                else:
+                elif not re.search(r"trade ?mark", j.title, re.I) and time.time() - T0 < GLEIF_SECONDS:
+                    # GLEIF only for non-trademark cases and within the time budget (1.05 s a call)
                     ent = gleif_entity(g, nm)
                     if ent and ent.get("status") == "found":
                         par = gleif_parent(g, ent["lei"])
@@ -130,7 +133,7 @@ def main():
                       f"{int(us.trademark.sum())}; on or after 2023-01-01: {int((us.date >= '2023-01-01').sum())}.",
                   "By tier: " + str(us.tier.value_counts().to_dict()),
                   "Other exchanges (not counted): " + str(m[m.exchange != 'US'].exchange.value_counts().to_dict()),
-                  "Most frequent: " + "; ".join(f"{k} ({n})" for k, n in us.code.value_counts().head(20).items())]
+                  f"GLEIF stage stopped by time budget: {time.time() - T0 >= GLEIF_SECONDS}. " + "Most frequent: " + "; ".join(f"{k} ({n})" for k, n in us.code.value_counts().head(20).items())]
     lines += ["", "Reading: candidate events, not reacting events. They would join the pooled Moon-T only under the "
                   "frozen specification; none has been seen by Earth, Moon or Tide."]
     (OUT / "eu_probe_summary.md").write_text("\n".join(lines) + "\n")
