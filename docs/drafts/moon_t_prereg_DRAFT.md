@@ -50,7 +50,7 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
 17. **Support.** Mean SN above zero; Holm-adjusted p below 0.05; median SN above zero; mean SN after removing the largest 5% of events above zero; at least n* confirmatory reacting events with costs.
 18. **SUPPORT (GROSS ONLY)**, **Kill**, **Unscorable** (fewer than n* events) and **Inconclusive**: as Tide.
 19. **Holdout and forward.** A Support goes to paper trading only if the holdout's mean SN is also above zero. From the day this specification is frozen, the resolver runs inside Air, and every forward parent event is logged with its quoted spread and borrow availability from an Interactive Brokers paper account.
-20. **Variants reported, never deciding.** Long-only; raw (unscaled) mean N; by tier (A, B1, B2, C); by court; calibration events alone; GLEIF links without start dates.
+20. **Variants reported, never deciding.** Long-only; raw (unscaled) mean N; by tier (A, B1, B2, C); by court; calibration events alone; GLEIF links without start dates; bootstrap clustered by parent firm; at most five events per parent.
 
 ## Known limitations (stated before the run)
 
@@ -59,10 +59,16 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
 - Entry at the close of day +1 forgoes continuation on day +1 where the decision was public earlier.
 - Borrow cost is not estimated; the long-only variant shows what survives without shorts.
 - Decisions of the same date are clustered in the bootstrap, but common industry shocks across dates are not modelled.
+- Tier C (AI coders): model recall of corporate ownership can be wrong or anachronistic. Mitigated by the calibration gate (precision of accepted links at least 0.90, false links on known-unlisted parents at most 0.10), agreement of two blind coders, and the requirement that the named US line traded on the ruling date. The coders see no prices but may know a case's outcome; they are asked only about ownership. Tier C is reported as its own variant (rule 20).
+- Acquirers (rule 16a): the target's last EODHD trading date is the proxy for completion of its acquisition, so links near completion can be misdated by a few days.
+- ADR and OTC lines found through OpenFIGI are thin; spreads are within the cost gate, but borrow is often unavailable. The long-only variant shows what survives without shorts.
+- Concentration: a few parents (for example Dr. Reddy's and Alphabet) carry many events, which clustering by date does not address. Reported, never deciding: a bootstrap clustered by parent firm, and the result with at most five events per parent.
+- Shortfall: if confirmatory reacting events fall below n*, the result is Unscorable. delta is not relaxed and no resolver tier is added after any price is read.
+- Rule 16a requires a closing price on day 0 and on 260 trading days before it; the 28 November count checked only that the line traded on the ruling date, so the confirmatory count under 16a will be lower.
 
 ## Operator inputs (required before freezing)
 
 1. **delta**, the minimum scaled effect worth trading. Set by the operator on 28 November 2026: 0.25 (a quarter of the stock's five-day residual volatility; about 0.65% for a stock with 1.15% daily residual volatility).
 2. **Deployability**: at least 25 confirmatory events a year. Accepted by the operator, 28 November 2026.
 3. **Sizing for the paper log**: inverse volatility, 5% of reference capital at the median sigma, at most four concurrent events. Accepted by the operator, 28 November 2026.
-4. **Pre-mortem**: ratify or amend the limitations above.
+4. **Pre-mortem**: the limitations above, including the six added on 28 November 2026 (Tier C, acquirer dates, thin ADR lines, parent concentration, shortfall, rule 16a history), ratified by the operator on 28 November 2026.
