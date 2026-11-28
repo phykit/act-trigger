@@ -1,6 +1,6 @@
 # Tier A probe: Federal Circuit certificates of interest (counts only, no prices)
 
-Run 2026-11-28 20:37 UTC. CourtListener calls 1; responses by status {}. Stopped at the time limit; rerun to continue from the cache.
+Run 2026-11-28 21:00 UTC. CourtListener calls 1; responses by status {}. Stopped at the time limit; rerun to continue from the cache.
 
 | Measure | Count |
 | --- | --- |

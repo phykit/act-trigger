@@ -1,10 +1,10 @@
 cert probe: 1804 Federal Circuit rulings with a company side
-CourtListener 429; Retry-After 27168s: stopping cleanly, cache kept for the next run
+CourtListener 429; Retry-After 25743s: stopping cleanly, cache kept for the next run
 /home/runner/work/act-trigger/act-trigger/scripts/cert_probe.py:206: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   f"Run {dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC. CourtListener calls {cl.calls}; responses by status {dict(cl.status)}."
 # Tier A probe: Federal Circuit certificates of interest (counts only, no prices)
 
-Run 2026-11-28 20:37 UTC. CourtListener calls 1; responses by status {}. Stopped at the time limit; rerun to continue from the cache.
+Run 2026-11-28 21:00 UTC. CourtListener calls 1; responses by status {}. Stopped at the time limit; rerun to continue from the cache.
 
 | Measure | Count |
 | --- | --- |
