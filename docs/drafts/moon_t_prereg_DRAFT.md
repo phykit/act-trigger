@@ -1,0 +1,67 @@
+# DRAFT, not frozen: Project Moon-T (the parent channel, tested as a trade net of costs)
+
+Status: draft of 28 November 2026 for operator review. It is not a specification until it is copied to `prereg/moon_t_prereg.md`, hashed and committed, and nothing under it may be run before then. The operator inputs in the last section must be filled first.
+
+## Question
+
+When the party to an appellate or PTAB decision is a subsidiary of a listed company, and the parent's share price makes a large idiosyncratic move over the two days the decision is published, does the move continue over the following five trading days by enough to pay for trading it?
+
+## What the analyst has seen (disclosure)
+
+1. Moon (Supreme Court parents, run 4): 37 events, mean signed drift +2.57% (p 0.026), +1.11% without NantKwest, median +0.6% to +0.8%, before costs.
+2. Earth v2's parent arm: 11 reacting events, +6.63% (p 0.082).
+3. Earth v2's direct-party reacting events: per-event standard deviation of signed five-day drift about 16%; Moon's about 10%.
+4. Resolver probe counts (`data/resolver/probe_summary.md`), which contain no prices or returns.
+
+Every event in items 1 and 2 is a calibration event (rule 6) and is excluded from the confirmatory sample.
+
+## Universe
+
+1. Rulings: the Earth v2 universe (`data/appeals/universe.csv`): Supreme Court October Terms 2005 to 2024 from SCDB, and Federal Circuit precedential opinions 1 April 2013 to 30 June 2025 from GovInfo.
+2. PTAB final written decisions, 1 January 2014 to 30 June 2025, from the Tide fetch (`data/tide/ptab_decisions.csv`), with each side's real parties in interest as listed in the mandatory notices.
+3. Holdout: decisions dated 1 January 2023 onwards. They are reported separately and never pooled with the primary sample.
+
+## Parent events (the resolver)
+
+4. A parent event is a side whose named party is not itself a listed issuer but is resolved to a listed parent by one of these links, each in force on day 0:
+   - **A, court disclosure.** The parent named in that party's Federal Circuit certificate of interest, Supreme Court Rule 29.6 statement or PTAB mandatory notice, filed before day 0.
+   - **B1, Exhibit 21.** As Earth v2 item 6: the listed filer whose Exhibit 21, in a 10-K filed in the three years to day 0, names the party (one filer with all hits, or at least 80% of at least three).
+   - **B2, GLEIF.** The party's LEI, matched by normalised legal or other name to a single record, and its ultimate (else direct) accounting consolidating parent, where the relationship period starts on or before day 0 and has not ended. A link without a start date is excluded from the confirmatory sample and reported as a sensitivity.
+   - **C, AI resolution.** Two independent AI coders, blind to prices, each citing a source document dated before day 0; accepted only if both name the same listed parent.
+5. Where tiers disagree, the highest tier wins (A, then B1, then B2, then C), and the disagreement is counted.
+6. **Calibration events.** Any (ticker, day 0) that appears among Moon run 4's 37 events or Earth v2's reacting events (either arm) is a calibration event. Calibration events are reported but excluded from every confirmatory statistic.
+7. **Security master and prices.** EDGAR's current company list plus EODHD's active and delisted US lists, matched on normalised name and listing dates; daily prices from EODHD. A parent listed only outside the US is out of scope.
+8. One event per (ticker, day 0); the overlap rule of Tide item 5 applies.
+
+## Definitions
+
+9. **Market model, sigma, timing and screens.** As Tide items 1 and 2 (two-day reaction R = AR(0) + AR(+1); z = R / (sigma x sqrt 2); reacting if |z| >= 2; SPY within plus or minus 2% on both days; no 8-K item 2.02 within two business days). Entry at the close of day +1 for every court, because no historical source timestamps the decisions.
+10. **Gross return.** G = sign(R) x CAR(+2, +6), beta-hedged with SPY.
+11. **Cost.** The cost gate (`prereg/cost_gate_prereg.md`) as Tide item 5: N = G minus twice the Corwin and Schultz spread on the stock and |beta| times twice SPY's.
+12. **Volatility-scaled net return (the tradeable statistic).** SN = N / (sigma x sqrt 5), with sigma the stock's trailing 60-day residual volatility lagged one day. This is the return of a position sized to equal risk across events.
+13. **Reference dispersion.** The standard deviation of the scaled five-day residual return over the same companies' non-event days (the control days of Tide item 6), computed before any event return. It sets the event count required by rule 16.
+
+## Statistics and decision rule
+
+14. **Inference.** A bootstrap over events clustered by day 0 (all events sharing a date are drawn together), 10,000 draws, seed 20261128; one-sided p is the share of draws at or below zero. The Kolari and Pynnonen adjusted test is reported beside it.
+15. **Family.** Moon-T and Tide v1's PTAB final-written-decision arm are one family. Holm at 5%: the smaller p is tested at 0.025, the larger at 0.05.
+16. **Required events.** n* = ((1.645 + 0.842) x D / delta)^2, where D is the reference dispersion (rule 13) and delta is the operator's minimum scaled effect worth trading. It is computed and recorded before any event return is read.
+17. **Support.** Mean SN above zero; Holm-adjusted p below 0.05; median SN above zero; mean SN after removing the largest 5% of events above zero; at least n* confirmatory reacting events with costs.
+18. **SUPPORT (GROSS ONLY)**, **Kill**, **Unscorable** (fewer than n* events) and **Inconclusive**: as Tide.
+19. **Holdout and forward.** A Support goes to paper trading only if the holdout's mean SN is also above zero. From the day this specification is frozen, the resolver runs inside Air, and every forward parent event is logged with its quoted spread and borrow availability from an Interactive Brokers paper account.
+20. **Variants reported, never deciding.** Long-only; raw (unscaled) mean N; by tier (A, B1, B2, C); by court; calibration events alone; GLEIF links without start dates.
+
+## Known limitations (stated before the run)
+
+- Survivorship: EODHD's delisted coverage is incomplete; the share of parties resolved to a parent with no price history is reported.
+- GLEIF reports current structures with relationship periods that are not always complete; links without dates are excluded from the confirmatory sample.
+- Entry at the close of day +1 forgoes continuation on day +1 where the decision was public earlier.
+- Borrow cost is not estimated; the long-only variant shows what survives without shorts.
+- Decisions of the same date are clustered in the bootstrap, but common industry shocks across dates are not modelled.
+
+## Operator inputs (required before freezing)
+
+1. **delta**, the minimum scaled effect worth trading. Proposed: 0.25 (a quarter of the stock's five-day residual volatility; about 0.65% for a stock with 1.15% daily residual volatility).
+2. **Deployability**: at least 25 confirmatory events a year. Proposed as in the Tide memo.
+3. **Sizing for the paper log**: inverse volatility, 5% of reference capital at the median sigma, at most four concurrent events. Proposed.
+4. **Pre-mortem**: ratify or amend the limitations above.
