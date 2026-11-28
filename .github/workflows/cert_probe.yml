@@ -8,6 +8,7 @@ on:
     paths:
       - "scripts/cert_probe.py"
       - ".github/workflows/cert_probe.yml"
+      - "data/resolver/cert_probe_trigger.txt"   # touched once a day to resume within the free allowance
 
 permissions:
   contents: write

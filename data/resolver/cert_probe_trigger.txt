@@ -1,0 +1,1 @@
+resume log (one line per daily restart)
