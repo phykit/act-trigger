@@ -1,0 +1,30 @@
+# Tier C calibration
+
+Coders: A = claude-sonnet-5-5, B = claude-haiku-5-5 (blind to each other). Spend so far: $2.35 (cap $36).
+
+| Measure | Value |
+| --- | --- |
+| Positives (known listed parent) | 250 |
+| Accepted links on positives | 84 |
+| Correct among accepted (precision) | 0.952 (gate >= 0.9) |
+| Coverage (correct / positives) | 0.320 |
+| Coder A alone correct | 0.584 |
+| Coder B alone correct | 0.336 |
+| Negatives (parent known, not US-listed) | 60 |
+| False links on negatives | 0.050 (gate <= 0.1) |
+| Call errors (A, B) | 103, 208: ['no json'] |
+
+Gate: PASSED - full run proceeds.
+
+Wrong accepted links (name, gold, accepted): Momenta Pharmaceuticals Inc. (JNJ vs MNTA); Momenta Pharmaceuticals, Inc. (JNJ vs MNTA); ChromaDex, Inc. (NAGE vs CDXC); Callidus Software, Inc. (SAP vs CALD)
+# Tier C full run (counts only)
+
+Total spend: $28.45 of cap $36.
+
+| Measure | Sides | Rulings | Tickers |
+| --- | --- | --- | --- |
+| Sides coded | 3642 | 1670 | |
+| Accepted (both agree, US line trading on ruling date) | 123 | 110 | 64 |
+
+Accepted by court: {'cafc': 109, 'scotus': 14}; on or after 2023-01-01: 8.
+Most frequent: NVS (12); PFE (12); GOOGL (8); GOOG (4); CTXS (4); T (3); USB (3); QCOM (3); AMZN (3); VZ (3); CMCSA (3); JPM (2); WMT (2); BAC (2); ETR (2)
