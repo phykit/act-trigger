@@ -29,7 +29,8 @@ jobs:
           python-version: "3.12"
       - run: pip install --quiet pandas numpy scipy requests lxml
       - name: Check key (never prints the value)
-        run: if [ -n "$EODHD_API_KEY" ]; then echo "EODHD_API_KEY present"; else echo "EODHD_API_KEY missing: add it under Settings, Secrets and variables, Actions"; exit 1; fi
+        run: |
+          if [ -n "$EODHD_API_KEY" ]; then echo "EODHD_API_KEY present"; else echo "EODHD_API_KEY missing - add it under Settings, Secrets and variables, Actions"; exit 1; fi
       - name: Fetch lists and probe
         run: |
           mkdir -p data/resolver
