@@ -18,7 +18,7 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
 ## Universe
 
 1. Rulings: the Earth v2 universe (`data/appeals/universe.csv`): Supreme Court October Terms 2005 to 2024 from SCDB, and Federal Circuit precedential opinions 1 April 2013 to 30 June 2025 from GovInfo.
-2. PTAB final written decisions, 1 January 2014 to 30 June 2025, from the Tide fetch (`data/tide/ptab_decisions.csv`), with each side's real parties in interest as listed in the mandatory notices.
+2. PTAB final written decisions are deferred with Tide (operator decision, 28 November 2026: the USPTO key moves to a later phase). Moon-T v1 covers the Supreme Court and the Federal Circuit only; PTAB would enter only as a separately frozen Moon-T v2.
 3. Holdout: decisions dated 1 January 2023 onwards. They are reported separately and never pooled with the primary sample.
 
 ## Parent events (the resolver)
@@ -44,7 +44,8 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
 ## Statistics and decision rule
 
 14. **Inference.** A bootstrap over events clustered by day 0 (all events sharing a date are drawn together), 10,000 draws, seed 20261128; one-sided p is the share of draws at or below zero. The Kolari and Pynnonen adjusted test is reported beside it.
-15. **Family.** Moon-T and Tide v1's PTAB final-written-decision arm are one family. Holm at 5%: the smaller p is tested at 0.025, the larger at 0.05.
+15. **Family.** Moon-T and Tide v1's PTAB final-written-decision arm are one family. Holm at 5%: the smaller p is tested at 0.025, the larger at 0.05. If Moon-T is run before Tide, it is tested at 0.025 now, and Tide later at 0.025 unless Moon-T is not supported, in which case Tide is tested at 0.05.
+16a. **Delisted lines.** A party matched to a delisted EODHD line is used only if that line has a closing price on day 0 and on 260 trading days before it; otherwise the parent link (B1 or B2) applies. Counts of each case are reported.
 16. **Required events.** n* = ((1.645 + 0.842) x D / delta)^2, where D is the reference dispersion (rule 13) and delta is the operator's minimum scaled effect worth trading. It is computed and recorded before any event return is read.
 17. **Support.** Mean SN above zero; Holm-adjusted p below 0.05; median SN above zero; mean SN after removing the largest 5% of events above zero; at least n* confirmatory reacting events with costs.
 18. **SUPPORT (GROSS ONLY)**, **Kill**, **Unscorable** (fewer than n* events) and **Inconclusive**: as Tide.
@@ -61,7 +62,7 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
 
 ## Operator inputs (required before freezing)
 
-1. **delta**, the minimum scaled effect worth trading. Proposed: 0.25 (a quarter of the stock's five-day residual volatility; about 0.65% for a stock with 1.15% daily residual volatility).
-2. **Deployability**: at least 25 confirmatory events a year. Proposed as in the Tide memo.
-3. **Sizing for the paper log**: inverse volatility, 5% of reference capital at the median sigma, at most four concurrent events. Proposed.
+1. **delta**, the minimum scaled effect worth trading. Set by the operator on 28 November 2026: 0.25 (a quarter of the stock's five-day residual volatility; about 0.65% for a stock with 1.15% daily residual volatility).
+2. **Deployability**: at least 25 confirmatory events a year. Accepted by the operator, 28 November 2026.
+3. **Sizing for the paper log**: inverse volatility, 5% of reference capital at the median sigma, at most four concurrent events. Accepted by the operator, 28 November 2026.
 4. **Pre-mortem**: ratify or amend the limitations above.
