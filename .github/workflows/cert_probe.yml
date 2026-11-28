@@ -19,7 +19,7 @@ concurrency:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 175
     env:
       COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
     steps:

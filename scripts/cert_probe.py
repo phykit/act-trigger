@@ -32,7 +32,12 @@ ADATA = ROOT / "data" / "appeals"
 API = "https://www.courtlistener.com/api/rest/v4"
 GAP = 1.5                      # seconds between calls; one job at a time, honouring Retry-After
 SAMPLE = int(os.environ.get("CERT_SAMPLE", 150))
-MAX_SECONDS = float(os.environ.get("CERT_MAX_SECONDS", 3 * 3600))
+MAX_SECONDS = float(os.environ.get("CERT_MAX_SECONDS", 2.5 * 3600))
+T_START = time.time()
+
+
+class Throttled(Exception):
+    """CourtListener asked for a long wait (daily allowance spent) or the run deadline is near: stop cleanly."""
 
 
 class CL:
@@ -66,8 +71,12 @@ class CL:
             self.calls += 1
             if r.status_code == 429 or r.status_code >= 500:
                 wait = int(r.headers.get("Retry-After", 0) or 0) or 30 * (attempt + 1)
-                log(f"CourtListener {r.status_code}; waiting {min(wait, 600)}s")
-                time.sleep(min(wait, 600))
+                if wait > 120 or time.time() + wait - T_START > MAX_SECONDS:
+                    log(f"CourtListener {r.status_code}; Retry-After {wait}s: stopping cleanly, cache kept for the next run")
+                    self.save()
+                    raise Throttled(f"{r.status_code} retry-after {wait}")
+                log(f"CourtListener {r.status_code}; waiting {wait}s")
+                time.sleep(wait)
                 out = dict(status=r.status_code)
                 continue
             out = dict(status=r.status_code, body=r.json() if r.status_code == 200 else None)
@@ -75,7 +84,7 @@ class CL:
         self.status[out.get("status")] += 1
         if out.get("status") == 200:
             self.cache[key] = out
-        if self.calls % 100 == 0:
+        if self.calls % 10 == 0:
             self.save()
         return out
 
@@ -102,21 +111,19 @@ def parent_names(text: str) -> list[str]:
     tail = text[m.end(): m.end() + 2500]
     stop = STOP.search(tail)
     seg = tail[: stop.start()] if stop else tail
-    out = []
-    for line in re.split(r"[\n;]+", seg):
-        s = re.sub(r"\s+", " ", line).strip(" .,:-*•")
-        if len(s) < 3 or re.match(r"(?i)^(none|n/?a|not applicable|none/not applicable|\(?none\)?)\b", s):
-            continue
-        if re.search(r"(?i)(provide the full names|fed\. cir\. r\.|stock in the entities|publicly held)", s) and not re.search(
-                r"\b(Inc|Corp|LLC|Ltd|plc|AG|N\.V\.|S\.A\.)\b", s):
-            continue
-        # "X is wholly owned by Y" / "a subsidiary of Y": keep each named entity
-        for part in re.split(r"(?i)\b(?:is\s+(?:a\s+)?(?:wholly[- ]owned\s+)?(?:subsidiary\s+of|owned\s+by)|wholly\s+owned\s+by|"
-                             r"owned\s+by|subsidiary\s+of|,\s+a\s+publicly\s+held\s+company|which\s+is)\b", s):
-            part = re.sub(r"(?i)^(the|and)\s+", "", part.strip(" .,:-*()"))
-            if len(part) >= 3 and re.search(r"[A-Za-z]{3}", part):
-                out.append(part[:160])
+    seg = re.sub(r"\s+", " ", seg)
+    out: list[str] = []
+    for m in ENTITY.finditer(seg):
+        name = re.sub(r"(?i)^(?:and|the|is|by|of|owned|wholly|a|an)\s+", "", m.group(1).strip(" ,.*")).strip()
+        while re.match(r"(?i)^(?:and|the|is|by|of|owned|wholly|a|an)\s+", name):
+            name = re.sub(r"(?i)^(?:and|the|is|by|of|owned|wholly|a|an)\s+", "", name)
+        if name and normalise_v2(name) and name not in out:
+            out.append(name[:160])
     return out[:12]
+
+
+ENTITY = re.compile(r"((?:[A-Z][\w&'\-]*\.?,?\s+){0,7}?(?:[A-Z][\w&'\-]*\.?,?\s+)?"
+                    r"(?:Inc|Incorporated|Corp|Corporation|LLC|L\.L\.C|Ltd|Limited|plc|PLC|AG|N\.V|S\.A|SE|Co|Company|Holdings|LP|L\.P)\b\.?)")
 
 
 def main() -> None:
@@ -140,7 +147,11 @@ def main() -> None:
         if not r["cl_docket"]:
             rows.append(dict(ruling=i, docket=r["docket"], status="no docket"))
             continue
-        res = cl.get("/search/", {"type": "r", "court": "cafc", "docket_number": r["cl_docket"], "q": '"certificate of interest"'})
+        try:
+            res = cl.get("/search/", {"type": "r", "court": "cafc", "docket_number": r["cl_docket"], "q": '"certificate of interest"'})
+        except Throttled:
+            stopped = True
+            break
         body = res.get("body") or {}
         n_docs, n_avail, mismatch = 0, 0, 0
         for it in body.get("results", []) or []:
@@ -171,8 +182,12 @@ def main() -> None:
     for d in docs_for_sample:
         if d["ruling"] in seen or len(seen) >= SAMPLE or time.time() - t0 > MAX_SECONDS:
             continue
+        try:
+            res = cl.get(f"/recap-documents/{d['doc_id']}/", {"fields": "plain_text,description"})
+        except Throttled:
+            stopped = True
+            break
         seen.add(d["ruling"])
-        res = cl.get(f"/recap-documents/{d['doc_id']}/", {"fields": "plain_text,description"})
         text = ((res.get("body") or {}).get("plain_text")) or ""
         names = parent_names(text)
         listed = [n for n in names if normalise_v2(n) in idx]
