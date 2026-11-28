@@ -1,0 +1,418 @@
+ruling,side,name,basis,cik,ticker,title,court,date,kind,delisted_match
+41,respondent,"MID ATLANTIC MEDICAL SERVICES, INC.",unresolved (parent not listed),,,,scotus,2006-05-15,company,MME
+80,petitioner,"MEDIMMUNE, INC.",unresolved (parent not listed),,,,scotus,2007-01-09,company,MEDI_old
+80,respondent,"GENENTECH, INC., et al.",unresolved (none),,,,scotus,2007-01-09,company,DNA_old
+135,petitioner,"TELLABS, INC., et al.",unresolved (none),,,,scotus,2007-06-21,company,TLAB
+152,respondent,"SCIENTIFIC-ATLANTA, INC., ET AL",unresolved (none),,,,scotus,2008-01-15,company,SFA
+164,petitioner,"WARNER-LAMBERT CO., LLC, et al.",unresolved (none),,,,scotus,2008-03-03,company,WLA
+189,petitioner,"QUANTA COMPUTER, INC., et al.",unresolved (none),,,,scotus,2008-06-09,company,QUCCF
+198,respondent,"PICCADILLY CAFETERIAS, INC.",unresolved (none),,,,scotus,2008-06-16,company,PICZQ
+308,petitioner,"REED ELSEVIER, INC., et al.,",unresolved (none),,,,scotus,2010-03-02,company,ENL
+356,petitioner,KAWASAKI KISEN KAISHA LTD. et al.,unresolved (none),,,,scotus,2010-06-21,company,KAKKF
+381,respondent,"WYETH LLC, FKA WYETH, INC., FKA WYETH LABORATORIES, et al.",unresolved (none),,,,scotus,2011-02-22,company,WYE
+395,petitioner,"MATRIXX INITIATIVES, INC., et al., PETITIONERS",unresolved (none),,,,scotus,2011-03-22,company,MTXX
+426,petitioner,"JANUS CAPITAL GROUP, INC., et al., PETITIONERS",unresolved (none),,,,scotus,2011-06-13,company,JNS
+440,respondent,IMS HEALTH INC. ET AL,unresolved (none),,,,scotus,2011-06-23,company,IMS
+486,petitioner,"CARACO PHARMACEUTICAL LABORATORIES, LTD., et al., PETITIONERS",unresolved (none),,,,scotus,2012-04-17,company,CPD
+504,respondent,SMITHKLINE BEECHAM CORPORATION DBA GLAXOSMITHKLINE,unresolved (none),,,,scotus,2012-06-18,company,SBH1
+506,petitioner,SOUTHERN UNION CO.,unresolved (none),,,,scotus,2012-06-21,company,SUG
+565,petitioner,"OXFORD HEALTH PLANS LLC, PETITIONER",unresolved (none),,,,scotus,2013-06-10,company,OHP
+598,respondent,AU OPTRONICS CORP.,unresolved (none),,,,scotus,2014-01-14,company,AUO
+629,respondent,"METRO-GOLDWYN-MAYER, INC.",unresolved (parent not listed),,,,scotus,2014-05-19,company,MGM_old
+634,petitioner,"LIMELIGHT NETWORKS, INC.",unresolved (none),,,,scotus,2014-06-02,company,LLNW
+635,petitioner,"NAUTILUS, INC.",unresolved (parent not listed),,,,scotus,2014-06-02,company,NLS
+668,petitioner,"OMNICARE, INC.",unresolved (ambiguous),,,,scotus,2015-03-24,company,OCR
+727,petitioner,"DIRECTV, INC.",unresolved (ambiguous),,,,scotus,2015-12-14,company,DTV_old
+798,respondent,"VARSITY BRANDS, INC.",unresolved (none),,,,scotus,2017-03-22,company,VBR1
+812,petitioner,LIFE TECHNOLOGIES CORP.,unresolved (none),,,,scotus,2017-02-22,company,LIFE2
+844,respondent,SANTANDER CONSUMER USA INC.,unresolved (none),,,,scotus,2017-06-12,company,SC
+901,respondent,ION GEOPHYSICAL CORP.,unresolved (none),,,,scotus,2018-06-22,company,IO
+909,petitioner,"CHINA AGRITECH, INC.",unresolved (parent not listed),,,,scotus,2018-06-11,company,CAGC
+979,petitioner,EMULEX CORP.,unresolved (none),,,,scotus,2019-04-23,company,ELX
+1006,petitioner,ATLANTIC RICHFIELD CO.,unresolved (none),,,,scotus,2020-04-20,company,ARC_old
+1096,respondent,HOLOGIC INC.,unresolved (none),,,,scotus,2021-06-29,company,HOLX
+1172,petitioner,HELIX ENERGY SOLUTIONS GROUP,unresolved (none),,,,scotus,2023-02-22,company,HLX
+1215,respondent,SUPERVALU INC.,unresolved (parent not listed),,,,scotus,2023-06-01,company,SVU
+1249,petitioner,MACQUARIE INFRASTRUCTURE CORP.,unresolved (none),,,,scotus,2024-04-12,company,MIC_old
+1318,petitioner,BLOM BANK SAL,unresolved (none),,,,scotus,2025-06-05,company,BMBZF
+1349,petitioner,"Genentech, Inc.",unresolved (none),,,,cafc,2013-04-16,company,DNA_old
+1354,respondent,"Time Warner Cable, Inc.",unresolved (parent not listed),,,,cafc,2013-04-18,company,TWC
+1357,petitioner,"Lazare Kaplan International, Inc.",unresolved (parent not listed),,,,cafc,2013-04-19,company,LKII
+1360,respondent,"Nautilus, Inc.",unresolved (parent not listed),,,,cafc,2013-04-26,company,NLS
+1361,respondent,"Allergan, Inc.",unresolved (ambiguous),,,,cafc,2013-05-01,company,AGN
+1372,petitioner,"Genentech, Inc.",unresolved (none),,,,cafc,2013-05-10,company,DNA_old
+1374,respondent,NSK Ltd.,unresolved (none),,,,cafc,2013-05-16,company,NPSKF
+1392,respondent,"Caraco Pharmaceutical Laboratories, Ltd.",unresolved (none),,,,cafc,2013-06-18,company,CPD
+1415,petitioner,Momenta Pharmaceuticals Inc.,unresolved (parent not listed),,,,cafc,2013-07-26,company,MNTA
+1419,petitioner,"Plantronics, Inc.",unresolved (parent not listed),,,,cafc,2013-07-31,company,POLY
+1425,respondent,"Motorola Mobility, Inc.",unresolved (ambiguous),,,,cafc,2013-08-07,company,MMI_old
+1427,respondent,Chrysler Group LLC,unresolved (parent not listed),,,,cafc,2013-08-09,company,C_old
+1427,respondent,Chrysler LLC,unresolved (parent not listed),,,,cafc,2013-08-09,company,C_old
+1430,respondent,"Asustek Computer, Inc.",unresolved (none),,,,cafc,2013-08-13,company,ASUUY
+1439,respondent,Histogen Inc.,unresolved (parent not listed),,,,cafc,2013-08-23,company,HSTO
+1443,respondent,"OptionsXpress Holdings, Inc.",unresolved (none),,,,cafc,2013-08-30,company,OXPS
+1443,respondent,"SunGard Data Systems, Inc.",unresolved (ambiguous),,,,cafc,2013-08-30,company,SDS1
+1443,respondent,TD Ameritrade Holding Corp.,unresolved (none),,,,cafc,2013-08-30,company,AMTD_old
+1443,respondent,"TD Ameritrade, Inc.",unresolved (none),,,,cafc,2013-08-30,company,AMTD_old
+1443,respondent,"TradeStation Group, Inc.",unresolved (none),,,,cafc,2013-08-30,company,TRAD_old
+1448,respondent,H.J. Heinz Company,unresolved (ambiguous),,,,cafc,2013-09-06,company,HNZ
+1450,respondent,"St. Jude Medical, Inc.",unresolved (parent not listed),,,,cafc,2013-09-11,company,STJ
+1451,respondent,Sears Holdings Corporation,unresolved (none),,,,cafc,2013-09-11,company,SHLD_old
+1465,respondent,"Software AG, Inc.",unresolved (none),,,,cafc,2013-10-02,company,STWRY
+1465,respondent,"Sun Microsystems, Inc.",unresolved (parent not listed),,,,cafc,2013-10-02,company,JAVA_old
+1465,respondent,"Sybase, Inc.",unresolved (parent not listed),,,,cafc,2013-10-02,company,SY2
+1466,respondent,"Motorola Mobility, LLC",unresolved (ambiguous),,,,cafc,2013-10-03,company,MMI_old
+1467,petitioner,"Motorola Mobility, LLC",unresolved (ambiguous),,,,cafc,2013-10-03,company,MMI_old
+1500,petitioner,"Motorola Mobility, LLC",unresolved (ambiguous),,,,cafc,2013-12-16,company,MMI_old
+1504,respondent,"Allergan, Inc.",unresolved (ambiguous),,,,cafc,2013-12-30,company,AGN
+1515,respondent,"Siemens Energy, Inc.",unresolved (none),,,,cafc,2014-01-24,company,SMNEY
+1529,petitioner,ARB Corporation Ltd,unresolved (none),,,,cafc,2014-02-19,company,ARBFF
+1537,petitioner,"Impax Laboratories, Inc.",unresolved (parent not listed),,,,cafc,2014-02-24,company,IPXL
+1556,petitioner,"Allergan, Inc.",unresolved (ambiguous),,,,cafc,2014-03-31,company,AGN
+1562,petitioner,"International Securities Exchange, LLC",unresolved (ambiguous),,,,cafc,2014-04-07,company,ISE
+1563,respondent,Transit LLC,unresolved (ambiguous),,,,cafc,2014-04-07,company,TRGP1
+1567,petitioner,"Genentech, Inc.",unresolved (none),,,,cafc,2014-04-11,company,DNA_old
+1573,respondent,"Genentech, Inc.",unresolved (none),,,,cafc,2014-04-22,company,DNA_old
+1579,respondent,"Motorola Mobility, Inc.",unresolved (ambiguous),,,,cafc,2014-04-25,company,MMI_old
+1590,petitioner,"Pioneer Hi-Bred International, Inc.",unresolved (ambiguous),,,,cafc,2014-05-09,company,PHB1
+1600,petitioner,"Evergreen Solar, Inc.",unresolved (none),,,,cafc,2014-06-03,company,ESLRQ
+1605,respondent,"General Cigar Co., Inc.",unresolved (none),,,,cafc,2014-06-04,company,MPPA
+1610,respondent,"Allergan, Inc.",unresolved (ambiguous),,,,cafc,2014-06-10,company,AGN
+1610,petitioner,"Hi-Tech Pharmacal Co., Inc.",unresolved (parent not listed),,,,cafc,2014-06-10,company,HITK
+1618,respondent,"Motorola Mobility, LLC",unresolved (ambiguous),,,,cafc,2014-06-19,company,MMI_old
+1619,respondent,Yahoo! Inc.,unresolved (parent not listed),,,,cafc,2014-06-20,company,YHOO
+1624,respondent,"Ticketmaster, LLC",unresolved (ambiguous),,,,cafc,2014-06-24,company,TMCS
+1624,respondent,"US Airways, Inc.",unresolved (ambiguous),,,,cafc,2014-06-24,company,LCC
+1625,petitioner,"Hill-Rom Company, Inc.",unresolved (parent not listed),,,,cafc,2014-06-27,company,HRC
+1634,respondent,"Electronics for Imaging, Inc.",unresolved (parent not listed),,,,cafc,2014-07-11,company,EFII
+1634,respondent,"Asustek Computer, Inc.",unresolved (none),,,,cafc,2014-07-11,company,ASUUY
+1634,respondent,"Buy.com, Inc.",unresolved (none),,,,cafc,2014-07-11,company,BUYX
+1634,respondent,"Overstock.com, Inc.",unresolved (none),,,,cafc,2014-07-11,company,OSTBP
+1636,respondent,"Overstock.com, Inc.",unresolved (none),,,,cafc,2014-07-11,company,OSTBP
+1645,petitioner,"Lawson Software, Inc.",unresolved (parent not listed),,,,cafc,2014-07-25,company,LWSN
+1652,respondent,"Mallinckrodt, Inc.",unresolved (ambiguous),,,,cafc,2014-08-06,company,MKG
+1664,respondent,AOL Inc.,unresolved (parent not listed),,,,cafc,2014-09-10,company,AOL
+1664,respondent,Yahoo! Inc.,unresolved (parent not listed),,,,cafc,2014-09-10,company,YHOO
+1666,petitioner,"Michaels Stores, Inc.",unresolved (ambiguous),,,,cafc,2014-09-10,company,MIK_old
+1671,petitioner,"SRA International, Inc.",unresolved (ambiguous),,,,cafc,2014-09-15,company,SRX
+1678,respondent,"Advance America, Cash Advance Centers, Inc.",unresolved (none),,,,cafc,2014-09-25,company,AEA
+1681,respondent,"Citrix Systems, Inc.",unresolved (none),,,,cafc,2014-10-14,company,CTXS
+1689,respondent,"Pulse Electronics, Inc.",unresolved (parent not listed),,,,cafc,2014-10-22,company,PULS1
+1690,respondent,"Citrix Systems, Inc.",unresolved (none),,,,cafc,2014-11-05,company,CTXS
+1691,respondent,"CSR, plc",unresolved (none),,,,cafc,2014-11-06,company,CSRE_old2
+1691,respondent,"Atheros Communications, Inc.",unresolved (parent not listed),,,,cafc,2014-11-06,company,ATHR_old
+1693,petitioner,Antares Pharma Inc.,unresolved (none),,,,cafc,2014-11-17,company,ATRS
+1697,petitioner,"Callidus Software, Inc.",unresolved (parent not listed),,,,cafc,2014-11-20,company,CALD
+1697,respondent,"Versata, Inc.",unresolved (none),,,,cafc,2014-11-20,company,VATA
+1704,petitioner,"Acer, Inc.",unresolved (none),,,,cafc,2014-12-04,company,ACEYY
+1704,petitioner,"Dell, Inc.",unresolved (parent not listed),,,,cafc,2014-12-04,company,DELL_old
+1704,petitioner,"Gateway, Inc.",unresolved (ambiguous),,,,cafc,2014-12-04,company,GTW
+1706,respondent,"DDR Holdings, LLC",unresolved (none),,,,cafc,2014-12-05,company,DDR
+1707,respondent,"Motorola Mobility, Inc.",unresolved (ambiguous),,,,cafc,2014-12-05,company,MMI_old
+1714,petitioner,"Applied Biosystems, LLC",unresolved (ambiguous),,,,cafc,2014-12-15,company,ABI_old1
+1728,respondent,"C.R. Bard, Inc.",unresolved (none),,,,cafc,2015-01-13,company,BCR
+1737,respondent,"Nikon, Inc.",unresolved (none),,,,cafc,2015-02-02,company,NINOF
+1737,respondent,Olympus Corp.,unresolved (none),,,,cafc,2015-02-02,company,OCPNY
+1742,respondent,"J.C. Penney Corporation, Inc.",unresolved (none),,,,cafc,2015-02-10,company,JCP
+1743,petitioner,"Avon Products, Inc.",unresolved (parent not listed),,,,cafc,2015-02-12,company,AVP
+1754,respondent,"NuVasive, Inc.",unresolved (parent not listed),,,,cafc,2015-03-02,company,NUVA
+1766,respondent,Enzo Biochem Inc,unresolved (none),,,,cafc,2015-03-16,company,ENZ
+1769,petitioner,"Allergan, Inc.",unresolved (ambiguous),,,,cafc,2015-03-20,company,AGN
+1769,respondent,"Hi-Tech Pharmacal Co., Inc.",unresolved (parent not listed),,,,cafc,2015-03-20,company,HITK
+1771,respondent,Cadence Pharmaceuticals Inc.,unresolved (parent not listed),,,,cafc,2015-03-23,company,CADX
+1773,respondent,"Cadence Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2015-03-26,company,CADX
+1777,respondent,"MicroStrategy, Inc.",unresolved (none),,,,cafc,2015-04-03,company,MCSAP
+1777,respondent,"Tibco Software, Inc.",unresolved (parent not listed),,,,cafc,2015-04-03,company,TIBX
+1781,respondent,"Inspire Pharmaceuticals, Inc.",unresolved (ambiguous),,,,cafc,2015-04-09,company,ISPH
+1783,petitioner,"VIZIO, Inc.",unresolved (parent not listed),,,,cafc,2015-04-10,company,VZIO
+1794,respondent,"Nautilus, Inc.",unresolved (parent not listed),,,,cafc,2015-04-27,company,NLS
+1796,respondent,"Nautilus, Inc.",unresolved (parent not listed),,,,cafc,2015-05-04,company,NLS
+1797,respondent,Motorola Mobility LLC,unresolved (ambiguous),,,,cafc,2015-05-06,company,MMI_old
+1798,respondent,Hikma Pharmaceuticals PLC,unresolved (none),,,,cafc,2015-05-06,company,HIK
+1805,respondent,"Limelight Networks, Inc.",unresolved (none),,,,cafc,2015-05-13,company,LLNW
+1818,respondent,"Mitsubishi Gas Chemical Company, Inc.",unresolved (none),,,,cafc,2015-06-10,company,MBGCF
+1819,respondent,"Mitsubishi Gas Chemical Company, Inc.",unresolved (none),,,,cafc,2015-06-10,company,MBGCF
+1825,respondent,"Citrix Systems, Inc.",unresolved (none),,,,cafc,2015-06-16,company,CTXS
+1830,petitioner,Momenta Pharmaceuticals Inc.,unresolved (parent not listed),,,,cafc,2015-06-18,company,MNTA
+1831,petitioner,"Lawson Software, Inc.",unresolved (parent not listed),,,,cafc,2015-06-18,company,LWSN
+1836,respondent,"Active Network, Inc.",unresolved (ambiguous),,,,cafc,2015-06-23,company,ACTV_old1
+1846,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2015-07-02,company,HSP
+1848,respondent,"Capital One, National Association",unresolved (none),,,,cafc,2015-07-06,company,HIB
+1863,respondent,"Allergan, Inc.",unresolved (ambiguous),,,,cafc,2015-08-04,company,AGN
+1863,petitioner,"Hi-Tech Pharmacal Co., Inc.",unresolved (parent not listed),,,,cafc,2015-08-04,company,HITK
+1865,respondent,"Covidien, Inc.",unresolved (parent not listed),,,,cafc,2015-08-07,company,COV
+1870,respondent,"Limelight Networks, Inc.",unresolved (none),,,,cafc,2015-08-13,company,LLNW
+1871,respondent,"Freescale Semiconductor, Inc.",unresolved (ambiguous),,,,cafc,2015-08-13,company,FSL
+1881,petitioner,NOVA Chemicals Inc. (Delaware),unresolved (none),,,,cafc,2015-08-28,company,NCX
+1888,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2015-09-08,company,HSP
+1894,petitioner,Johnson Matthey Inc.,unresolved (none),,,,cafc,2015-09-24,company,JMATD
+1894,respondent,Shire LLC,unresolved (parent not listed),,,,cafc,2015-09-24,company,SHPG
+1901,petitioner,"Spectrum Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2015-10-02,company,SPPI
+1912,respondent,"St. Jude Medical, Inc.",unresolved (parent not listed),,,,cafc,2015-10-29,company,STJ
+1916,petitioner,"Momenta Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2015-11-10,company,MNTA
+1917,petitioner,"Momenta Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2015-11-10,company,MNTA
+1918,petitioner,"Momenta Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2015-11-10,company,MNTA
+1921,respondent,"Leggett & Platt, Inc.",unresolved (none),,,,cafc,2015-11-10,company,LEG
+1925,petitioner,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2015-11-12,company,HSP
+1925,respondent,"Cubist Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2015-11-12,company,CBST
+1927,respondent,"Limelight Networks, Inc.",unresolved (none),,,,cafc,2015-11-16,company,LLNW
+1930,petitioner,"Siemens Energy, Inc.",unresolved (none),,,,cafc,2015-11-25,company,SMNEY
+1947,petitioner,Walgreen Co.,unresolved (parent not listed),,,,cafc,2015-12-28,company,WAG
+1951,petitioner,"Wi-LAN, Inc.",unresolved (none),,,,cafc,2016-01-08,company,WILN
+1963,petitioner,Wyeth Holdings Corporation,unresolved (ambiguous),,,,cafc,2016-01-22,company,WYE
+1965,petitioner,"Avid Technology, Inc.",unresolved (none),,,,cafc,2016-01-29,company,AVID
+1976,respondent,Compaq Computer Corp.,unresolved (none),,,,cafc,2016-02-10,company,CPQ
+1979,respondent,"Lexmark International, Inc.",unresolved (parent not listed),,,,cafc,2016-02-12,company,LXK
+1980,respondent,"Lexmark International, Inc.",unresolved (parent not listed),,,,cafc,2016-02-12,company,LXK
+1986,respondent,"Lexmark International, Inc.",unresolved (parent not listed),,,,cafc,2016-02-22,company,LXK
+1990,petitioner,"Silver Spring Networks, Inc.",unresolved (none),,,,cafc,2016-02-29,company,SSNI
+1991,petitioner,Tuesday Morning Corp.,unresolved (none),,,,cafc,2016-02-29,company,TUEM
+1991,petitioner,"Zulily, Inc.",unresolved (parent not listed),,,,cafc,2016-02-29,company,ZU
+1993,respondent,"Avid Technology, Inc.",unresolved (none),,,,cafc,2016-03-01,company,AVID
+2009,petitioner,Dell Inc.,unresolved (parent not listed),,,,cafc,2016-03-15,company,DELL_old
+2010,respondent,Acorda Therapeutics Inc.,unresolved (parent not listed),,,,cafc,2016-03-18,company,ACOR
+2016,respondent,"B/E Aerospace, Inc.",unresolved (ambiguous),,,,cafc,2016-03-23,company,BEAV
+2018,respondent,"Bon-Ton Stores, Inc.",unresolved (none),,,,cafc,2016-03-31,company,BONT
+2018,respondent,"Nordstrom, Inc.",unresolved (parent not listed),,,,cafc,2016-03-31,company,JWN
+2019,respondent,Chrysler Group LLC,unresolved (parent not listed),,,,cafc,2016-03-31,company,C_old
+2035,petitioner,"Coleman Company, Inc.",unresolved (ambiguous),,,,cafc,2016-04-19,company,CLN
+2051,respondent,"Shutterfly, Inc.",unresolved (parent not listed),,,,cafc,2016-05-17,company,SFLY
+2051,respondent,"Twitter, Inc.",unresolved (parent not listed),,,,cafc,2016-05-17,company,TWTR
+2051,respondent,Yahoo! Inc.,unresolved (parent not listed),,,,cafc,2016-05-17,company,YHOO
+2057,respondent,Dell Inc.,unresolved (parent not listed),,,,cafc,2016-05-26,company,DELL_old
+2057,respondent,Motorola Mobility LLC,unresolved (ambiguous),,,,cafc,2016-05-26,company,MMI_old
+2059,respondent,"Ruckus Wireless, Inc.",unresolved (ambiguous),,,,cafc,2016-05-31,company,RKUS
+2060,respondent,"NuVasive, Inc.",unresolved (parent not listed),,,,cafc,2016-06-03,company,NUVA
+2077,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2016-07-11,company,HSP
+2078,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2016-07-11,company,HSP
+2089,petitioner,"Wi-LAN, Inc.",unresolved (none),,,,cafc,2016-08-01,company,WILN
+2092,respondent,"Daifuku Co., Ltd.",unresolved (none),,,,cafc,2016-08-01,company,DFKCY
+2094,respondent,"Pulse Electronics, Inc.",unresolved (parent not listed),,,,cafc,2016-08-05,company,PULS1
+2095,respondent,"NuVasive, Inc.",unresolved (parent not listed),,,,cafc,2016-08-09,company,NUVA
+2098,respondent,Motorola Mobility LLC,unresolved (ambiguous),,,,cafc,2016-08-10,company,MMI_old
+2116,respondent,Activision Blizzard Inc.,unresolved (none),,,,cafc,2016-09-13,company,ATVI
+2116,respondent,Electronic Arts Inc.,unresolved (none),,,,cafc,2016-09-13,company,EA
+2116,respondent,"Electronic Arts, Inc.",unresolved (none),,,,cafc,2016-09-13,company,EA
+2126,respondent,"DIRECTV, LLC",unresolved (ambiguous),,,,cafc,2016-09-23,company,DTV_old
+2128,respondent,"Cox Communications, Inc.",unresolved (parent not listed),,,,cafc,2016-09-23,company,COX
+2131,respondent,Symantec Corp.,unresolved (none),,,,cafc,2016-09-30,company,SYMC
+2148,petitioner,"NuVasive, Inc.",unresolved (parent not listed),,,,cafc,2016-11-09,company,NUVA
+2158,petitioner,"OpenTable, Inc.",unresolved (ambiguous),,,,cafc,2016-11-29,company,OPEN_old
+2158,respondent,"Orbitz, LLC",unresolved (ambiguous),,,,cafc,2016-11-29,company,ORBZ
+2158,respondent,Starwood Hotels & Resorts Worldwide Inc.,unresolved (ambiguous),,,,cafc,2016-11-29,company,HOT
+2158,respondent,"Ticketmaster, LLC",unresolved (ambiguous),,,,cafc,2016-11-29,company,TMCS
+2158,respondent,"Grubhub Holdings, Inc.",unresolved (parent not listed),,,,cafc,2016-11-29,company,GRUB_old
+2163,petitioner,"NuVasive, Inc.",unresolved (parent not listed),,,,cafc,2016-12-07,company,NUVA
+2180,respondent,HSN Inc.,unresolved (parent not listed),,,,cafc,2017-01-06,company,HSNI
+2182,respondent,"Immunogen, Inc.",unresolved (none),,,,cafc,2017-01-09,company,IMGN
+2183,petitioner,APP Pharmaceuticals LLC,unresolved (parent not listed),,,,cafc,2017-01-12,company,APPX_old
+2186,petitioner,"Bed Bath & Beyond, Inc.",unresolved (parent not listed),,,,cafc,2017-01-24,company,BBBY
+2194,respondent,"Lexmark International, Inc.",unresolved (parent not listed),,,,cafc,2017-02-13,company,LXK
+2195,petitioner,"Level 3 Communications, LLC",unresolved (ambiguous),,,,cafc,2017-02-14,company,LVLT
+2208,respondent,"Capital One, National Association",unresolved (none),,,,cafc,2017-03-07,company,HIB
+2220,respondent,"McAfee, Inc.",unresolved (ambiguous),,,,cafc,2017-03-21,company,MCFE
+2225,respondent,"SI International (TOPCO), Inc.",unresolved (none),,,,cafc,2017-04-04,company,SINT1
+2227,respondent,Noven Pharmaceuticals Inc.,unresolved (none),,,,cafc,2017-04-04,company,NOVN1
+2253,petitioner,NOVA Chemicals Inc. (Delaware),unresolved (none),,,,cafc,2017-05-11,company,NCX
+2263,petitioner,"Pulse Electronics, Inc.",unresolved (parent not listed),,,,cafc,2017-05-26,company,PULS1
+2268,petitioner,"Checkpoint Systems, Inc.",unresolved (parent not listed),,,,cafc,2017-06-05,company,CKP
+2271,respondent,"Playboy Enterprises, Inc.",unresolved (parent not listed),,,,cafc,2017-06-07,company,PLA_old
+2295,petitioner,"Millennium Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2017-07-17,company,MLNM
+2295,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2017-07-17,company,HSP
+2296,petitioner,"Millennium Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2017-07-17,company,MLNM
+2297,petitioner,"Millennium Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2017-07-17,company,MLNM
+2298,petitioner,"Millennium Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2017-07-17,company,MLNM
+2299,petitioner,"Millennium Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2017-07-17,company,MLNM
+2300,petitioner,"Millennium Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2017-07-17,company,MLNM
+2301,petitioner,"Millennium Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2017-07-17,company,MLNM
+2301,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2017-07-17,company,HSP
+2302,petitioner,"Millennium Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2017-07-17,company,MLNM
+2319,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2017-08-10,company,HSP
+2339,petitioner,Motorola Mobility LLC,unresolved (ambiguous),,,,cafc,2017-09-13,company,MMI_old
+2346,petitioner,"Smith International, Inc.",unresolved (ambiguous),,,,cafc,2017-09-26,company,SII_old
+2356,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2017-10-26,company,HSP
+2364,petitioner,"Applied Biosystems, LLC",unresolved (ambiguous),,,,cafc,2017-11-13,company,ABI_old1
+2367,respondent,Johnson Matthey Inc.,unresolved (none),,,,cafc,2017-11-20,company,JMATD
+2370,respondent,DISH Network LLC,unresolved (none),,,,cafc,2017-12-05,company,DISH
+2371,respondent,Arctic Cat Inc.,unresolved (parent not listed),,,,cafc,2017-12-07,company,ACAT
+2372,respondent,"Bed Bath & Beyond, Inc.",unresolved (parent not listed),,,,cafc,2017-12-08,company,BBBY
+2379,respondent,"Tumi, Inc.",unresolved (parent not listed),,,,cafc,2017-12-19,company,TUMI
+2391,petitioner,"Blue Coat Systems, Inc.",unresolved (parent not listed),,,,cafc,2018-01-10,company,BCSI
+2391,respondent,"Finjan, Inc.",unresolved (parent not listed),,,,cafc,2018-01-10,company,FNJN
+2392,respondent,Motorola Mobility LLC,unresolved (ambiguous),,,,cafc,2018-01-11,company,MMI_old
+2396,petitioner,Trina Solar (U.S.) Inc.,unresolved (none),,,,cafc,2018-01-22,company,TSL_old
+2396,petitioner,Yingli Green Energy Holding Company Limited,unresolved (none),,,,cafc,2018-01-22,company,YGE
+2400,respondent,Arthrocare Corp.,unresolved (none),,,,cafc,2018-01-24,company,ARTC_old
+2407,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2018-02-06,company,HSP
+2412,respondent,"Arctic Cat, Inc.",unresolved (parent not listed),,,,cafc,2018-02-09,company,ACAT
+2418,respondent,Motorola Mobility LLC,unresolved (ambiguous),,,,cafc,2018-02-20,company,MMI_old
+2429,petitioner,"Hologic, Inc.",unresolved (none),,,,cafc,2018-03-14,company,HOLX
+2430,petitioner,Dell Inc.,unresolved (parent not listed),,,,cafc,2018-03-19,company,DELL_old
+2445,respondent,"Sumitomo Dainippon Pharma Co., Ltd.",unresolved (none),,,,cafc,2018-04-16,company,DNPUF
+2448,respondent,E*TRADE Financial Corporation,unresolved (parent not listed),,,,cafc,2018-04-19,company,ETFC
+2448,respondent,TD Ameritrade Holding Corp.,unresolved (none),,,,cafc,2018-04-19,company,AMTD_old
+2448,respondent,"TD Ameritrade, Inc.",unresolved (none),,,,cafc,2018-04-19,company,AMTD_old
+2456,petitioner,"01 Communique Laboratory, Inc.",unresolved (none),,,,cafc,2018-04-26,company,OCQLF
+2456,respondent,"Citrix Systems, Inc.",unresolved (none),,,,cafc,2018-04-26,company,CTXS
+2464,respondent,"Sienna Biopharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2018-05-04,company,SNNA
+2485,petitioner,Washington Mutual Inc.,unresolved (none),,,,cafc,2018-06-04,company,WAMUQ
+2501,petitioner,Lannett Company Inc.,unresolved (none),,,,cafc,2018-06-28,company,LCI
+2501,respondent,Impax Laboratories Inc.,unresolved (parent not listed),,,,cafc,2018-06-28,company,IPXL
+2501,petitioner,Lannett Holdings Inc.,unresolved (none),,,,cafc,2018-06-28,company,LCI
+2515,respondent,"AOL, Inc.",unresolved (parent not listed),,,,cafc,2018-07-20,company,AOL
+2515,respondent,"Yahoo!, Inc.",unresolved (parent not listed),,,,cafc,2018-07-20,company,YHOO
+2517,respondent,"Akorn, Inc.",unresolved (parent not listed),,,,cafc,2018-07-20,company,AKRX
+2517,petitioner,"Allergan, Inc.",unresolved (ambiguous),,,,cafc,2018-07-20,company,AGN
+2522,respondent,"Scientific-Atlanta, Inc.",unresolved (none),,,,cafc,2018-07-27,company,SFA
+2522,respondent,Time Warner Cable Inc.,unresolved (parent not listed),,,,cafc,2018-07-27,company,TWC
+2522,respondent,"Time Warner Cable, LLC",unresolved (parent not listed),,,,cafc,2018-07-27,company,TWC
+2552,petitioner,Acorda Therapeutics Inc.,unresolved (parent not listed),,,,cafc,2018-09-10,company,ACOR
+2552,petitioner,"Acorda Therapeutics, Inc.",unresolved (parent not listed),,,,cafc,2018-09-10,company,ACOR
+2570,respondent,Momenta Pharmaceuticals Inc.,unresolved (parent not listed),,,,cafc,2018-10-12,company,MNTA
+2581,respondent,Activision Blizzard Inc.,unresolved (none),,,,cafc,2018-11-06,company,ATVI
+2581,respondent,Electronic Arts Inc.,unresolved (none),,,,cafc,2018-11-06,company,EA
+2597,petitioner,"Green Bancorp, Inc.",unresolved (parent not listed),,,,cafc,2018-12-07,company,GNBC
+2599,respondent,Mitsubishi Tanabe Pharma Corporation,unresolved (none),,,,cafc,2018-12-07,company,MTZPY
+2603,respondent,Yingli Green Energy Holding Company Limited,unresolved (none),,,,cafc,2018-12-12,company,YGE
+2623,petitioner,"Momenta Pharmaceuticals, Inc.",unresolved (parent not listed),,,,cafc,2019-02-07,company,MNTA
+2632,petitioner,"ADC Telecommunications, Inc.",unresolved (ambiguous),,,,cafc,2019-02-19,company,ADCT_old
+2640,petitioner,"Level 3 Communications, LLC",unresolved (ambiguous),,,,cafc,2019-03-08,company,LVLT
+2641,petitioner,Yingli Green Energy Holding Company Limited,unresolved (none),,,,cafc,2019-03-12,company,YGE
+2643,respondent,Forest Laboratories Holdings Ltd.,unresolved (ambiguous),,,,cafc,2019-03-14,company,FRX_old
+2643,respondent,"Forest Laboratories, LLC",unresolved (ambiguous),,,,cafc,2019-03-14,company,FRX_old
+2643,petitioner,Hikma Pharmaceuticals LLC,unresolved (none),,,,cafc,2019-03-14,company,HIK
+2643,petitioner,Hikma Pharmaceuticals PLC,unresolved (none),,,,cafc,2019-03-14,company,HIK
+2648,petitioner,Arctic Cat Inc.,unresolved (parent not listed),,,,cafc,2019-03-26,company,ACAT
+2649,respondent,"Assertio Therapeutics, Inc.",unresolved (parent not listed),,,,cafc,2019-03-28,company,ASRT
+2649,respondent,"Depomed, Inc.",unresolved (none),,,,cafc,2019-03-28,company,DEPO
+2650,respondent,Mallinckrodt LLC,unresolved (ambiguous),,,,cafc,2019-03-28,company,MKG
+2656,petitioner,CalAmp Corp.,unresolved (none),,,,cafc,2019-04-08,company,CAMP_old
+2661,respondent,"TradeStation Group, Inc.",unresolved (none),,,,cafc,2019-04-18,company,TRAD_old
+2668,respondent,"TradeStation Group, Inc.",unresolved (none),,,,cafc,2019-04-30,company,TRAD_old
+2673,respondent,Mallinckrodt LLC,unresolved (ambiguous),,,,cafc,2019-05-03,company,MKG
+2683,respondent,Hikma Pharmaceuticals LLC,unresolved (none),,,,cafc,2019-05-14,company,HIK
+2684,respondent,"Horizon Pharma, Inc.",unresolved (parent not listed),,,,cafc,2019-05-15,company,HZNP
+2684,respondent,Pozen Inc.,unresolved (ambiguous),,,,cafc,2019-05-15,company,POZN
+2684,respondent,"Pozen, Inc.",unresolved (ambiguous),,,,cafc,2019-05-15,company,POZN
+2687,respondent,ARRIS International plc,unresolved (parent not listed),,,,cafc,2019-05-22,company,ARRS
+2701,respondent,Activision Blizzard Inc.,unresolved (none),,,,cafc,2019-06-21,company,ATVI
+2704,respondent,"Fitbit, Inc.",unresolved (parent not listed),,,,cafc,2019-06-25,company,FIT
+2713,respondent,DISH Network LLC,unresolved (none),,,,cafc,2019-07-10,company,DISH
+2737,petitioner,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2019-08-09,company,HSP
+2743,respondent,"Orexigen Therapeutics, Inc.",unresolved (parent not listed),,,,cafc,2019-08-15,company,OREX
+2746,respondent,Arthrocare Corp.,unresolved (none),,,,cafc,2019-08-21,company,ARTC_old
+2751,respondent,"Allergan, Inc.",unresolved (ambiguous),,,,cafc,2019-08-29,company,AGN
+2753,petitioner,"Capital One, National Association",unresolved (none),,,,cafc,2019-09-10,company,HIB
+2768,petitioner,"OSI Pharmaceuticals, LLC",unresolved (none),,,,cafc,2019-10-04,company,OSIP
+2779,respondent,Arthrocare Corp.,unresolved (none),,,,cafc,2019-10-31,company,ARTC_old
+2791,petitioner,Koninklijke KPN N.V.,unresolved (none),,,,cafc,2019-11-15,company,KPN
+2793,respondent,Activision Blizzard Inc.,unresolved (none),,,,cafc,2019-11-19,company,ATVI
+2795,respondent,"Cox Communications, Inc.",unresolved (parent not listed),,,,cafc,2019-11-22,company,COX
+2795,respondent,DISH Network LLC,unresolved (none),,,,cafc,2019-11-22,company,DISH
+2805,petitioner,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2019-12-16,company,HSP
+2810,petitioner,"Pernix Therapeutics, LLC",unresolved (parent not listed),,,,cafc,2019-12-27,company,PTX
+2816,petitioner,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2020-01-09,company,HSP
+2817,petitioner,"Genentech, Inc.",unresolved (none),,,,cafc,2020-01-10,company,DNA_old
+2817,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2020-01-10,company,HSP
+2831,petitioner,"Hitachi Metals, Ltd.",unresolved (none),,,,cafc,2020-02-07,company,HMTLF
+2836,respondent,Casper Sleep Inc.,unresolved (none),,,,cafc,2020-02-13,company,CSPR
+2839,petitioner,Arctic Cat Inc.,unresolved (parent not listed),,,,cafc,2020-02-19,company,ACAT
+2842,respondent,"ACE Ethanol, LLC",unresolved (none),,,,cafc,2020-03-02,company,ACEEU
+2842,respondent,"Al-Corn Clean Fuel, LLC",unresolved (none),,,,cafc,2020-03-02,company,ACCLL
+2843,petitioner,ARRIS International plc,unresolved (parent not listed),,,,cafc,2020-03-02,company,ARRS
+2846,respondent,DISH Network LLC,unresolved (none),,,,cafc,2020-03-06,company,DISH
+2865,respondent,"Valeant Pharmaceuticals International, Inc.",unresolved (none),,,,cafc,2020-04-08,company,VRX
+2865,respondent,"Progenics Pharmaceuticals, Inc.",unresolved (ambiguous),,,,cafc,2020-04-08,company,PGNX
+2865,respondent,"Salix Pharmaceuticals, Inc.",unresolved (ambiguous),,,,cafc,2020-04-08,company,SLXP
+2865,respondent,Wyeth LLC,unresolved (ambiguous),,,,cafc,2020-04-08,company,WYE
+2869,respondent,Lighting Science Group Corporation,unresolved (parent not listed),,,,cafc,2020-04-08,company,LSCG
+2869,petitioner,"Nicor, Inc.",unresolved (parent not listed),,,,cafc,2020-04-08,company,GAS1
+2871,petitioner,Nevro Corp.,unresolved (parent not listed),,,,cafc,2020-04-09,company,NVRO
+2884,petitioner,DISH Network LLC,unresolved (none),,,,cafc,2020-04-21,company,DISH
+2887,petitioner,"Hologic, Inc.",unresolved (none),,,,cafc,2020-04-22,company,HOLX
+2906,respondent,"Electronic Arts, Inc.",unresolved (none),,,,cafc,2020-05-20,company,EA
+2922,respondent,Yingli Green Energy Holding Company Limited,unresolved (none),,,,cafc,2020-06-24,company,YGE
+2926,petitioner,"B/E Aerospace, Inc.",unresolved (ambiguous),,,,cafc,2020-06-26,company,BEAV
+2932,petitioner,"Genentech, Inc.",unresolved (none),,,,cafc,2020-07-06,company,DNA_old
+2933,petitioner,"Fitbit, Inc.",unresolved (parent not listed),,,,cafc,2020-07-08,company,FIT
+2936,petitioner,"Ono Pharmaceutical Co., Ltd.",unresolved (none),,,,cafc,2020-07-14,company,OPHLF
+2938,respondent,AK Steel Corp.,unresolved (none),,,,cafc,2020-07-15,company,AKS
+2950,respondent,"Cavium, LLC",unresolved (ambiguous),,,,cafc,2020-07-31,company,CAVM
+2950,respondent,"Dell, Inc.",unresolved (parent not listed),,,,cafc,2020-07-31,company,DELL_old
+2976,respondent,"Genentech, Inc.",unresolved (none),,,,cafc,2020-08-27,company,DNA_old
+2976,petitioner,Baxalta Inc.,unresolved (none),,,,cafc,2020-08-27,company,BXLT
+2985,respondent,Trina Solar (U.S.) Inc.,unresolved (none),,,,cafc,2020-09-03,company,TSL_old
+2996,respondent,Genzyme Corp.,unresolved (none),,,,cafc,2020-10-13,company,GENZ_old
+2999,petitioner,"St. Jude Medical, LLC",unresolved (parent not listed),,,,cafc,2020-10-15,company,STJ
+3001,respondent,"Software AG, Inc.",unresolved (none),,,,cafc,2020-10-23,company,STWRY
+3001,respondent,"Sybase, Inc.",unresolved (parent not listed),,,,cafc,2020-10-23,company,SY2
+3007,petitioner,C R Bard Inc.,unresolved (none),,,,cafc,2020-11-10,company,BCR
+3014,respondent,"Twitter, Inc.",unresolved (parent not listed),,,,cafc,2020-11-25,company,TWTR
+3044,petitioner,"Synchronoss Technologies, Inc.",unresolved (parent not listed),,,,cafc,2021-02-12,company,SNCR
+3051,petitioner,Baxalta Inc.,unresolved (none),,,,cafc,2021-03-01,company,BXLT
+3073,petitioner,Wi-LAN Inc.,unresolved (none),,,,cafc,2021-04-06,company,WILN
+3073,respondent,"VIZIO, Inc.",unresolved (parent not listed),,,,cafc,2021-04-06,company,VZIO
+3101,respondent,"Dell, Inc.",unresolved (parent not listed),,,,cafc,2021-06-03,company,DELL_old
+3101,respondent,"OfficeMax, Inc.",unresolved (parent not listed),,,,cafc,2021-06-03,company,OMX
+3101,respondent,"Overstock.com, Inc.",unresolved (none),,,,cafc,2021-06-03,company,OSTBP
+3101,respondent,"iMedia Brands, Inc.",unresolved (none),,,,cafc,2021-06-03,company,EVLV_old
+3128,respondent,"Maxell, Ltd.",unresolved (none),,,,cafc,2021-08-03,company,MXLLF
+3129,respondent,"L Brands, Inc.",unresolved (none),,,,cafc,2021-08-03,company,BBWI-WI
+3136,respondent,"VMware, Inc.",unresolved (parent not listed),,,,cafc,2021-08-12,company,VMW
+3145,petitioner,"DynCorp International, LLC",unresolved (ambiguous),,,,cafc,2021-08-25,company,DCP_old
+3155,respondent,"Hospira, Inc.",unresolved (parent not listed),,,,cafc,2021-09-01,company,HSP
+3158,petitioner,CalAmp Corp.,unresolved (none),,,,cafc,2021-09-14,company,CAMP_old
+3176,petitioner,"Kent International, Inc.",unresolved (none),,,,cafc,2021-11-03,company,KNTH
+3212,respondent,Wi-LAN Inc.,unresolved (none),,,,cafc,2022-02-04,company,WILN
+3213,petitioner,"Quanergy Systems, Inc.",unresolved (none),,,,cafc,2022-02-04,company,QNGWQ
+3213,respondent,"Velodyne Lidar, Inc.",unresolved (none),,,,cafc,2022-02-04,company,VLDR
+3215,petitioner,"Nippon Shinyaku Co., Ltd.",unresolved (none),,,,cafc,2022-02-08,company,NPNKF
+3218,petitioner,"Opiant Pharmaceuticals, Inc.",unresolved (none),,,,cafc,2022-02-10,company,OPNT
+3273,respondent,Arthrocare Corp.,unresolved (none),,,,cafc,2022-05-27,company,ARTC_old
+3301,petitioner,"Hologic, Inc.",unresolved (none),,,,cafc,2022-08-11,company,HOLX
+3309,respondent,"Varian Medical Systems, Inc.",unresolved (parent not listed),,,,cafc,2022-08-26,company,VAR
+3312,respondent,"Varian Medical Systems, Inc.",unresolved (parent not listed),,,,cafc,2022-08-29,company,VAR
+3317,respondent,Evraz Inc. NA,unresolved (none),,,,cafc,2022-09-08,company,EVRZF
+3333,petitioner,Finjan LLC,unresolved (parent not listed),,,,cafc,2022-11-01,company,FNJN
+3335,respondent,Motorola Mobility LLC,unresolved (ambiguous),,,,cafc,2022-11-04,company,MMI_old
+3335,respondent,Blackboard Inc.,unresolved (ambiguous),,,,cafc,2022-11-04,company,BBBB_old
+3339,petitioner,VLSI Technology LLC,unresolved (none),,,,cafc,2022-11-15,company,VLSI
+3358,petitioner,"Genentech, Inc.",unresolved (none),,,,cafc,2022-12-22,company,DNA_old
+3358,petitioner,"InterMune, Inc.",unresolved (parent not listed),,,,cafc,2022-12-22,company,ITMN
+3371,petitioner,"Oxford Health Plans (NJ), Inc.",unresolved (none),,,,cafc,2023-01-31,company,OHP
+3373,respondent,"Huttig Building Products, Inc.",unresolved (none),,,,cafc,2023-02-07,company,HBP
+3380,respondent,"Hologic, Inc.",unresolved (none),,,,cafc,2023-02-15,company,HOLX
+3410,respondent,"Dell, Inc.",unresolved (parent not listed),,,,cafc,2023-04-12,company,DELL_old
+3410,respondent,"Red Hat, Inc.",unresolved (parent not listed),,,,cafc,2023-04-12,company,RHT
+3433,petitioner,"FMC Technologies, Inc.",unresolved (none),,,,cafc,2023-05-23,company,FTI1
+3450,respondent,Genus PLC,unresolved (none),,,,cafc,2023-07-05,company,GGNS
+3465,respondent,"Alere, Inc.",unresolved (parent not listed),,,,cafc,2023-08-11,company,ALR_old
+3470,respondent,"Dell, Inc.",unresolved (parent not listed),,,,cafc,2023-09-01,company,DELL_old
+3471,respondent,"Cornerstone Building Brands, Inc.",unresolved (parent not listed),,,,cafc,2023-09-07,company,CNR_old2
+3472,respondent,"DivX, LLC",unresolved (ambiguous),,,,cafc,2023-09-11,company,DIVX
+3475,respondent,"Genentech, Inc.",unresolved (none),,,,cafc,2023-09-20,company,DNA_old
+3481,petitioner,Finjan LLC,unresolved (parent not listed),,,,cafc,2023-10-13,company,FNJN
+3481,respondent,"SonicWall, Inc.",unresolved (parent not listed),,,,cafc,2023-10-13,company,SNWL
+3485,petitioner,Genus PLC,unresolved (none),,,,cafc,2023-10-19,company,GGNS
+3486,respondent,"DivX, LLC",unresolved (ambiguous),,,,cafc,2023-10-25,company,DIVX
+3497,respondent,VLSI Technology LLC,unresolved (none),,,,cafc,2023-12-04,company,VLSI
+3499,petitioner,H. Lundbeck A/S,unresolved (none),,,,cafc,2023-12-07,company,HLUKF
+3528,respondent,"Whole Foods Market, Inc.",unresolved (parent not listed),,,,cafc,2024-02-26,company,WFM
+3535,petitioner,"Maxell, Ltd.",unresolved (none),,,,cafc,2024-03-06,company,MXLLF
+3540,respondent,"TD Ameritrade, Inc.",unresolved (none),,,,cafc,2024-03-27,company,AMTD_old
+3548,petitioner,"Salix Pharmaceuticals, Inc.",unresolved (ambiguous),,,,cafc,2024-04-11,company,SLXP
+3548,petitioner,"Salix Pharmaceuticals, Ltd.",unresolved (ambiguous),,,,cafc,2024-04-11,company,SLXP
+3561,respondent,"Black & Decker (U.S.), Inc.",unresolved (ambiguous),,,,cafc,2024-05-08,company,BDK
+3584,respondent,Kindred Group plc,unresolved (none),,,,cafc,2024-06-21,company,KNDGF
+3586,respondent,Hikma Pharmaceuticals PLC,unresolved (none),,,,cafc,2024-06-25,company,HIK
+3590,petitioner,Superbag LLC,unresolved (none),,,,cafc,2024-07-15,company,SUPBF
+3596,respondent,Motorola Mobility LLC,unresolved (ambiguous),,,,cafc,2024-07-26,company,MMI_old
+3628,respondent,"Aetna, Inc.",unresolved (parent not listed),,,,cafc,2024-10-08,company,AET
+3635,petitioner,Motorola Mobility LLC,unresolved (ambiguous),,,,cafc,2024-10-24,company,MMI_old
+3639,respondent,JSR Corp.,unresolved (none),,,,cafc,2024-12-04,company,JSCPF
+3643,petitioner,"DDR Holdings, LLC",unresolved (none),,,,cafc,2024-12-09,company,DDR
+3691,petitioner,"ImmunoGen, Inc.",unresolved (none),,,,cafc,2025-03-06,company,IMGN
+3702,respondent,"DivX, LLC",unresolved (ambiguous),,,,cafc,2025-03-18,company,DIVX
+3708,respondent,Abiomed Inc.,unresolved (none),,,,cafc,2025-03-21,company,ABMD
+3734,respondent,"Concert Pharmaceuticals, Inc.",unresolved (none),,,,cafc,2025-05-07,company,CNCE
+3758,respondent,"VIZIO, Inc.",unresolved (parent not listed),,,,cafc,2025-06-16,company,VZIO
