@@ -5,3 +5,4 @@ data/appeals/prices_peers.csv.gz
 data/appeals/prices_storm.csv.gz
 data/appeals/fts/
 .opinion_cache/
+data/resolver/parents_extra_cache.json
