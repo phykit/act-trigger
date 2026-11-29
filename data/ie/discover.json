@@ -1,0 +1,199 @@
+{
+ "/judgments": {
+  "status": 200,
+  "final_url": "https://judgments.courts.ie/judgments",
+  "bytes": 105583,
+  "judgment_links": [
+   "https://www.courts.ie#judgments-results-heading",
+   "https://www.courts.ie/judgments",
+   "https://www.courts.ie/judgments/38790?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44822?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44824?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44838?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44839?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44840?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44841?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44842?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44843?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44844?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44845?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44846?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44847?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44848?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44849?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44850?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44851?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44852?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44853?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44854?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/documents/72217",
+   "https://www.courts.ie/judgments?page=2"
+  ],
+  "pager_links": [
+   "https://www.courts.ie/judgments?page=2"
+  ],
+  "forms": [
+   {
+    "action": "/judgments",
+    "fields": [
+     "type",
+     "type",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "neutralCitation",
+     "dateFrom",
+     "dateTo",
+     "judge"
+    ]
+   }
+  ],
+  "rows": 0,
+  "row_sample": [],
+  "row_links": [],
+  "pager_text": [
+   "Previous",
+   "Next"
+  ]
+ },
+ "/judgments?page=1": {
+  "status": 200,
+  "final_url": "https://judgments.courts.ie/judgments",
+  "bytes": 105583,
+  "judgment_links": [
+   "https://www.courts.ie#judgments-results-heading",
+   "https://www.courts.ie/judgments",
+   "https://www.courts.ie/judgments/38790?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44822?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44824?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44838?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44839?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44840?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44841?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44842?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44843?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44844?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44845?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44846?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44847?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44848?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44849?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44850?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44851?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44852?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44853?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44854?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/documents/72217",
+   "https://www.courts.ie/judgments?page=2"
+  ],
+  "pager_links": [
+   "https://www.courts.ie/judgments?page=2"
+  ],
+  "forms": [
+   {
+    "action": "/judgments",
+    "fields": [
+     "type",
+     "type",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "neutralCitation",
+     "dateFrom",
+     "dateTo",
+     "judge"
+    ]
+   }
+  ],
+  "rows": 0,
+  "row_sample": [],
+  "row_links": [],
+  "pager_text": [
+   "Previous",
+   "Next"
+  ]
+ },
+ "/judgments?items_per_page=100": {
+  "status": 200,
+  "final_url": "https://judgments.courts.ie/judgments",
+  "bytes": 105583,
+  "judgment_links": [
+   "https://www.courts.ie#judgments-results-heading",
+   "https://www.courts.ie/judgments",
+   "https://www.courts.ie/judgments/38790?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44822?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44824?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44838?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44839?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44840?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44841?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44842?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44843?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44844?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44845?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44846?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44847?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44848?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44849?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44850?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44851?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44852?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44853?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/44854?returnUrl=%2Fjudgments",
+   "https://www.courts.ie/judgments/documents/72217",
+   "https://www.courts.ie/judgments?page=2"
+  ],
+  "pager_links": [
+   "https://www.courts.ie/judgments?page=2"
+  ],
+  "forms": [
+   {
+    "action": "/judgments",
+    "fields": [
+     "type",
+     "type",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "courtIds",
+     "neutralCitation",
+     "dateFrom",
+     "dateTo",
+     "judge"
+    ]
+   }
+  ],
+  "rows": 0,
+  "row_sample": [],
+  "row_links": [],
+  "pager_text": [
+   "Previous",
+   "Next"
+  ]
+ },
+ "/judgments-by-year": {
+  "status": 200,
+  "final_url": "https://www.courts.ie/hubs/not-found?initialRequestUrl=https%3a%2f%2fwww.courts.ie%2fjudgments-by-year",
+  "bytes": 21185,
+  "judgment_links": [
+   "https://judgments.courts.ie/judgments"
+  ],
+  "pager_links": [],
+  "forms": [],
+  "rows": 0,
+  "row_sample": [],
+  "row_links": [],
+  "pager_text": []
+ }
+}
