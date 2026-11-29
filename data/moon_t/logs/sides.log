@@ -1,0 +1,7 @@
+EODHD list TSE active attempt 0: 404 Client Error: Not Found for url: https://eodhd.com/api/exchange-symbol-list/
+EODHD list TSE active attempt 1: 404 Client Error: Not Found for url: https://eodhd.com/api/exchange-symbol-list/
+EODHD list TSE active attempt 2: 404 Client Error: Not Found for url: https://eodhd.com/api/exchange-symbol-list/
+EODHD list TSE delisted attempt 0: 404 Client Error: Not Found for url: https://eodhd.com/api/exchange-symbol-list/
+EODHD list TSE delisted attempt 1: 404 Client Error: Not Found for url: https://eodhd.com/api/exchange-symbol-list/
+EODHD list TSE delisted attempt 2: 404 Client Error: Not Found for url: https://eodhd.com/api/exchange-symbol-list/
+sides: 1597 rows, 496 issuers; EU candidates 1323

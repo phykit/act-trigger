@@ -1,0 +1,1598 @@
+forum,ruling,inv,date,side,name,tier,issuer,lines,cik,fallback_lines,fallback_issuer,fallback_cik,link_dated
+scotus,22,,2006-02-22,petitioner,"DOMINO'S PIZZA, INC., et al.",direct,US25754A2015,US:DPZ,0001286681,,,,True
+scotus,133,,2007-06-18,petitioner,"CREDIT SUISSE SECURITIES (USA) LLC, FKA CREDIT SUISSE FIRST BOSTON LLC, et al.",B2,CH0244767585,SW:UBSG;US:UBS,0001610520,,,,True
+scotus,475,,2012-03-26,petitioner,"CREDIT SUISSE SECURITIES (USA) LLC, et al., PETITIONERS",B2,CH0244767585,SW:UBSG;US:UBS,0001610520,,,,True
+scotus,670,,2015-01-13,respondent,"COUNTRYWIDE HOME LOANS, INC.",B2,US0605051046,US:BAC,0000070858,,,,True
+scotus,1019,,2020-06-01,petitioner,GE ENERGY POWER CONVERSION FRANCE SAS,B2,US3696043013,US:GE,0000040545,,,,True
+scotus,1050,,2021-04-05,petitioner,GOOGLE LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+scotus,1196,,2023-05-18,respondent,GOOGLE LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+scotus,1215,,2023-06-01,respondent,SUPERVALU INC.,B2,US9111631035,US:UNFI,0001020859,,,,True
+cafc,1443,,2013-08-30,respondent,"CQG, Inc.",B2,US11133T1034,US:BR,0001383312,,,,True
+cafc,1448,,2013-09-06,respondent,H.J. Heinz Company,direct,US5007541064,US:KHC,0001637459,,,,True
+cafc,1459,,2013-09-26,respondent,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,1459,,2013-09-26,respondent,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,1465,,2013-10-02,respondent,"Adobe Systems, Inc.",direct,US00724F1012,US:ADBE,0000796343,,,,True
+cafc,1465,,2013-10-02,respondent,"Sun Microsystems, Inc.",B2,US68389X1054,US:ORCL,0001341439,,,,True
+cafc,1479,,2013-10-29,petitioner,"DePuy Synthes Products, LLC",B2,US4781601046,US:JNJ,0000200406,,,,True
+cafc,1567,,2014-04-11,respondent,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,1567,,2014-04-11,respondent,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,1624,,2014-06-24,respondent,"Continental Airlines, Inc.",B2,US9100471096,US:UAL,0000100517,,,,True
+cafc,1657,,2014-08-22,respondent,Research in Motion Limited,direct,CA09228F1036,US:BB,0001070235,,,,True
+cafc,1690,,2014-11-05,respondent,"Adobe Systems, Inc.",direct,US00724F1012,US:ADBE,0000796343,,,,True
+cafc,1777,,2015-04-03,respondent,"MicroStrategy, Inc.",direct,US5949724083,US:MSTR,0001050446,,,,True
+cafc,1825,,2015-06-16,respondent,"Adobe Systems, Inc.",direct,US00724F1012,US:ADBE,0000796343,,,,True
+cafc,1939,,2015-12-15,respondent,"Research in Motion, Ltd.",direct,CA09228F1036,US:BB,0001070235,,,,True
+cafc,2085,,2016-07-22,petitioner,"Unwired Planet, LLC",direct,US3903207039,US:GECC,0001675033,,,,True
+cafc,2116,,2016-09-13,respondent,Activision Blizzard Inc.,B2,US5949181045,US:MSFT,0000789019,,,,True
+cafc,2151,,2016-11-15,petitioner,"Unwired Planet, LLC",direct,US3903207039,US:GECC,0001675033,,,,True
+cafc,2157,,2016-11-21,petitioner,"Unwired Planet, LLC",direct,US3903207039,US:GECC,0001675033,,,,True
+cafc,2158,,2016-11-29,petitioner,"Domino's Pizza, Inc.",direct,US25754A2015,US:DPZ,0001286681,,,,True
+cafc,2158,,2016-11-29,petitioner,"Domino's Pizza, LLC",direct,US25754A2015,US:DPZ,0001286681,,,,True
+cafc,2158,,2016-11-29,respondent,Hilton International Co.,B2,US43300A2033,US:HLT,0001585689,,,,True
+cafc,2201,,2017-02-21,respondent,PNC Bank National Association,B2,US6934751057,US:PNC,0000713676,,,,True
+cafc,2201,,2017-02-21,respondent,"Santander Bank, N.A.",B2,US05964H1059,US:SAN,0000891478,,,,True
+cafc,2295,,2017-07-17,respondent,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2295,,2017-07-17,respondent,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2297,,2017-07-17,respondent,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2297,,2017-07-17,respondent,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2418,,2018-02-20,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,2426,,2018-03-12,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,2436,,2018-03-27,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,2472,,2018-05-15,respondent,"SAP America, Inc.",B2,US8030542042,US:SAP,0001000184,,,,True
+cafc,2515,,2018-07-20,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,2525,,2018-08-02,respondent,"SAP America, Inc.",B2,US8030542042,US:SAP,0001000184,,,,True
+cafc,2568,,2018-10-09,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,2570,,2018-10-12,respondent,Dr Reddy's Laboratories Inc.,direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2570,,2018-10-12,respondent,Dr Reddy's Laboratories Ltd,direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2581,,2018-11-06,respondent,Activision Blizzard Inc.,B2,US5949181045,US:MSFT,0000789019,,,,True
+cafc,2683,,2019-05-14,respondent,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2683,,2019-05-14,respondent,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2684,,2019-05-15,petitioner,Dr. Reddy's Laboratories Inc.,direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2684,,2019-05-15,petitioner,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2684,,2019-05-15,petitioner,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2701,,2019-06-21,respondent,Activision Blizzard Inc.,B2,US5949181045,US:MSFT,0000789019,,,,True
+cafc,2705,,2019-06-25,petitioner,"Hughes Network Systems, LLC",B2,US2787681061,US:ECHO;US:SATS_old,0001415404,,,,True
+cafc,2717,,2019-07-12,petitioner,Dr. Reddy's Laboratories Inc.,direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2737,,2019-08-09,petitioner,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2737,,2019-08-09,petitioner,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2742,,2019-08-14,respondent,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2742,,2019-08-14,respondent,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,2793,,2019-11-19,respondent,Activision Blizzard Inc.,B2,US5949181045,US:MSFT,0000789019,,,,True
+cafc,2825,,2020-01-30,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,2907,,2020-05-21,petitioner,Bishop Hill Energy LLC,B2,CA11271J1075,US:BN,0001001085,,,,True
+cafc,3001,,2020-10-23,respondent,"SAP America, Inc.",B2,US8030542042,US:SAP,0001000184,,,,True
+cafc,3001,,2020-10-23,respondent,"Sybase, Inc.",B2,US8030542042,US:SAP,0001000184,,,,True
+cafc,3052,,2021-03-01,respondent,"SAP America, Inc.",B2,US8030542042,US:SAP,0001000184,,,,True
+cafc,3065,,2021-03-12,respondent,"DePuy Synthes Products, Inc.",B2,US4781601046,US:JNJ,0000200406,,,,True
+cafc,3093,,2021-05-14,petitioner,"ArcelorMittal USA, LLC",B2,US1858991011,US:CLF,0000764065,,,,True
+cafc,3136,,2021-08-12,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3136,,2021-08-12,respondent,"VMware, Inc.",B2,US11135F1012,US:AVGO,0001730168,,,,True
+cafc,3151,,2021-08-26,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3183,,2021-11-24,respondent,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,3267,,2022-05-19,petitioner,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3327,,2022-09-29,petitioner,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,3327,,2022-09-29,petitioner,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,3329,,2022-10-13,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3334,,2022-11-04,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3351,,2022-12-08,petitioner,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3364,,2023-01-09,petitioner,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3371,,2023-01-31,petitioner,UnitedHealthcare Insurance Company Inc.,B2,US91324P1021,US:UNH,0000731766,,,,True
+cafc,3374,,2023-02-08,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3393,,2023-03-13,petitioner,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3399,,2023-03-31,petitioner,Philip Morris Products S.A.,B2,US7181721090,US:PM,0001413329,,,,True
+cafc,3404,,2023-04-05,respondent,AT&T Mobility LLC,B2,US00206R1023,US:T,0000732717,,,,True
+cafc,3404,,2023-04-05,respondent,Sprint United Management Company,B2,US2515661054,US:DTEGY,0000946770,,,,True
+cafc,3410,,2023-04-12,respondent,"Red Hat, Inc.",B2,US4592001014,US:IBM,0000051143,,,,True
+cafc,3412,,2023-04-12,respondent,Philip Morris Products S.A.,B2,US7181721090,US:PM,0001413329,,,,True
+cafc,3415,,2023-04-19,respondent,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,3415,,2023-04-19,respondent,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,3442,,2023-06-12,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3488,,2023-11-03,respondent,"Twitch Interactive, Inc.",B2,US0231351067,US:AMZN,0001018724,,,,True
+cafc,3517,,2024-02-07,petitioner,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3519,,2024-02-09,respondent,Philip Morris Products S.A.,B2,US7181721090,US:PM,0001413329,,,,True
+cafc,3526,,2024-02-16,respondent,"Comcast Cable Communications, LLC",B2,US20030N1019,US:CMCSA,0001166691,,,,True
+cafc,3576,,2024-06-03,petitioner,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3628,,2024-10-08,respondent,"Aetna, Inc.",B2,US1266501006,US:CVS,0000064803,,,,True
+cafc,3634,,2024-10-24,respondent,"Comcast Cable Communications, LLC",B2,US20030N1019,US:CMCSA,0001166691,,,,True
+cafc,3670,,2025-01-27,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3686,,2025-03-04,respondent,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3699,,2025-03-13,respondent,Merck Sharp & Dohme B.V.,B2,US58933Y1055,US:MRK,0000310158,,,,True
+cafc,3699,,2025-03-13,petitioner,"Dr. Reddy's Laboratories, Inc.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,3699,,2025-03-13,petitioner,"Dr. Reddy's Laboratories, Ltd.",direct,US2561352038,US:RDY,0001135951,,,,True
+cafc,3708,,2025-03-21,respondent,Abiomed Europe GmbH,B2,US4781601046,US:JNJ,0000200406,,,,True
+cafc,3708,,2025-03-21,respondent,Abiomed Inc.,B2,US4781601046,US:JNJ,0000200406,,,,True
+cafc,3708,,2025-03-21,respondent,"Abiomed R&D, Inc.",B2,US4781601046,US:JNJ,0000200406,,,,True
+cafc,3740,,2025-05-21,petitioner,Google LLC,B2,US02079K3059,US:GOOGL,0001652044,,,,True
+cafc,3757,,2025-06-16,respondent,"Unwired Planet, LLC",direct,US3903207039,US:GECC,0001675033,,,,True
+scotus,41,,2006-05-15,respondent,"MID ATLANTIC MEDICAL SERVICES, INC.",direct,US:MME,US:MME,,,,,True
+scotus,80,,2007-01-09,petitioner,"MEDIMMUNE, INC.",direct,US:MEDI_old,US:MEDI_old,,,,,True
+scotus,80,,2007-01-09,respondent,"GENENTECH, INC., et al.",direct,US:DNA_old,US:DNA_old,,,,,True
+scotus,135,,2007-06-21,petitioner,"TELLABS, INC., et al.",direct,US:TLAB,US:TLAB,,,,,True
+scotus,189,,2008-06-09,petitioner,"QUANTA COMPUTER, INC., et al.",direct,US74762X4079,US:QUCCF,,,,,True
+scotus,308,,2010-03-02,petitioner,"REED ELSEVIER, INC., et al.,",direct,US:ENL,US:ENL,,,,,True
+scotus,356,,2010-06-21,petitioner,KAWASAKI KISEN KAISHA LTD. et al.,direct,US:KAKKF,US:KAKKF,,,,,True
+scotus,426,,2011-06-13,petitioner,"JANUS CAPITAL GROUP, INC., et al., PETITIONERS",direct,US:JNS,US:JNS,,,,,True
+scotus,506,,2012-06-21,petitioner,SOUTHERN UNION CO.,direct,US:SUG,US:SUG,,,,,True
+scotus,565,,2013-06-10,petitioner,"OXFORD HEALTH PLANS LLC, PETITIONER",direct,US:OHP,US:OHP,,,,,True
+scotus,598,,2014-01-14,respondent,AU OPTRONICS CORP.,direct,US0022551073,US:AUOTY;US:AUO,,,,,True
+scotus,634,,2014-06-02,petitioner,"LIMELIGHT NETWORKS, INC.",direct,US53261M1045,US:EGIO;US:LLNW,,,,,True
+scotus,635,,2014-06-02,petitioner,"NAUTILUS, INC.",direct,US63910B1026,US:NLS,,,,,True
+scotus,668,,2015-03-24,petitioner,"OMNICARE, INC.",direct,US:OCR,US:OCR,,,,,True
+scotus,844,,2017-06-12,respondent,SANTANDER CONSUMER USA INC.,direct,US80283M1018,US:SC,,,,,True
+scotus,901,,2018-06-22,respondent,ION GEOPHYSICAL CORP.,direct,US4620442073,US:IO,,,,,True
+scotus,1096,,2021-06-29,respondent,HOLOGIC INC.,direct,US4364401012,US:HOLX,,,,,True
+scotus,1172,,2023-02-22,petitioner,HELIX ENERGY SOLUTIONS GROUP,direct,US42330P1075,US:HOS;US:HLX,,,,,True
+cafc,1354,,2013-04-18,respondent,"Time Warner Cable, Inc.",direct,US:TWC,US:TWC,,,,,True
+cafc,1357,,2013-04-19,petitioner,"Lazare Kaplan International, Inc.",direct,US:LKII,US:LKII,,,,,True
+cafc,1360,,2013-04-26,respondent,"Nautilus, Inc.",direct,US63910B1026,US:NLS,,,,,True
+cafc,1361,,2013-05-01,respondent,"Allergan, Inc.",direct,IE00BY9D5467,US:AGN,,,,,True
+cafc,1374,,2013-05-16,respondent,NSK Ltd.,direct,US:NPSKF,US:NPSKF,,,,,True
+cafc,1415,,2013-07-26,petitioner,Momenta Pharmaceuticals Inc.,direct,US60877T1007,US:MNTA,,,,,True
+cafc,1419,,2013-07-31,petitioner,"Plantronics, Inc.",direct,US7274931085,US:POLY,,,,,True
+cafc,1430,,2013-08-13,respondent,"Asustek Computer, Inc.",direct,US04648R6053,US:ASUUY,,,,,True
+cafc,1439,,2013-08-23,respondent,Histogen Inc.,direct,US43358Y2028,US:HSTO,,,,,True
+cafc,1443,,2013-08-30,respondent,TD Ameritrade Holding Corp.,direct,US87236Y1082,US:AMTD_old,,,,,True
+cafc,1443,,2013-08-30,respondent,"TD Ameritrade, Inc.",direct,US87236Y1082,US:AMTD_old,,,,,True
+cafc,1450,,2013-09-11,respondent,"St. Jude Medical, Inc.",direct,US:STJ,US:STJ,,,,,True
+cafc,1451,,2013-09-11,respondent,Sears Holdings Corporation,direct,US8123501061,US:SHLD_old;US:SHLDQ,,,,,True
+cafc,1465,,2013-10-02,respondent,"Software AG, Inc.",direct,US83403H1014,US:STWRY,,,,,True
+cafc,1504,,2013-12-30,respondent,"Allergan, Inc.",direct,IE00BY9D5467,US:AGN,,,,,True
+cafc,1537,,2014-02-24,petitioner,"Impax Laboratories, Inc.",direct,US45256B1017,US:IPXL,,,,,True
+cafc,1556,,2014-03-31,petitioner,"Allergan, Inc.",direct,IE00BY9D5467,US:AGN,,,,,True
+cafc,1610,,2014-06-10,respondent,"Allergan, Inc.",direct,IE00BY9D5467,US:AGN,,,,,True
+cafc,1619,,2014-06-20,respondent,Yahoo! Inc.,direct,US9843321061,US:YHOO,,,,,True
+cafc,1625,,2014-06-27,petitioner,"Hill-Rom Company, Inc.",direct,US4314751029,US:HRC,,,,,True
+cafc,1634,,2014-07-11,respondent,"Electronics for Imaging, Inc.",direct,US2860821022,US:EFII,,,,,True
+cafc,1634,,2014-07-11,respondent,"Asustek Computer, Inc.",direct,US04648R6053,US:ASUUY,,,,,True
+cafc,1664,,2014-09-10,respondent,AOL Inc.,direct,US:AOL,US:AOL,,,,,True
+cafc,1664,,2014-09-10,respondent,Yahoo! Inc.,direct,US9843321061,US:YHOO,,,,,True
+cafc,1671,,2014-09-15,petitioner,"SRA International, Inc.",direct,US:SRX,US:SRX,,,,,True
+cafc,1678,,2014-09-25,respondent,"Advance America, Cash Advance Centers, Inc.",direct,US:AEA,US:AEA,,,,,True
+cafc,1681,,2014-10-14,respondent,"Citrix Systems, Inc.",direct,US1773761002,US:CTXS,,,,,True
+cafc,1689,,2014-10-22,respondent,"Pulse Electronics, Inc.",direct,US:PULS1,US:PULS1,,,,,True
+cafc,1690,,2014-11-05,respondent,"Citrix Systems, Inc.",direct,US1773761002,US:CTXS,,,,,True
+cafc,1691,,2014-11-06,respondent,"CSR, plc",direct,US:CSRE_old2,US:CSRE_old2,,,,,True
+cafc,1693,,2014-11-17,petitioner,Antares Pharma Inc.,direct,US0366421065,US:ATRS,,,,,True
+cafc,1697,,2014-11-20,petitioner,"Callidus Software, Inc.",direct,US13123E5006,US:CALD,,,,,True
+cafc,1704,,2014-12-04,petitioner,"Acer, Inc.",direct,US:ACEYY,US:ACEYY,,,,,True
+cafc,1706,,2014-12-05,respondent,"DDR Holdings, LLC",direct,US82981J1097,US:DDR,,,,,True
+cafc,1728,,2015-01-13,respondent,"C.R. Bard, Inc.",direct,US:BCR,US:BCR,,,,,True
+cafc,1737,,2015-02-02,respondent,"Nikon, Inc.",direct,JP3657400002,US:NINOF,,,,,True
+cafc,1737,,2015-02-02,respondent,Olympus Corp.,direct,US68163W1099,US:OCPNY,,,,,True
+cafc,1742,,2015-02-10,respondent,"J.C. Penney Corporation, Inc.",direct,US7081601061,US:JCP,,,,,True
+cafc,1743,,2015-02-12,petitioner,"Avon Products, Inc.",direct,US0543031027,US:AVP,,,,,True
+cafc,1754,,2015-03-02,respondent,"NuVasive, Inc.",direct,US6707041058,US:NUVA,,,,,True
+cafc,1766,,2015-03-16,respondent,Enzo Biochem Inc,direct,US2941001024,US:ENZ,,,,,True
+cafc,1769,,2015-03-20,petitioner,"Allergan, Inc.",direct,IE00BY9D5467,US:AGN,,,,,True
+cafc,1794,,2015-04-27,respondent,"Nautilus, Inc.",direct,US63910B1026,US:NLS,,,,,True
+cafc,1796,,2015-05-04,respondent,"Nautilus, Inc.",direct,US63910B1026,US:NLS,,,,,True
+cafc,1798,,2015-05-06,respondent,Hikma Pharmaceuticals PLC,direct,US:HIK,US:HIK,,,,,True
+cafc,1805,,2015-05-13,respondent,"Limelight Networks, Inc.",direct,US53261M1045,US:EGIO;US:LLNW,,,,,True
+cafc,1818,,2015-06-10,respondent,"Mitsubishi Gas Chemical Company, Inc.",direct,JP3896800004,US:MBGCF,2079706,,,,True
+cafc,1819,,2015-06-10,respondent,"Mitsubishi Gas Chemical Company, Inc.",direct,JP3896800004,US:MBGCF,2079706,,,,True
+cafc,1825,,2015-06-16,respondent,"Citrix Systems, Inc.",direct,US1773761002,US:CTXS,,,,,True
+cafc,1830,,2015-06-18,petitioner,Momenta Pharmaceuticals Inc.,direct,US60877T1007,US:MNTA,,,,,True
+cafc,1846,,2015-07-02,respondent,"Hospira, Inc.",direct,US:HSP,US:HSP,,,,,True
+cafc,1863,,2015-08-04,respondent,"Allergan, Inc.",direct,IE00BY9D5467,US:AGN,,,,,True
+cafc,1870,,2015-08-13,respondent,"Limelight Networks, Inc.",direct,US53261M1045,US:EGIO;US:LLNW,,,,,True
+cafc,1871,,2015-08-13,respondent,"Freescale Semiconductor, Inc.",direct,US:FSL,US:FSL,,,,,True
+cafc,1894,,2015-09-24,respondent,Shire LLC,direct,US82481R1068,US:SHPG,,,,,True
+cafc,1901,,2015-10-02,petitioner,"Spectrum Pharmaceuticals, Inc.",direct,US84763A1088,US:SPPI,,,,,True
+cafc,1912,,2015-10-29,respondent,"St. Jude Medical, Inc.",direct,US:STJ,US:STJ,,,,,True
+cafc,1916,,2015-11-10,petitioner,"Momenta Pharmaceuticals, Inc.",direct,US60877T1007,US:MNTA,,,,,True
+cafc,1917,,2015-11-10,petitioner,"Momenta Pharmaceuticals, Inc.",direct,US60877T1007,US:MNTA,,,,,True
+cafc,1918,,2015-11-10,petitioner,"Momenta Pharmaceuticals, Inc.",direct,US60877T1007,US:MNTA,,,,,True
+cafc,1921,,2015-11-10,respondent,"Leggett & Platt, Inc.",direct,US5246601075,US:LEG,,,,,True
+cafc,1927,,2015-11-16,respondent,"Limelight Networks, Inc.",direct,US53261M1045,US:EGIO;US:LLNW,,,,,True
+cafc,1951,,2016-01-08,petitioner,"Wi-LAN, Inc.",direct,US:WILN,US:WILN,,,,,True
+cafc,1965,,2016-01-29,petitioner,"Avid Technology, Inc.",direct,US05367P1003,US:AVID,,,,,True
+cafc,1979,,2016-02-12,respondent,"Lexmark International, Inc.",direct,US:LXK,US:LXK,,,,,True
+cafc,1980,,2016-02-12,respondent,"Lexmark International, Inc.",direct,US:LXK,US:LXK,,,,,True
+cafc,1986,,2016-02-22,respondent,"Lexmark International, Inc.",direct,US:LXK,US:LXK,,,,,True
+cafc,1990,,2016-02-29,petitioner,"Silver Spring Networks, Inc.",direct,US:SSNI,US:SSNI,,,,,True
+cafc,1993,,2016-03-01,respondent,"Avid Technology, Inc.",direct,US05367P1003,US:AVID,,,,,True
+cafc,2010,,2016-03-18,respondent,Acorda Therapeutics Inc.,direct,US00484M6012,US:ACOR,,,,,True
+cafc,2016,,2016-03-23,respondent,"B/E Aerospace, Inc.",direct,US:BEAV,US:BEAV,,,,,True
+cafc,2018,,2016-03-31,respondent,"Bon-Ton Stores, Inc.",direct,US09776J1016,US:BONTQ;US:BONT,,,,,True
+cafc,2018,,2016-03-31,respondent,"Nordstrom, Inc.",direct,US6556641008,US:JWN,,,,,True
+cafc,2051,,2016-05-17,respondent,"Shutterfly, Inc.",direct,US82568P3047,US:SFLY,,,,,True
+cafc,2051,,2016-05-17,respondent,"Twitter, Inc.",direct,US90184L1026,US:TWTR,,,,,True
+cafc,2051,,2016-05-17,respondent,Yahoo! Inc.,direct,US9843321061,US:YHOO,,,,,True
+cafc,2060,,2016-06-03,respondent,"NuVasive, Inc.",direct,US6707041058,US:NUVA,,,,,True
+cafc,2089,,2016-08-01,petitioner,"Wi-LAN, Inc.",direct,US:WILN,US:WILN,,,,,True
+cafc,2095,,2016-08-09,respondent,"NuVasive, Inc.",direct,US6707041058,US:NUVA,,,,,True
+cafc,2116,,2016-09-13,respondent,Activision Blizzard Inc.,direct,US00507V1098,US:ATVI,,,,,True
+cafc,2116,,2016-09-13,respondent,Electronic Arts Inc.,direct,US2855121099,US:EA,,,,,True
+cafc,2116,,2016-09-13,respondent,"Electronic Arts, Inc.",direct,US2855121099,US:EA,,,,,True
+cafc,2128,,2016-09-23,respondent,"Cox Communications, Inc.",direct,US:COX,US:COX,,,,,True
+cafc,2131,,2016-09-30,respondent,Symantec Corp.,direct,US6687711084,US:GEN;US:NLOK;US:SYMC,,,,,True
+cafc,2148,,2016-11-09,petitioner,"NuVasive, Inc.",direct,US6707041058,US:NUVA,,,,,True
+cafc,2158,,2016-11-29,respondent,Starwood Hotels & Resorts Worldwide Inc.,direct,US85590A4013,US:HOT,,,,,True
+cafc,2163,,2016-12-07,petitioner,"NuVasive, Inc.",direct,US6707041058,US:NUVA,,,,,True
+cafc,2180,,2017-01-06,respondent,HSN Inc.,direct,US:HSNI,US:HSNI,,,,,True
+cafc,2182,,2017-01-09,respondent,"Immunogen, Inc.",direct,US45253H1014,US:IMGN,,,,,True
+cafc,2186,,2017-01-24,petitioner,"Bed Bath & Beyond, Inc.",direct,US6903701018,US:NXH;US:BBBY;US:BYON;US:OSTK,,,,,True
+cafc,2195,,2017-02-14,petitioner,"Level 3 Communications, LLC",direct,US:LVLT,US:LVLT,,,,,True
+cafc,2370,,2017-12-05,respondent,DISH Network LLC,direct,US25470M1099,US:DISH,,,,,True
+cafc,2371,,2017-12-07,respondent,Arctic Cat Inc.,direct,US:ACAT,US:ACAT,1781726,,,,True
+cafc,2372,,2017-12-08,respondent,"Bed Bath & Beyond, Inc.",direct,US6903701018,US:NXH;US:BBBY;US:BYON;US:OSTK,,,,,True
+cafc,2391,,2018-01-10,respondent,"Finjan, Inc.",direct,US31788H1059,US:FNJN,,,,,True
+cafc,2396,,2018-01-22,petitioner,Yingli Green Energy Holding Company Limited,direct,US98584B1035,US:YGE,,,,,True
+cafc,2412,,2018-02-09,respondent,"Arctic Cat, Inc.",direct,US:ACAT,US:ACAT,1781726,,,,True
+cafc,2429,,2018-03-14,petitioner,"Hologic, Inc.",direct,US4364401012,US:HOLX,,,,,True
+cafc,2445,,2018-04-16,respondent,"Sumitomo Dainippon Pharma Co., Ltd.",direct,US:DNPUF,US:DNPUF,,,,,True
+cafc,2448,,2018-04-19,respondent,E*TRADE Financial Corporation,direct,US2692464017,US:ETFC,,,,,True
+cafc,2448,,2018-04-19,respondent,TD Ameritrade Holding Corp.,direct,US87236Y1082,US:AMTD_old,,,,,True
+cafc,2448,,2018-04-19,respondent,"TD Ameritrade, Inc.",direct,US87236Y1082,US:AMTD_old,,,,,True
+cafc,2456,,2018-04-26,petitioner,"01 Communique Laboratory, Inc.",direct,US:OCQLF,US:OCQLF,,,,,True
+cafc,2456,,2018-04-26,respondent,"Citrix Systems, Inc.",direct,US1773761002,US:CTXS,,,,,True
+cafc,2464,,2018-05-04,respondent,"Sienna Biopharmaceuticals, Inc.",direct,US82622H1086,US:SNNAQ;US:SNNA,,,,,True
+cafc,2501,,2018-06-28,petitioner,Lannett Company Inc.,direct,US5160121019,US:LCI,,,,,True
+cafc,2501,,2018-06-28,petitioner,Lannett Holdings Inc.,direct,US5160121019,US:LCI,,,,,True
+cafc,2517,,2018-07-20,respondent,"Akorn, Inc.",direct,US0097281069,US:AKRX,,,,,True
+cafc,2517,,2018-07-20,petitioner,"Allergan, Inc.",direct,IE00BY9D5467,US:AGN,,,,,True
+cafc,2552,,2018-09-10,petitioner,Acorda Therapeutics Inc.,direct,US00484M6012,US:ACOR,,,,,True
+cafc,2552,,2018-09-10,petitioner,"Acorda Therapeutics, Inc.",direct,US00484M6012,US:ACOR,,,,,True
+cafc,2570,,2018-10-12,respondent,Momenta Pharmaceuticals Inc.,direct,US60877T1007,US:MNTA,,,,,True
+cafc,2581,,2018-11-06,respondent,Activision Blizzard Inc.,direct,US00507V1098,US:ATVI,,,,,True
+cafc,2581,,2018-11-06,respondent,Electronic Arts Inc.,direct,US2855121099,US:EA,,,,,True
+cafc,2597,,2018-12-07,petitioner,"Green Bancorp, Inc.",direct,US39260X1000,US:GNBC,,,,,True
+cafc,2599,,2018-12-07,respondent,Mitsubishi Tanabe Pharma Corporation,direct,US:MTZPY,US:MTZPY,,,,,True
+cafc,2623,,2019-02-07,petitioner,"Momenta Pharmaceuticals, Inc.",direct,US60877T1007,US:MNTA,,,,,True
+cafc,2643,,2019-03-14,petitioner,Hikma Pharmaceuticals LLC,direct,US:HIK,US:HIK,,,,,True
+cafc,2643,,2019-03-14,petitioner,Hikma Pharmaceuticals PLC,direct,US:HIK,US:HIK,,,,,True
+cafc,2648,,2019-03-26,petitioner,Arctic Cat Inc.,direct,US:ACAT,US:ACAT,1781726,,,,True
+cafc,2649,,2019-03-28,respondent,"Assertio Therapeutics, Inc.",direct,US04546C2052,US:ASRT,,,,,True
+cafc,2656,,2019-04-08,petitioner,CalAmp Corp.,direct,US1281261099,US:CAMP_old,,,,,True
+cafc,2683,,2019-05-14,respondent,Hikma Pharmaceuticals LLC,direct,US:HIK,US:HIK,,,,,True
+cafc,2684,,2019-05-15,respondent,"Horizon Pharma, Inc.",direct,IE00BQPVQZ61,US:HZNP,,,,,True
+cafc,2701,,2019-06-21,respondent,Activision Blizzard Inc.,direct,US00507V1098,US:ATVI,,,,,True
+cafc,2704,,2019-06-25,respondent,"Fitbit, Inc.",direct,US33812L1026,US:FIT,2065232,,,,True
+cafc,2713,,2019-07-10,respondent,DISH Network LLC,direct,US25470M1099,US:DISH,,,,,True
+cafc,2751,,2019-08-29,respondent,"Allergan, Inc.",direct,IE00BY9D5467,US:AGN,,,,,True
+cafc,2793,,2019-11-19,respondent,Activision Blizzard Inc.,direct,US00507V1098,US:ATVI,,,,,True
+cafc,2795,,2019-11-22,respondent,DISH Network LLC,direct,US25470M1099,US:DISH,,,,,True
+cafc,2831,,2020-02-07,petitioner,"Hitachi Metals, Ltd.",direct,US:HMTLF,US:HMTLF,,,,,True
+cafc,2836,,2020-02-13,respondent,Casper Sleep Inc.,direct,US1476261052,US:CSPR,,,,,True
+cafc,2839,,2020-02-19,petitioner,Arctic Cat Inc.,direct,US:ACAT,US:ACAT,1781726,,,,True
+cafc,2842,,2020-03-02,respondent,"ACE Ethanol, LLC",direct,US:ACEEU,US:ACEEU,,,,,True
+cafc,2842,,2020-03-02,respondent,"Al-Corn Clean Fuel, LLC",direct,US:ACCLL,US:ACCLL,,,,,True
+cafc,2846,,2020-03-06,respondent,DISH Network LLC,direct,US25470M1099,US:DISH,,,,,True
+cafc,2865,,2020-04-08,respondent,"Progenics Pharmaceuticals, Inc.",direct,US7431871067,US:PGNX,,,,,True
+cafc,2869,,2020-04-08,respondent,Lighting Science Group Corporation,direct,US53224G7079,US:LSCG,,,,,True
+cafc,2871,,2020-04-09,petitioner,Nevro Corp.,direct,US64157F1030,US:NVRO,,,,,True
+cafc,2884,,2020-04-21,petitioner,DISH Network LLC,direct,US25470M1099,US:DISH,,,,,True
+cafc,2887,,2020-04-22,petitioner,"Hologic, Inc.",direct,US4364401012,US:HOLX,,,,,True
+cafc,2906,,2020-05-20,respondent,"Electronic Arts, Inc.",direct,US2855121099,US:EA,,,,,True
+cafc,2933,,2020-07-08,petitioner,"Fitbit, Inc.",direct,US33812L1026,US:FIT,2065232,,,,True
+cafc,2936,,2020-07-14,petitioner,"Ono Pharmaceutical Co., Ltd.",direct,US:OPHLF,US:OPHLF,,,,,True
+cafc,3001,,2020-10-23,respondent,"Software AG, Inc.",direct,US83403H1014,US:STWRY,,,,,True
+cafc,3014,,2020-11-25,respondent,"Twitter, Inc.",direct,US90184L1026,US:TWTR,,,,,True
+cafc,3044,,2021-02-12,petitioner,"Synchronoss Technologies, Inc.",direct,US87157B4005,US:SNCR,,,,,True
+cafc,3073,,2021-04-06,respondent,"VIZIO, Inc.",direct,US92858V1017,US:VZIO,,,,,True
+cafc,3101,,2021-06-03,respondent,"Overstock.com, Inc.",direct,US:OSTBP,US:OSTBP,,,,,True
+cafc,3129,,2021-08-03,respondent,"L Brands, Inc.",direct,US:BBWI-WI,US:BBWI-WI,,,,,True
+cafc,3136,,2021-08-12,respondent,"VMware, Inc.",direct,US9285634021,US:VMW,,,,,True
+cafc,3158,,2021-09-14,petitioner,CalAmp Corp.,direct,US1281261099,US:CAMP_old,,,,,True
+cafc,3213,,2022-02-04,respondent,"Velodyne Lidar, Inc.",direct,US92259F1012,US:GRAF_old;US:VLDR,,,,,True
+cafc,3215,,2022-02-08,petitioner,"Nippon Shinyaku Co., Ltd.",direct,JP3717600005,US:NPNKF,,,,,True
+cafc,3218,,2022-02-10,petitioner,"Opiant Pharmaceuticals, Inc.",direct,US6837501039,US:OPNT,,,,,True
+cafc,3301,,2022-08-11,petitioner,"Hologic, Inc.",direct,US4364401012,US:HOLX,,,,,True
+cafc,3317,,2022-09-08,respondent,Evraz Inc. NA,direct,GB00B71N6K86,LSE:EVR;US:EVRZF,,,,,True
+cafc,3380,,2023-02-15,respondent,"Hologic, Inc.",direct,US4364401012,US:HOLX,,,,,True
+cafc,3535,,2024-03-06,petitioner,"Maxell, Ltd.",direct,US:MXLLF,US:MXLLF,,,,,True
+cafc,3584,,2024-06-21,respondent,Kindred Group plc,direct,US:KNDGF,US:KNDGF,,,,,True
+cafc,3590,,2024-07-15,petitioner,Superbag LLC,direct,US:SUPBF,US:SUPBF,,,,,True
+scotus,164,,2008-03-03,petitioner,"WARNER-LAMBERT CO., LLC, et al.",B3,US7170811035,US:PFE,78003,,,,True
+scotus,629,,2014-05-19,respondent,"METRO-GOLDWYN-MAYER, INC.",B3,US0231351067,US:AMZN,1018724,,,,True
+scotus,812,,2017-02-22,petitioner,LIFE TECHNOLOGIES CORP.,B3,US8835561023,US:TMO,97745,,,,True
+scotus,1006,,2020-04-20,petitioner,ATLANTIC RICHFIELD CO.,B3,US56585A1025,US:MPC,1510295,,,,True
+scotus,1215,,2023-06-01,respondent,SUPERVALU INC.,B3,US9111631035,US:UNFI,1020859,,,,True
+cafc,1349,,2013-04-16,petitioner,"Genentech, Inc.",B3,US:RHHBF,US:RHHBF,,,,,True
+cafc,1372,,2013-05-10,petitioner,"Genentech, Inc.",B3,US:RHHBF,US:RHHBF,,,,,True
+cafc,1427,,2013-08-09,respondent,Chrysler LLC,B3,US1729674242,US:C,831001,,,,True
+cafc,1465,,2013-10-02,respondent,"Sun Microsystems, Inc.",B3,US68389X1054,US:ORCL,1341439,,,,True
+cafc,1465,,2013-10-02,respondent,"Sybase, Inc.",B3,US8030542042,US:SAP,1000184,,,,True
+cafc,1562,,2014-04-07,petitioner,"International Securities Exchange, LLC",B3,US6311031081,US:NDAQ,1120193,,,,True
+cafc,1567,,2014-04-11,petitioner,"Genentech, Inc.",B3,US:RHHBF,US:RHHBF,,,,,True
+cafc,1573,,2014-04-22,respondent,"Genentech, Inc.",B3,US:RHHBF,US:RHHBF,,,,,True
+cafc,1624,,2014-06-24,respondent,"Ticketmaster, LLC",B3,US5380341090,US:LYV,1335258,,,,True
+cafc,1666,,2014-09-10,petitioner,"Michaels Stores, Inc.",B3,US59408Q1067,US:MIK,,,,,True
+cafc,1714,,2014-12-15,petitioner,"Applied Biosystems, LLC",B3,US8835561023,US:TMO,97745,,,,True
+cafc,1865,,2015-08-07,respondent,"Covidien, Inc.",B3,IE00BTN1Y115,LSE:0Y6X;US:MDT,1613103,,,,True
+cafc,1888,,2015-09-08,respondent,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,1925,,2015-11-12,petitioner,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,1976,,2016-02-10,respondent,Compaq Computer Corp.,B3,US40434L1052,US:HPQ,47217,,,,True
+cafc,2035,,2016-04-19,petitioner,"Coleman Company, Inc.",B3,US6512291062,US:NWL,814453,,,,True
+cafc,2059,,2016-05-31,respondent,"Ruckus Wireless, Inc.",B3,US20337X1090,US:VISN;US:COMM,,,,,True
+cafc,2077,,2016-07-11,respondent,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2078,,2016-07-11,respondent,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2158,,2016-11-29,petitioner,"OpenTable, Inc.",B3,US09857L1089,US:BKNG;US:PCLN_old,1075531,,,,True
+cafc,2158,,2016-11-29,respondent,"Orbitz, LLC",B3,US30212P3038,US:EXPE,1324424,,,,True
+cafc,2158,,2016-11-29,respondent,"Ticketmaster, LLC",B3,US5380341090,US:LYV,1335258,,,,True
+cafc,2295,,2017-07-17,respondent,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2301,,2017-07-17,respondent,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2319,,2017-08-10,respondent,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2356,,2017-10-26,respondent,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2364,,2017-11-13,petitioner,"Applied Biosystems, LLC",B3,US8835561023,US:TMO,97745,,,,True
+cafc,2391,,2018-01-10,petitioner,"Blue Coat Systems, Inc.",B3,US6687711084,US:GEN;US:NLOK;US:SYMC,,,,,True
+cafc,2407,,2018-02-06,respondent,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2515,,2018-07-20,respondent,"Yahoo!, Inc.",B3,US92343V1044,US:VZ,732712,,,,True
+cafc,2522,,2018-07-27,respondent,Time Warner Cable Inc.,B3,US16119P1084,US:CHTR,1091667,,,,True
+cafc,2522,,2018-07-27,respondent,"Time Warner Cable, LLC",B3,US16119P1084,US:CHTR,1091667,,,,True
+cafc,2643,,2019-03-14,respondent,"Forest Laboratories, LLC",B3,US00287Y1091,US:ABBV,1551152,,,,True
+cafc,2737,,2019-08-09,petitioner,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2795,,2019-11-22,respondent,"Cox Communications, Inc.",B3,US16119P1084,US:CHTR,1091667,,,,True
+cafc,2805,,2019-12-16,petitioner,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2816,,2020-01-09,petitioner,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2817,,2020-01-10,petitioner,"Genentech, Inc.",B3,US:RHHBF,US:RHHBF,,,,,True
+cafc,2817,,2020-01-10,respondent,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,2865,,2020-04-08,respondent,Wyeth LLC,B3,US7170811035,US:PFE,78003,,,,True
+cafc,2932,,2020-07-06,petitioner,"Genentech, Inc.",B3,US:RHHBF,US:RHHBF,,,,,True
+cafc,2976,,2020-08-27,respondent,"Genentech, Inc.",B3,US:RHHBF,US:RHHBF,,,,,True
+cafc,2996,,2020-10-13,respondent,Genzyme Corp.,B3,US80105N1054,US:SNY,1121404,,,,True
+cafc,2999,,2020-10-15,petitioner,"St. Jude Medical, LLC",B3,US0028241000,US:ABT,1800,,,,True
+cafc,3001,,2020-10-23,respondent,"Sybase, Inc.",B3,US8030542042,US:SAP,1000184,,,,True
+cafc,3101,,2021-06-03,respondent,"OfficeMax, Inc.",B3,US88337F1057,US:ODP,,,,,True
+cafc,3155,,2021-09-01,respondent,"Hospira, Inc.",B3,US7170811035,US:PFE,78003,,,,True
+cafc,3339,,2022-11-15,petitioner,VLSI Technology LLC,B3,NL0009538784,US:NXPI,1413447,,,,True
+cafc,3358,,2022-12-22,petitioner,"Genentech, Inc.",B3,US:RHHBF,US:RHHBF,,,,,True
+cafc,3410,,2023-04-12,respondent,"Red Hat, Inc.",B3,US4592001014,US:IBM,51143,,,,True
+cafc,3433,,2023-05-23,petitioner,"FMC Technologies, Inc.",B3,GB00BDSFG982,LSE:0RMV;US:FTI,1681459,,,,True
+cafc,3475,,2023-09-20,respondent,"Genentech, Inc.",B3,US:RHHBF,US:RHHBF,,,,,True
+cafc,3497,,2023-12-04,respondent,VLSI Technology LLC,B3,NL0009538784,US:NXPI,1413447,,,,True
+cafc,3528,,2024-02-26,respondent,"Whole Foods Market, Inc.",B3,US0231351067,US:AMZN,1018724,,,,True
+cafc,3540,,2024-03-27,respondent,"TD Ameritrade, Inc.",B3,CA8911605092,US:TD,947263,,,,True
+cafc,3628,,2024-10-08,respondent,"Aetna, Inc.",B3,US1266501006,US:CVS,64803,,,,True
+cafc,3708,,2025-03-21,respondent,Abiomed Inc.,B3,US4781601046,US:JNJ,200406,,,,True
+scotus,1019,,2020-06-01,respondent,OUTOKUMPU STAINLESS USA LLC,B2,US:OUTFF,US:OUTFF,,,,,True
+cafc,1373,,2013-05-13,respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+cafc,1381,,2013-05-21,respondent,Broetje Automation GMBH,B2,US81943J1088,US:SIELY,,,,,True
+cafc,1440,,2013-08-23,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,1470,,2013-10-10,respondent,"SeaChange International, Inc.",direct,US8116991071,US:SEAC,,,,,True
+cafc,1486,,2013-11-18,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,1618,,2014-06-19,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,1737,,2015-02-02,respondent,Olympus Corp.,direct,US:OCPNF,US:OCPNF,,,,,True
+cafc,1774,,2015-03-31,respondent,"Daiichi Sankyo Co., Ltd.",direct,US:DSKYF,US:DSKYF,,,,,True
+cafc,1798,,2015-05-06,respondent,Hikma Pharmaceuticals PLC,direct,US:HKMPF,US:HKMPF,,,,,True
+cafc,1811,,2015-05-18,petitioner,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,1871,,2015-08-13,respondent,Samsung Electronics Co Ltd,direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,1890,,2015-09-17,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,1893,,2015-09-21,petitioner,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,1894,,2015-09-24,petitioner,Johnson Matthey Pharmaceutical Materials,B2,US:JMATF,US:JMATF,,,,,True
+cafc,1941,,2015-12-16,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,1967,,2016-01-29,petitioner,"Akzo Nobel Coatings, Inc.",B2,US:AKZOF,US:AKZOF,3124,,,,True
+cafc,1989,,2016-02-26,petitioner,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,1994,,2016-03-01,respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+cafc,2092,,2016-08-01,respondent,"Daifuku Co., Ltd.",direct,US:DAIUF,US:DAIUF,1762831,,,,True
+cafc,2137,,2016-10-07,petitioner,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,2154,,2016-11-17,respondent,"Advanced Bionics, LLC",B2,US83569C1027,US:SONVY,,,,,True
+cafc,2154,,2016-11-17,petitioner,Cochlear Ltd.,direct,US:CHEOF,US:CHEOF,,,,,True
+cafc,2205,,2017-03-03,respondent,"Nintendo Co., Ltd",direct,JP3756600007,US:NTDOF,,,,,True
+cafc,2233,,2017-04-17,petitioner,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,2239,,2017-04-28,respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+cafc,2343,,2017-09-15,petitioner,"Idemitsu Kosan Co., Ltd.",direct,US:IDKOF,US:IDKOF,,,,,True
+cafc,2418,,2018-02-20,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,2469,,2018-05-11,respondent,Japan Tobacco Inc.,direct,JP3726800000,US:JAPAF,,,,,True
+cafc,2487,,2018-06-07,petitioner,PGS Geophysical AS,B2,US:TGSNF,US:TGSNF,,,,,True
+cafc,2549,,2018-09-10,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,2643,,2019-03-14,petitioner,Hikma Pharmaceuticals PLC,direct,US:HKMPF,US:HKMPF,,,,,True
+cafc,2688,,2019-05-23,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,2691,,2019-06-12,petitioner,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,2718,,2019-07-12,petitioner,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,2734,,2019-08-06,petitioner,"Ajinomoto Co., Inc.",direct,US:AJINF,US:AJINF,,,,,True
+cafc,2773,,2019-10-17,respondent,"L'Oreal USA, Inc.",B2,FR0000120321,PA:OR;US:LRLCF,,,,,True
+cafc,2898,,2020-05-08,petitioner,Eagle Pharmaceuticals Inc.,direct,US2697961082,US:EGRX,,,,,True
+cafc,2936,,2020-07-14,petitioner,"Ono Pharmaceutical Co., Ltd.",direct,US:OPHLF,US:OPHLF,,,,,True
+cafc,3035,,2021-02-01,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,3053,,2021-03-02,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,3109,,2021-06-11,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,3152,,2021-08-31,petitioner,"Webco Industries, Inc.",direct,US9476211084,US:WEBC,,,,,True
+cafc,3167,,2021-10-07,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,3169,,2021-10-12,respondent,Nokia Solutions and Networks Oy,B2,US:NOKBF,US:NOKBF,924613,,,,True
+cafc,3242,,2022-03-24,petitioner,"Hunting Titan, Inc.",B2,US:HNTIF,US:HNTIF,,,,,True
+cafc,3248,,2022-04-01,respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+cafc,3249,,2022-04-04,petitioner,"Littelfuse, Inc.",direct,US5370081045,US:LFUS,889331,,,,True
+cafc,3279,,2022-06-13,respondent,"L'Oreal USA, Inc.",B2,FR0000120321,PA:OR;US:LRLCF,,,,,True
+cafc,3307,,2022-08-18,respondent,"Eagle Pharmaceuticals, Inc.",direct,US2697961082,US:EGRX,,,,,True
+cafc,3317,,2022-09-08,respondent,"Edro Specialty Steels, Inc.",B2,US:VLPNF,US:VLPNF,,,,,True
+cafc,3374,,2023-02-08,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,3442,,2023-06-12,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,3450,,2023-07-05,respondent,Genus PLC,direct,US:GENSF,US:GENSF,,,,,True
+cafc,3485,,2023-10-19,petitioner,Genus PLC,direct,US:GENSF,US:GENSF,,,,,True
+cafc,3535,,2024-03-06,petitioner,"Maxell, Ltd.",direct,US:MXLLF,US:MXLLF,,,,,True
+cafc,3584,,2024-06-21,respondent,Kindred Group plc,direct,US:KNDGF,US:KNDGF,,,,,True
+cafc,3586,,2024-06-25,respondent,Hikma Pharmaceuticals PLC,direct,US:HKMPF,US:HKMPF,,,,,True
+cafc,3623,,2024-09-18,petitioner,"Astellas Pharma, Inc.",direct,US:ALPMF,US:ALPMF,,,,,True
+cafc,3667,,2025-01-14,respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+cafc,3758,,2025-06-16,respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+scotus,63,,2006-06-22,petitioner,"LABORATORY CORPORATION OF AMERICA HOLDINGS, DBA LABCORP",C,US5049221055,US:LH,920148,,,,True
+scotus,78,,2006-12-11,petitioner,"BP AMERICA PRODUCTION COMPANY, SUCCESSOR IN INTEREST TO AMOCO PRODUCTION COMPANY, et al.",C,US0556221044,US:BP,313807,,,,True
+scotus,171,,2008-04-15,petitioner,"MEADWESTVACO CORPORATION, SUCCESSOR IN INTEREST TO THE MEAD CORPORATION",C,US:MWV,US:MWV,,,,,True
+scotus,235,,2009-02-25,petitioner,"PACIFIC BELL TELEPHONE COMPANY, DBA AT&T CALIFORNIA et al.",C,US00206R1023,US:T,732717,,,,True
+scotus,356,,2010-06-21,respondent,REGAL-BELOIT CORP. et al.,C,US75524B1044,US:RBC;US:ROLL,1324948,,,,True
+scotus,378,,2011-01-24,petitioner,"CHASE BANK USA, NA., PETITIONER",C,US46625H1005,US:JPM,19617,,,,True
+scotus,433,,2011-06-20,petitioner,"WAL-MART STORES, INC., PETITIONER",C,US9311421039,US:WMT,104169,,,,True
+scotus,514,,2012-06-28,petitioner,"FIRST AMERICAN FINANCIAL CORPORATION, SUCCESSOR IN INTEREST TO THE FIRST AMERICAN CORPORATION, et al., PETITIONERS",C,US31847R1023,US:FAF,1472787,,,,True
+scotus,635,,2014-06-02,petitioner,"NAUTILUS, INC.",C,US63910B1026,US:NLS,,,,,True
+scotus,685,,2015-01-21,respondent,BANK OF AM. CORP.,C,US0605051046,US:BAC,70858,,,,True
+scotus,732,,2016-01-20,petitioner,CAMPBELL-EWALD CO.,C,US4606901001,US:IPG,,,,,True
+scotus,745,,2016-05-16,petitioner,"MERRILL LYNCH, PIERCE, FENNER & SMITH, INC.",C,US0605051046,US:BAC,70858,,,,True
+scotus,865,,2018-03-05,petitioner,U.S. BANK NATIONAL ASSOCIATION,C,US9029733048,US:USB,36104,,,,True
+scotus,1017,,2020-06-01,respondent,"U.S. BANK, N.A.",C,US9029733048,US:USB,36104,,,,True
+cafc,1343,,2013-04-02,respondent,"Entergy Nuclear Operations, Inc.",C,US29364G1031,US:ETR,65984,,,,True
+cafc,1430,,2013-08-13,petitioner,O2 Micro International Limited,C,US67107W1009,US:OIIM,,,,,True
+cafc,1450,,2013-09-11,respondent,"St. Jude Medical, Inc.",C,US:STJ,US:STJ,,,,,True
+cafc,1528,,2014-02-18,petitioner,Deutsche Bank AG,C,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+cafc,1537,,2014-02-24,petitioner,"Impax Laboratories, Inc.",C,US45256B1017,US:IPXL,,,,,True
+cafc,1543,,2014-03-14,respondent,"Google, Inc.",C,US02079K1079,US:GOOG,1652044,,,,True
+cafc,1618,,2014-06-19,respondent,"Google, Inc.",C,US02079K1079,US:GOOG,1652044,,,,True
+cafc,1660,,2014-09-03,respondent,"Google, Inc.",C,US02079K1079,US:GOOG,1652044,,,,True
+cafc,1664,,2014-09-10,respondent,AOL Inc.,C,US:AOL,US:AOL,,,,,True
+cafc,1664,,2014-09-10,respondent,"Google, Inc.",C,US02079K1079,US:GOOG,1652044,,,,True
+cafc,1681,,2014-10-14,respondent,"Citrix Online, LLC",C,US1773761002,US:CTXS,,,,,True
+cafc,1681,,2014-10-14,respondent,"Citrix Systems, Inc.",C,US1773761002,US:CTXS,,,,,True
+cafc,1690,,2014-11-05,respondent,"Citrix Online, LLC",C,US1773761002,US:CTXS,,,,,True
+cafc,1690,,2014-11-05,respondent,"Citrix Systems, Inc.",C,US1773761002,US:CTXS,,,,,True
+cafc,1691,,2014-11-06,respondent,"Atheros Communications, Inc.",C,US7475251036,US:QCOM,804328,,,,True
+cafc,1708,,2014-12-05,petitioner,Sandoz Inc.,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,1721,,2014-12-23,respondent,"Wells Fargo Bank, National Association",C,US9497461015,US:WFC,72971,,,,True
+cafc,1721,,2014-12-23,respondent,"PNC Bank, N.A.",C,US6934751057,US:PNC,713676,,,,True
+cafc,1728,,2015-01-13,respondent,"C.R. Bard, Inc.",C,US:BCR,US:BCR,,,,,True
+cafc,1742,,2015-02-10,respondent,"J.C. Penney Corporation, Inc.",C,US7081601061,US:JCP,,,,,True
+cafc,1743,,2015-02-12,petitioner,"Avon Products, Inc.",C,US0543031027,US:AVP,,,,,True
+cafc,1768,,2015-03-19,petitioner,"AT&T Operations, Inc.",C,US00206R1023,US:T,732717,,,,True
+cafc,1775,,2015-04-01,petitioner,"JPMorgan Chase Bank, National Association",C,US46625H1005,US:JPM,19617,,,,True
+cafc,1797,,2015-05-06,respondent,"Qualcomm, Inc.",C,US7475251036,US:QCOM,804328,,,,True
+cafc,1860,,2015-07-21,respondent,Sandoz Inc.,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,1860,,2015-07-21,respondent,Sandoz International GmbH,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,1863,,2015-08-04,petitioner,Sandoz Inc.,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,1889,,2015-09-17,respondent,"Qualcomm, Inc.",C,US7475251036,US:QCOM,804328,,,,True
+cafc,1894,,2015-09-24,petitioner,Sandoz Inc.,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,1901,,2015-10-02,respondent,Sandoz Inc.,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,1911,,2015-10-29,respondent,"Medtronic USA, Inc.",C,IE00BTN1Y115,LSE:0Y6X;US:MDT,1613103,,,,True
+cafc,1916,,2015-11-10,petitioner,Sandoz Inc.,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,1917,,2015-11-10,petitioner,Sandoz Inc.,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,1918,,2015-11-10,petitioner,Sandoz Inc.,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,2016,,2016-03-23,respondent,"B/E Aerospace, Inc.",C,US:BEAV,US:BEAV,,,,,True
+cafc,2018,,2016-03-31,respondent,"Nordstrom, Inc.",C,US6556641008,US:JWN,,,,,True
+cafc,2018,,2016-03-31,respondent,"Zappos Retail, Inc.",C,US0231351067,US:AMZN,1018724,,,,True
+cafc,2018,,2016-03-31,respondent,"Zappos.com, Inc.",C,US0231351067,US:AMZN,1018724,,,,True
+cafc,2020,,2016-04-01,respondent,Google Inc.,C,US02079K3059,US:GOOGL,1652044,,,,True
+cafc,2021,,2016-04-01,petitioner,Google Inc.,C,US02079K3059,US:GOOGL,1652044,,,,True
+cafc,2022,,2016-04-04,petitioner,"System Energy Resources, Inc.",C,US29364G1031,US:ETR,65984,,,,True
+cafc,2060,,2016-06-03,petitioner,"Medtronic Sofamor Danek USA, Inc.",C,IE00BTN1Y115,LSE:0Y6X;US:MDT,1613103,,,,True
+cafc,2077,,2016-07-11,respondent,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2078,,2016-07-11,respondent,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2098,,2016-08-10,respondent,Google Inc.,C,US02079K3059,US:GOOGL,1652044,,,,True
+cafc,2116,,2016-09-13,respondent,"Warner Bros. Interactive Entertainment, a division of Warner Bros. Home Entertainment Inc.",C,US8873173038,US:TWX,,,,,True
+cafc,2131,,2016-09-30,respondent,Symantec Corp.,C,US6687711084,US:GEN;US:NLOK;US:SYMC,,,,,True
+cafc,2151,,2016-11-15,respondent,Google Inc.,C,US02079K3059,US:GOOGL,1652044,,,,True
+cafc,2157,,2016-11-21,respondent,Google Inc.,C,US02079K3059,US:GOOGL,1652044,,,,True
+cafc,2158,,2016-11-29,respondent,"Pizza Hut, Inc.",C,US9884981013,US:YUM,1041061,,,,True
+cafc,2186,,2017-01-24,petitioner,"Bed Bath & Beyond, Inc.",C,US6903701018,US:NXH;US:BBBY;US:BYON;US:OSTK,,,,,True
+cafc,2197,,2017-02-15,petitioner,"Lumber Liquidators Services, LLC",C,US55003T1079,US:LL,,,,,True
+cafc,2201,,2017-02-21,respondent,U.S. Bank National Association,C,US9029733048,US:USB,36104,,,,True
+cafc,2208,,2017-03-07,respondent,"Capital One, National Association",C,US14040H1059,US:COF,927628,,,,True
+cafc,2210,,2017-03-07,respondent,"Google, Inc.",C,US02079K3059,US:GOOGL,1652044,,,,True
+cafc,2252,,2017-05-10,petitioner,"AT&T Intellectual Property II, L.P.",C,US00206R1023,US:T,732717,,,,True
+cafc,2295,,2017-07-17,respondent,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2301,,2017-07-17,respondent,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2319,,2017-08-10,respondent,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2333,,2017-09-07,respondent,Kellogg North America Company,C,US4878361082,US:K,,,,,True
+cafc,2356,,2017-10-26,respondent,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2359,,2017-11-01,respondent,Verizon Services Corp.,C,US92343V1044,US:VZ,732712,,,,True
+cafc,2370,,2017-12-05,respondent,DISH Network LLC,C,US25470M1099,US:DISH,,,,,True
+cafc,2372,,2017-12-08,respondent,"Bed Bath & Beyond, Inc.",C,US6903701018,US:NXH;US:BBBY;US:BYON;US:OSTK,,,,,True
+cafc,2374,,2017-12-14,respondent,Sandoz International GmbH,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,2379,,2017-12-19,respondent,"Eagle Creek, A Division of VF Outdoor, Inc.",C,US9182041080,US:VFC,103379,,,,True
+cafc,2407,,2018-02-06,respondent,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2448,,2018-04-19,respondent,E*TRADE Financial Corporation,C,US2692464017,US:ETFC,,,,,True
+cafc,2448,,2018-04-19,respondent,"E*TRADE Securities, LLC",C,US2692464017,US:ETFC,,,,,True
+cafc,2522,,2018-07-27,respondent,CCO Holdings LLC,C,US16119P1084,US:CHTR,1091667,,,,True
+cafc,2522,,2018-07-27,respondent,"Scientific-Atlanta, Inc.",C,US17275R1023,US:CSCO,858877,,,,True
+cafc,2570,,2018-10-12,respondent,Sandoz Inc.,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,2574,,2018-10-30,respondent,"Wal-Mart Stores, Inc.",C,US9311421039,US:WMT,104169,,,,True
+cafc,2609,,2019-01-09,respondent,"Blizzard Entertainment, Inc.",C,US00507V1098,US:ATVI,,,,,True
+cafc,2669,,2019-05-01,petitioner,Amarin Pharmaceuticals Ireland Ltd.,C,US0231114044,US:AMRN,897448,,,,True
+cafc,2676,,2019-05-08,respondent,Sandoz International GmbH,C,US66987V1098,US:NVS,1114448,,,,True
+cafc,2737,,2019-08-09,petitioner,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2753,,2019-09-10,petitioner,"Capital One, National Association",C,US14040H1059,US:COF,927628,,,,True
+cafc,2770,,2019-10-10,petitioner,"Horizon Pharma USA, Inc.",C,IE00BQPVQZ61,US:HZNP,,,,,True
+cafc,2795,,2019-11-22,respondent,Verizon Services Corp.,C,US92343V1044,US:VZ,732712,,,,True
+cafc,2805,,2019-12-16,petitioner,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2816,,2020-01-09,petitioner,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2817,,2020-01-10,respondent,"Hospira, Inc.",C,US7170811035,US:PFE,78003,,,,True
+cafc,2821,,2020-01-13,petitioner,"Shakeproof Assembly Components Division of Illinois Tool Works, Inc.",C,US4523081093,US:ITW,49826,,,,True
+cafc,2836,,2020-02-13,respondent,Casper Sleep Inc.,C,US1476261052,US:CSPR,,,,,True
+cafc,2843,,2020-03-02,petitioner,"Comcast Business Communications, LLC",C,US20030N1019,US:CMCSA,1166691,,,,True
+cafc,2843,,2020-03-02,petitioner,"Comcast Cable Communications Management, LLC",C,US20030N1019,US:CMCSA,1166691,,,,True
+cafc,2843,,2020-03-02,petitioner,"Comcast Shared Services, LLC",C,US20030N1019,US:CMCSA,1166691,,,,True
+cafc,2865,,2020-04-08,respondent,Wyeth LLC,C,US7170811035,US:PFE,78003,,,,True
+cafc,2906,,2020-05-20,respondent,"Blizzard Entertainment, Inc.",C,US00507V1098,US:ATVI,,,,,True
+cafc,2906,,2020-05-20,respondent,"Electronic Arts, Inc.",C,US2855121099,US:EA,,,,,True
+cafc,2906,,2020-05-20,respondent,LucasArts Entertainment Company LLC,C,US2546871060,US:DIS,1744489,,,,True
+cafc,2936,,2020-07-14,petitioner,"E.R. Squibb & Sons, L.L.C.",C,US1101221083,US:BMY,14272,,,,True
+cafc,2981,,2020-09-01,petitioner,"Kellogg Brown & Root Services, Inc.",C,US48242W1062,US:KBR,1357615,,,,True
+cafc,2999,,2020-10-15,petitioner,"St. Jude Medical, LLC",C,US0028241000,US:ABT,1800,,,,True
+cafc,3007,,2020-11-10,petitioner,"Bard Peripheral Vascular, Inc.",C,US0758871091,US:BDX;US:BDXA,10795,,,,True
+cafc,3009,,2020-11-13,petitioner,Google Technology Holdings LLC,C,US02079K3059,US:GOOGL,1652044,,,,True
+cafc,3136,,2021-08-12,respondent,"YouTube, LLC",C,US02079K3059,US:GOOGL,1652044,,,,True
+cafc,3145,,2021-08-25,respondent,"Kellogg Brown & Root Services, Inc.",C,US48242W1062,US:KBR,1357615,,,,True
+cafc,3213,,2022-02-04,respondent,"Velodyne Lidar, Inc.",C,US92259F1012,US:GRAF_old;US:VLDR,,,,,True
+cafc,3218,,2022-02-10,petitioner,"Opiant Pharmaceuticals, Inc.",C,US6837501039,US:OPNT,,,,,True
+cafc,3380,,2023-02-15,petitioner,"Minerva Surgical, Inc.",C,US60343F1066,US:UTRS,,,,,True
+cafc,3404,,2023-04-05,respondent,Cellco Partnership Inc.,C,US92343V1044,US:VZ,732712,,,,True
+cafc,3419,,2023-04-25,petitioner,Lockheed Martin Aeronautics Company,C,US5398301094,US:LMT,936468,,,,True
+cafc,3465,,2023-08-11,respondent,"Alere, Inc.",C,US0028241000,US:ABT,1800,,,,True
+cafc,3528,,2024-02-26,respondent,"Whole Foods Market, Inc.",C,US0231351067,US:AMZN,1018724,,,,True
+cafc,3561,,2024-05-08,respondent,"Black & Decker (U.S.), Inc.",C,US8545021011,US:SWK,93556,,,,True
+cafc,3609,,2024-08-13,petitioner,Allergan Holdings Unlimited Co.,C,US00287Y1091,US:ABBV,1551152,,,,True
+cafc,3754,,2025-06-12,petitioner,PNC Bank N.A.,C,US6934751057,US:PNC,713676,,,,True
+itc_id,337-1089:ID,337-1089,2018-04-12,Complainant,"Netlist, Inc.",direct,US64118P1093,US:NLST,1282631,,,,True
+itc_id,337-1089:ID,337-1089,2018-04-12,Respondent,SK hynix Inc.,direct,US78392B1070,US:HXSCL,2120882,,,,True
+itc_fd,337-1089:FD,337-1089,2020-04-07,Complainant,"Netlist, Inc.",direct,US64118P1093,US:NLST,1282631,,,,True
+itc_fd,337-1089:FD,337-1089,2020-04-07,Respondent,SK hynix Inc.,direct,US78392B1070,US:HXSCL,2120882,,,,True
+itc_fd,337-582:FD,337-582,2009-01-14,Complainant,"Caterpillar, Inc.",direct,US1491231015,US:CAT,18230,,,,True
+itc_id,337-1452:ID,337-1452,2026-03-24,Complainant,Seiko Epson Corporation,direct,JP3414750004,US:SEKEF,,,,,True
+itc_fd,337-1452:FD,337-1452,2026-08-13,Complainant,Seiko Epson Corporation,direct,JP3414750004,US:SEKEF,,,,,True
+itc_id,337-1145:ID,337-1145,2020-07-06,Respondent,"Evolus, Inc.",direct,US30052C1071,US:EOLS,1570562,,,,True
+itc_fd,337-1145:FD,337-1145,2020-12-16,Respondent,"Evolus, Inc.",direct,US30052C1071,US:EOLS,1570562,,,,True
+itc_id,337-1451:ID,337-1451,2026-05-15,Complainant,Seiko Epson Corporation,direct,JP3414750004,US:SEKEF,,,,,True
+itc_fd,337-1451:FD,337-1451,2026-09-23,Complainant,Seiko Epson Corporation,direct,JP3414750004,US:SEKEF,,,,,True
+itc_id,337-1199:ID,337-1199,2021-05-14,Respondent,Philip Morris Products S.A.,B2,US7181721090,US:PM,1413329,,,,False
+itc_fd,337-1199:FD,337-1199,2021-09-29,Respondent,Philip Morris Products S.A.,B2,US7181721090,US:PM,1413329,,,,False
+itc_id,337-1073:ID,337-1073,2018-11-13,Respondent,"Aisin Seiki Co., Ltd.",direct,US00956Q1067,US:ASEKY,,,,,True
+itc_id,337-1073:ID,337-1073,2018-11-13,Respondent,"Honda Motor Co., Ltd.",direct,US4381283088,US:HMC,715153,,,,True
+itc_id,337-1073:ID,337-1073,2018-11-13,Respondent,Toyota Motor Corporation,direct,US8923313071,US:TM,1094517,,,,True
+itc_fd,337-1073:FD,337-1073,2019-07-19,Respondent,"Aisin Seiki Co., Ltd.",direct,US00956Q1067,US:ASEKY,,,,,True
+itc_fd,337-1073:FD,337-1073,2019-07-19,Respondent,"Honda Motor Co., Ltd.",direct,US4381283088,US:HMC,715153,,,,True
+itc_fd,337-1073:FD,337-1073,2019-07-19,Respondent,Toyota Motor Corporation,direct,US8923313071,US:TM,1094517,,,,True
+itc_id,337-1081:ID,337-1081,2018-12-19,Respondent,Lowe's Companies,direct,US5486611073,US:LOW,60667,,,,True
+itc_id,337-1081:ID,337-1081,2018-12-19,Complainant,Philips Lighting Holding B.V.,B2,US82670P1012,US:PHPPY,,,,,False
+itc_fd,337-1081:FD,337-1081,2019-07-01,Respondent,Lowe's Companies,direct,US5486611073,US:LOW,60667,,,,True
+itc_fd,337-1081:FD,337-1081,2019-07-01,Complainant,Philips Lighting Holding B.V.,B2,US82670P1012,US:PHPPY,,,,,False
+itc_id,337-1088:ID,337-1088,2019-02-14,Complainant,Caterpillar Inc.,direct,US1491231015,US:CAT,18230,,,,True
+itc_fd,337-1088:FD,337-1088,2019-06-27,Complainant,Caterpillar Inc.,direct,US1491231015,US:CAT,18230,,,,True
+itc_id,337-1003:ID,337-1003,2017-09-29,Complainant,"Aspen Aerogels, Inc.",direct,US04523Y1055,US:ASPN,1145986,,,,True
+itc_fd,337-1003:FD,337-1003,2018-02-05,Complainant,"Aspen Aerogels, Inc.",direct,US04523Y1055,US:ASPN,1145986,,,,True
+itc_id,337-1106:ID,337-1106,2019-03-13,Complainant,"Canon, Inc.",direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+itc_id,337-1106:ID,337-1106,2019-03-13,Respondent,Ninestar Corporation,direct,CNE1000007W9,SHE:002180,,,,,True
+itc_fd,337-1106:FD,337-1106,2019-05-17,Complainant,"Canon, Inc.",direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+itc_fd,337-1106:FD,337-1106,2019-05-17,Respondent,Ninestar Corporation,direct,CNE1000007W9,SHE:002180,,,,,True
+itc_id,337-1158:ID,337-1158,2020-07-28,Respondent,Comcast Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
+itc_id,337-1158:ID,337-1158,2020-07-28,Respondent,Comcast Holdings Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
+itc_id,337-1153:ID,337-1153,2020-05-06,Respondent,"Zimmer Biomet Holdings, Inc.",direct,US98956P1021,US:ZBH,1136869,,,,True
+itc_fd,337-1153:FD,337-1153,2021-01-12,Respondent,"Zimmer Biomet Holdings, Inc.",direct,US98956P1021,US:ZBH,1136869,,,,True
+itc_id,337-1190:ID,337-1190,2021-02-04,Complainant,Koninklijke Philips N.V.,direct,US:RYLPF,US:RYLPF,313216,,,,True
+itc_id,337-1190:ID,337-1190,2021-02-04,Respondent,Garmin Ltd.,direct,CH0114405324,US:GRMN,1121788,,,,True
+itc_fd,337-1190:FD,337-1190,2021-04-12,Complainant,Koninklijke Philips N.V.,direct,US:RYLPF,US:RYLPF,313216,,,,True
+itc_fd,337-1190:FD,337-1190,2021-04-12,Respondent,Garmin Ltd.,direct,CH0114405324,US:GRMN,1121788,,,,True
+itc_id,337-663:ID,337-663,2009-12-17,Complainant,Eastman Kodak Company,direct,US:EK,US:EK,,,,,True
+itc_id,337-663:ID,337-663,2009-12-17,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-663:ID,337-663,2009-12-17,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-666:ID,337-666,2010-04-19,Respondent,"LG Display Co., Ltd.",direct,US50186V1026,US:LPL,1290109,,,,True
+itc_fd,337-666:FD,337-666,2010-06-18,Respondent,"LG Display Co., Ltd.",direct,US50186V1026,US:LPL,1290109,,,,True
+itc_id,337-665:ID,337-665,2009-10-14,Respondent,Seagate Technology,direct,IE00BKVD2N49,LSE:0AD3;US:STX,1137789,,,,True
+itc_id,337-665:ID,337-665,2009-10-14,Respondent,Seagate Technology (US) Holdings Inc.,direct,IE00BKVD2N49,LSE:0AD3;US:STX,1137789,,,,True
+itc_id,337-665:ID,337-665,2009-10-14,Respondent,Seagate Technology LLC,direct,IE00BKVD2N49,LSE:0AD3;US:STX,1137789,,,,True
+itc_id,337-665:ID,337-665,2009-10-14,Respondent,LSI Corporation,direct,US:LSI1,US:LSI1,,,,,True
+itc_fd,337-665:FD,337-665,2010-01-29,Respondent,Seagate Technology,direct,IE00BKVD2N49,LSE:0AD3;US:STX,1137789,,,,True
+itc_fd,337-665:FD,337-665,2010-01-29,Respondent,Seagate Technology (US) Holdings Inc.,direct,IE00BKVD2N49,LSE:0AD3;US:STX,1137789,,,,True
+itc_fd,337-665:FD,337-665,2010-01-29,Respondent,Seagate Technology LLC,direct,IE00BKVD2N49,LSE:0AD3;US:STX,1137789,,,,True
+itc_fd,337-665:FD,337-665,2010-01-29,Respondent,LSI Corporation,direct,US:LSI1,US:LSI1,,,,,True
+itc_id,337-661:ID,337-661,2010-01-22,Respondent,NVIDIA Corporation,direct,US67066G1040,US:NVDA,1045810,,,,True
+itc_id,337-661:ID,337-661,2010-01-22,Complainant,Rambus Inc.,direct,US7509171069,US:RMBS,917273,,,,True
+itc_fd,337-661:FD,337-661,2010-07-26,Respondent,NVIDIA Corporation,direct,US67066G1040,US:NVDA,1045810,,,,True
+itc_fd,337-661:FD,337-661,2010-07-26,Complainant,Rambus Inc.,direct,US7509171069,US:RMBS,917273,,,,True
+itc_id,337-726:ID,337-726,2011-07-27,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_fd,337-726:FD,337-726,2011-11-29,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_id,337-721:ID,337-721,2011-10-17,Complainant,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_id,337-721:ID,337-721,2011-10-17,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-721:FD,337-721,2012-02-17,Complainant,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_fd,337-721:FD,337-721,2012-02-17,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-743:ID,337-743,2011-11-02,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_fd,337-743:FD,337-743,2012-01-05,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_id,337-745:ID,337-745,2012-04-24,Complainant,"Motorola Mobility, Inc.",direct,US:MMI_old,US:MMI_old,,,,,True
+itc_id,337-745:ID,337-745,2012-04-24,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-745:FD,337-745,2013-04-22,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-744:ID,337-744,2011-12-20,Respondent,Motorola Mobility LLC,direct,US:MMI_old,US:MMI_old,,,,,True
+itc_id,337-744:ID,337-744,2011-12-20,Complainant,Microsoft Corporation,direct,US5949181045,US:MSFT,789019,,,,True
+itc_fd,337-744:FD,337-744,2012-05-18,Respondent,Motorola Mobility LLC,direct,US:MMI_old,US:MMI_old,,,,,True
+itc_fd,337-744:FD,337-744,2012-05-18,Complainant,Microsoft Corporation,direct,US5949181045,US:MSFT,789019,,,,True
+itc_fd,337-755:FD,337-755,2012-03-28,Complainant,"Remy International, Inc.",direct,US:REMY,US:REMY,,,,,True
+itc_id,337-750:ID,337-750,2012-01-13,Complainant,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-750:ID,337-750,2012-01-13,Respondent,"Motorola Mobility, Inc.",direct,US:MMI_old,US:MMI_old,,,,,True
+itc_fd,337-750:FD,337-750,2012-03-16,Complainant,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-750:FD,337-750,2012-03-16,Respondent,"Motorola Mobility, Inc.",direct,US:MMI_old,US:MMI_old,,,,,True
+itc_id,337-799:ID,337-799,2012-10-26,Respondent,"Guidance Software, Inc.",direct,US:GUID,US:GUID,,,,,True
+itc_fd,337-799:FD,337-799,2012-12-21,Respondent,"Guidance Software, Inc.",direct,US:GUID,US:GUID,,,,,True
+itc_id,337-819:ID,337-819,2013-03-26,Respondent,Nanya Technology Corporation,direct,TW0002408002,TW:2408,,,,,True
+itc_fd,337-807:FD,337-807,2013-03-12,Respondent,Aiptek International Inc.,direct,TW0006225006,TW:6225,,,,,True
+itc_id,337-833:ID,337-833,2013-05-06,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
+itc_fd,337-833:FD,337-833,2014-04-03,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
+itc_id,337-829:ID,337-829,2013-02-28,Complainant,"Canon, Inc.",direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+itc_fd,337-829:FD,337-829,2013-06-28,Complainant,"Canon, Inc.",direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Complainant,Patriot Scientific Corporation,direct,US70336N1072,US:PTSC,,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,"Barnes & Noble, Inc.",direct,US0677741094,US:BKS,,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,Garmin Ltd.,direct,CH0114405324,US:GRMN,1121788,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,Kyocera Corporation,direct,US:KYOCF,US:KYOCF,57083,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,Novatel Wireless Inc.,direct,US45782B1044,US:MIFI,,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,"Acer, Inc.",direct,US:ACEYY,US:ACEYY,,,,,True
+itc_id,337-853:ID,337-853,2013-09-06,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Complainant,Patriot Scientific Corporation,direct,US70336N1072,US:PTSC,,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,"Barnes & Noble, Inc.",direct,US0677741094,US:BKS,,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,Garmin Ltd.,direct,CH0114405324,US:GRMN,1121788,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,Novatel Wireless Inc.,direct,US45782B1044,US:MIFI,,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,"Acer, Inc.",direct,US:ACEYY,US:ACEYY,,,,,True
+itc_fd,337-853:FD,337-853,2014-02-19,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_id,337-828:ID,337-828,2012-08-01,Respondent,Innolux Corporation,direct,TW0003481008,TW:3481,,,,,True
+itc_id,337-847:ID,337-847,2013-09-23,Complainant,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-847:ID,337-847,2013-09-23,Complainant,Nokia Inc.,direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-847:ID,337-847,2013-09-23,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_id,337-841:ID,337-841,2013-08-02,Respondent,Shuttle Inc.,direct,TW0002405008,TW:2405,,,,,True
+itc_fd,337-841:FD,337-841,2013-12-19,Respondent,Shuttle Inc.,direct,TW0002405008,TW:2405,,,,,True
+itc_id,337-844:ID,337-844,2012-07-09,Complainant,Boart Longyear Company,direct,US:BLGPY,US:BLGPY,,,,,True
+itc_fd,337-844:FD,337-844,2012-08-21,Complainant,Boart Longyear Company,direct,US:BLGPY,US:BLGPY,,,,,True
+itc_id,337-845:ID,337-845,2013-06-07,Respondent,Netflix Inc.,direct,US64110L1061,US:NFLX,1065280,,,,True
+itc_id,337-845:ID,337-845,2013-06-07,Complainant,Rovi Corporation,direct,US:ROVI,US:ROVI,,,,,True
+itc_fd,337-845:FD,337-845,2013-11-01,Respondent,Netflix Inc.,direct,US64110L1061,US:NFLX,1065280,,,,True
+itc_fd,337-845:FD,337-845,2013-11-01,Complainant,Rovi Corporation,direct,US:ROVI,US:ROVI,,,,,True
+itc_id,337-860:ID,337-860,2013-12-13,Respondent,"Mellanox Technologies, Ltd.",direct,IL0011017329,US:MLNX,,,,,True
+itc_id,337-860:ID,337-860,2013-12-13,Respondent,"Mellanox Technologies, Inc.",direct,IL0011017329,US:MLNX,,,,,True
+itc_fd,337-860:FD,337-860,2014-04-17,Respondent,"Mellanox Technologies, Ltd.",direct,IL0011017329,US:MLNX,,,,,True
+itc_fd,337-860:FD,337-860,2014-04-17,Respondent,"Mellanox Technologies, Inc.",direct,IL0011017329,US:MLNX,,,,,True
+itc_id,337-850:ID,337-850,2013-09-30,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_id,337-850:ID,337-850,2013-09-30,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-850:ID,337-850,2013-09-30,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_fd,337-850:FD,337-850,2014-03-14,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_fd,337-850:FD,337-850,2014-03-14,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_fd,337-850:FD,337-850,2014-03-14,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-859:ID,337-859,2014-03-21,Complainant,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_id,337-859:ID,337-859,2014-03-21,Respondent,LSI Corporation,direct,US:LSI1,US:LSI1,,,,,True
+itc_id,337-859:ID,337-859,2014-03-21,Respondent,Seagate Technology,direct,IE00BKVD2N49,LSE:0AD3;US:STX,1137789,,,,True
+itc_fd,337-859:FD,337-859,2014-07-21,Complainant,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_fd,337-859:FD,337-859,2014-07-21,Respondent,Seagate Technology,direct,IE00BKVD2N49,LSE:0AD3;US:STX,1137789,,,,True
+itc_id,337-1328:ID,337-1328,2023-07-13,Complainant,"Purple Innovation, LLC",direct,US74640Y3045,US:PRPL,1643953,,,,True
+itc_fd,337-1328:FD,337-1328,2023-11-13,Complainant,"Purple Innovation, LLC",direct,US74640Y3045,US:PRPL,1643953,,,,True
+itc_id,337-868:ID,337-868,2014-06-13,Respondent,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-868:ID,337-868,2014-06-13,Complainant,"InterDigital Holdings, Inc.",direct,US45867G1013,US:IDCC,1405495,,,,True
+itc_id,337-868:ID,337-868,2014-06-13,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-868:ID,337-868,2014-06-13,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-868:ID,337-868,2014-06-13,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-868:ID,337-868,2014-06-13,Respondent,Nokia Inc.,direct,US6549022043,US:NOK,924613,,,,True
+itc_fd,337-868:FD,337-868,2014-08-14,Respondent,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+itc_fd,337-868:FD,337-868,2014-08-14,Complainant,"InterDigital Holdings, Inc.",direct,US45867G1013,US:IDCC,1405495,,,,True
+itc_fd,337-868:FD,337-868,2014-08-14,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_fd,337-868:FD,337-868,2014-08-14,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-886:ID,337-886,2014-02-21,Respondent,The Walt Disney Company,direct,US2546871060,US:DIS,1744489,,,,True
+itc_fd,337-886:FD,337-886,2014-04-25,Respondent,The Walt Disney Company,direct,US2546871060,US:DIS,1744489,,,,True
+itc_id,337-882:ID,337-882,2014-07-07,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-882:ID,337-882,2014-07-07,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-882:ID,337-882,2014-07-07,Respondent,Panasonic Corporation,direct,JP3866800000,US:PCRFF,,,,,True
+itc_id,337-882:ID,337-882,2014-07-07,Respondent,Toshiba Corporation,direct,US:TOSBF,US:TOSBF,,,,,True
+itc_fd,337-882:FD,337-882,2014-09-10,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-882:FD,337-882,2014-09-10,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_fd,337-882:FD,337-882,2014-09-10,Respondent,Panasonic Corporation,direct,JP3866800000,US:PCRFF,,,,,True
+itc_fd,337-882:FD,337-882,2014-09-10,Respondent,Toshiba Corporation,direct,US:TOSBF,US:TOSBF,,,,,True
+itc_id,337-881:ID,337-881,2014-05-08,Complainant,Federal-Mogul Corporation,direct,US:FDML,US:FDML,,,,,True
+itc_id,337-887:ID,337-887,2014-07-11,Respondent,"Sany Heavy Industry Co., Ltd. ",direct,CNE000001F70,SHG:600031,,,,,True
+itc_fd,337-887:FD,337-887,2015-04-16,Respondent,"Sany Heavy Industry Co., Ltd. ",direct,CNE000001F70,SHG:600031,,,,,True
+itc_id,337-884:ID,337-884,2014-08-29,Respondent,Toshiba Corporation,direct,US:TOSBF,US:TOSBF,,,,,True
+itc_id,337-890:ID,337-890,2014-08-21,Complainant,ResMed Corp.,direct,US7611521078,US:RMD,943819,,,,True
+itc_fd,337-890:FD,337-890,2014-12-23,Complainant,ResMed Corp.,direct,US7611521078,US:RMD,943819,,,,True
+itc_id,337-897:ID,337-897,2014-07-17,Respondent,Panasonic Corporation,direct,JP3866800000,US:PCRFF,,,,,True
+itc_id,337-897:ID,337-897,2014-07-17,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-897:ID,337-897,2014-07-17,Respondent,"Lenovo (United States), Inc",direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-897:ID,337-897,2014-07-17,Respondent,Lenovo Group Limited,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-897:ID,337-897,2014-07-17,Respondent,MediaTek Inc.,direct,TW0002454006,TW:2454;US:MDTKF,,,,,True
+itc_id,337-897:ID,337-897,2014-07-17,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_id,337-897:ID,337-897,2014-07-17,Respondent,Toshiba Corporation,direct,US:TOSBF,US:TOSBF,,,,,True
+itc_id,337-897:ID,337-897,2014-07-17,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-897:FD,337-897,2015-06-09,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_fd,337-897:FD,337-897,2015-06-09,Respondent,"Lenovo (United States), Inc",direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-897:FD,337-897,2015-06-09,Respondent,Lenovo Group Limited,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-897:FD,337-897,2015-06-09,Respondent,MediaTek Inc.,direct,TW0002454006,TW:2454;US:MDTKF,,,,,True
+itc_fd,337-897:FD,337-897,2015-06-09,Respondent,Toshiba Corporation,direct,US:TOSBF,US:TOSBF,,,,,True
+itc_id,337-926:ID,337-926,2015-07-13,Complainant,Johnson Outdoors Inc.,direct,US4791671088,US:JOUT,788329,,,,True
+itc_id,337-926:ID,337-926,2015-07-13,Respondent,Garmin Corporation,direct,CH0114405324,US:GRMN,1121788,,,,True
+itc_fd,337-926:FD,337-926,2015-11-18,Complainant,Johnson Outdoors Inc.,direct,US4791671088,US:JOUT,788329,,,,True
+itc_fd,337-926:FD,337-926,2015-11-18,Respondent,Garmin Corporation,direct,CH0114405324,US:GRMN,1121788,,,,True
+itc_id,337-914:ID,337-914,2015-04-10,Complainant,FMC Corporation,direct,US3024913036,US:FMC,37785,,,,True
+itc_fd,337-914:FD,337-914,2015-06-08,Complainant,FMC Corporation,direct,US3024913036,US:FMC,37785,,,,True
+itc_id,337-910:ID,337-910,2015-04-01,Respondent,Sharp Corporation,direct,US:SHCAF,US:SHCAF,,,,,True
+itc_id,337-910:ID,337-910,2015-04-01,Respondent,"MaxLinear, Inc.",direct,US57776J1007,US:MXL,1288469,,,,True
+itc_id,337-910:ID,337-910,2015-04-01,Respondent,Wistron Corporation,direct,TW0003231007,TW:3231,,,,,True
+itc_id,337-910:ID,337-910,2015-04-01,Respondent,"Hon Hai Precision Industry Co., Ltd.",direct,US:HNHPD,US:HNHPD,,,,,True
+itc_id,337-910:ID,337-910,2015-04-01,Respondent,LG Electronics Inc.,direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-910:ID,337-910,2015-04-01,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-910:ID,337-910,2015-04-01,Respondent,"Silicon Laboratories, Inc.",direct,US8269191024,US:SLAB,1038074,,,,True
+itc_fd,337-910:FD,337-910,2015-09-29,Respondent,Sharp Corporation,direct,US:SHCAF,US:SHCAF,,,,,True
+itc_fd,337-910:FD,337-910,2015-09-29,Respondent,"MaxLinear, Inc.",direct,US57776J1007,US:MXL,1288469,,,,True
+itc_fd,337-910:FD,337-910,2015-09-29,Respondent,Wistron Corporation,direct,TW0003231007,TW:3231,,,,,True
+itc_fd,337-910:FD,337-910,2015-09-29,Respondent,"Hon Hai Precision Industry Co., Ltd.",direct,US:HNHPD,US:HNHPD,,,,,True
+itc_fd,337-910:FD,337-910,2015-09-29,Respondent,LG Electronics Inc.,direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_fd,337-910:FD,337-910,2015-09-29,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-910:FD,337-910,2015-09-29,Respondent,"Silicon Laboratories, Inc.",direct,US8269191024,US:SLAB,1038074,,,,True
+itc_fd,337-928:FD,337-928,2015-06-29,Respondent,Federal-Mogul Corporation,direct,US:FDML,US:FDML,,,,,True
+itc_id,337-932:ID,337-932,2015-10-09,Complainant,NVIDIA Corporation,direct,US67066G1040,US:NVDA,1045810,,,,True
+itc_id,337-932:ID,337-932,2015-10-09,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-932:ID,337-932,2015-10-09,Respondent,Qualcomm Inc.,direct,US7475251036,US:QCOM,804328,,,,True
+itc_fd,337-932:FD,337-932,2015-12-14,Complainant,NVIDIA Corporation,direct,US67066G1040,US:NVDA,1045810,,,,True
+itc_fd,337-932:FD,337-932,2015-12-14,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-932:FD,337-932,2015-12-14,Respondent,Qualcomm Inc.,direct,US7475251036,US:QCOM,804328,,,,True
+itc_id,337-946:ID,337-946,2015-10-28,Complainant,Seiko Epson Corporation,direct,JP3414750004,US:SEKEF,,,,,True
+itc_fd,337-946:FD,337-946,2016-05-26,Complainant,Seiko Epson Corporation,direct,JP3414750004,US:SEKEF,,,,,True
+itc_id,337-944:ID,337-944,2016-02-02,Respondent,"Arista Networks, Inc.",direct,US0404132054,US:ANET,1596532,,,,True
+itc_id,337-944:ID,337-944,2016-02-02,Complainant,"Cisco Systems, Inc.",direct,US17275R1023,US:CSCO,858877,,,,True
+itc_fd,337-944:FD,337-944,2016-06-23,Respondent,"Arista Networks, Inc.",direct,US0404132054,US:ANET,1596532,,,,True
+itc_fd,337-944:FD,337-944,2016-06-23,Complainant,"Cisco Systems, Inc.",direct,US17275R1023,US:CSCO,858877,,,,True
+itc_id,337-941:ID,337-941,2015-12-22,Respondent,Biostar Microtech International Corp.,direct,TW0002399003,TW:2399,,,,,True
+itc_id,337-941:ID,337-941,2015-12-22,Respondent,Elitegroup Computer Systems Co. Ltd.,direct,TW0002331006,TW:2331,,,,,True
+itc_id,337-941:ID,337-941,2015-12-22,Respondent,"Elitegroup Computer Systems, Inc.",direct,TW0002331006,TW:2331,,,,,True
+itc_id,337-941:ID,337-941,2015-12-22,Complainant,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-941:ID,337-941,2015-12-22,Respondent,NVIDIA Corporation,direct,US67066G1040,US:NVDA,1045810,,,,True
+itc_id,337-945:ID,337-945,2016-12-09,Complainant,"Cisco Systems, Inc.",direct,US17275R1023,US:CSCO,858877,,,,True
+itc_id,337-945:ID,337-945,2016-12-09,Respondent,"Arista Networks, Inc.",direct,US0404132054,US:ANET,1596532,,,,True
+itc_fd,337-945:FD,337-945,2017-05-04,Complainant,"Cisco Systems, Inc.",direct,US17275R1023,US:CSCO,858877,,,,True
+itc_fd,337-945:FD,337-945,2017-05-04,Respondent,"Arista Networks, Inc.",direct,US0404132054,US:ANET,1596532,,,,True
+itc_id,337-956:ID,337-956,2016-05-27,Complainant,Baxalta Incorporated,direct,US:BXLT,US:BXLT,,,,,True
+itc_id,337-956:ID,337-956,2016-05-27,Respondent,Novo Nordisk A/S,direct,US6701002056,US:NVO,353278,,,,True
+itc_id,337-956:ID,337-956,2016-05-27,Complainant,Baxter International Inc.,direct,US0718131099,US:BAX,10456,,,,True
+itc_id,337-956:ID,337-956,2016-05-27,Complainant,Baxalta US Inc.,B2,US:BXLT,US:BXLT,,,,,False
+itc_id,337-939:ID,337-939,2015-12-16,Complainant,RealD Inc.,direct,US:RLD,US:RLD,,,,,True
+itc_id,337-947:ID,337-947,2016-07-29,Respondent,"Unity Opto Technology Co., Ltd.",direct,TW0002499001,TW:2499,,,,,True
+itc_id,337-947:ID,337-947,2016-07-29,Complainant,"Cree, Inc.",direct,US9778521024,US:CREE;US:WOLF_old2,,,,,True
+itc_id,337-944:ID,337-944,2017-06-20,Respondent,"Arista Networks, Inc.",direct,US0404132054,US:ANET,1596532,,,,True
+itc_id,337-944:ID,337-944,2017-06-20,Complainant,"Cisco Systems, Inc.",direct,US17275R1023,US:CSCO,858877,,,,True
+itc_id,337-951:ID,337-951,2016-02-29,Complainant,BASF Corporation,direct,DE000BASF111,LSE:0BFA;XETRA:BAS;US:BFFAF,,,,,True
+itc_fd,337-951:FD,337-951,2016-12-16,Complainant,BASF Corporation,direct,DE000BASF111,LSE:0BFA;XETRA:BAS;US:BFFAF,,,,,True
+itc_id,337-968:ID,337-968,2016-10-27,Complainant,Varian Medical Systems,direct,US92220P1057,US:VAR,,,,,True
+itc_id,337-968:ID,337-968,2016-10-27,Complainant,"Varian Medical Systems, Inc.",direct,US92220P1057,US:VAR,,,,,True
+itc_id,337-968:ID,337-968,2016-10-27,Respondent,Elekta AB,direct,US:EKTAF,US:EKTAF,,,,,True
+itc_id,337-973:ID,337-973,2016-07-19,Complainant,"Fitbit, Inc.",direct,US33812L1026,US:FIT,2065232,,,,True
+itc_id,337-963:ID,337-963,2016-08-23,Respondent,"Fitbit, Inc.",direct,US33812L1026,US:FIT,2065232,,,,True
+itc_fd,337-963:FD,337-963,2016-10-20,Respondent,"Fitbit, Inc.",direct,US33812L1026,US:FIT,2065232,,,,True
+itc_id,337-959:ID,337-959,2016-04-11,Respondent,"Coreana Cosmetics Co., Ltd.",direct,KR7027050004,KQ:027050,,,,,True
+itc_fd,337-959:FD,337-959,2017-02-06,Respondent,"Coreana Cosmetics Co., Ltd.",direct,KR7027050004,KQ:027050,,,,,True
+itc_id,337-971:ID,337-971,2016-11-18,Complainant,Select Comfort Corporation,direct,US:SCSS,US:SCSS,,,,,True
+itc_fd,337-971:FD,337-971,2017-05-17,Complainant,Select Comfort Corporation,direct,US:SCSS,US:SCSS,,,,,True
+itc_id,337-989:ID,337-989,2017-03-13,Respondent,"Diebold Nixdorf, Incorporated",direct,US2536511031,US:DBD_old;US:DBDQQ,,,,,True
+itc_fd,337-989:FD,337-989,2017-07-14,Respondent,"Diebold Nixdorf, Incorporated",direct,US2536511031,US:DBD_old;US:DBDQQ,,,,,True
+itc_id,337-972:ID,337-972,2016-11-30,Complainant,"Diebold Nixdorf, Incorporated",direct,US2536511031,US:DBD_old;US:DBDQQ,,,,,True
+itc_fd,337-972:FD,337-972,2017-05-19,Complainant,"Diebold Nixdorf, Incorporated",direct,US2536511031,US:DBD_old;US:DBDQQ,,,,,True
+itc_id,337-979:ID,337-979,2017-06-22,Respondent,Kapsch TrafficCom Holding Corp.,direct,AT000KAPSCH9,LSE:0GTO,,,,,True
+itc_fd,337-979:FD,337-979,2017-10-23,Respondent,Kapsch TrafficCom Holding Corp.,direct,AT000KAPSCH9,LSE:0GTO,,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Respondent,"Lenovo (United States), Inc",direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Complainant,Creative Technology Ltd.,direct,USY1775U1070,US:CREAF,888295,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Respondent,Blackberry Ltd.,direct,CA09228F1036,US:BB,1070235,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Respondent,LG Electronics Inc.,direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Respondent,Lenovo Group Limited,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_id,337-994:ID,337-994,2016-08-19,Respondent,Blackberry Corporation,direct,CA09228F1036,US:BB,1070235,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Respondent,"Lenovo (United States), Inc",direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Complainant,Creative Technology Ltd.,direct,USY1775U1070,US:CREAF,888295,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Respondent,Blackberry Ltd.,direct,CA09228F1036,US:BB,1070235,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Respondent,LG Electronics Inc.,direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Respondent,Lenovo Group Limited,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_fd,337-994:FD,337-994,2016-09-21,Respondent,Blackberry Corporation,direct,CA09228F1036,US:BB,1070235,,,,True
+itc_id,337-1267:ID,337-1267,2022-08-12,Respondent,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+itc_id,337-1267:ID,337-1267,2022-08-12,Respondent,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+itc_id,337-1267:ID,337-1267,2022-08-12,Respondent,Audi AG,direct,US:AUDVF,US:AUDVF,,,,,True
+itc_id,337-1267:ID,337-1267,2022-08-12,Respondent,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+itc_id,337-1267:ID,337-1267,2022-08-12,Respondent,General Motors LLC,direct,US37045V1008,US:GM,1467858,,,,True
+itc_fd,337-1267:FD,337-1267,2022-12-07,Respondent,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+itc_fd,337-1267:FD,337-1267,2022-12-07,Respondent,General Motors LLC,direct,US37045V1008,US:GM,1467858,,,,True
+itc_id,337-1351:ID,337-1351,2024-01-09,Complainant,"Samsung Display Co., Ltd.",B2,US00152K2006,US:AKA,1865107,,,,False
+itc_fd,337-1351:FD,337-1351,2025-03-19,Complainant,"Samsung Display Co., Ltd.",B2,US00152K2006,US:AKA,1865107,,,,False
+itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,Hanwha Solutions Corporation,direct,KR7009830001,KO:009830,,,,,True
+itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,Recurrent Energy SH Proco LLC,B2,CA1366351098,US:CSIQ,1375877,,,,False
+itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,Hanwha Q CELLS USA Inc. ,B2,US00152K2006,US:AKA,1865107,,,,False
+itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,Canadian Solar (USA) Inc.,direct,CA1366351098,US:CSIQ,1375877,,,,True
+itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,"Ningbo Boway Alloy Material Co., Ltd.",direct,CNE100000ZK1,SHG:601137,,,,,True
+itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,Hanwha Solutions Corporation,direct,KR7009830001,KO:009830,,,,,True
+itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,Recurrent Energy SH Proco LLC,B2,CA1366351098,US:CSIQ,1375877,,,,False
+itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,Hanwha Q CELLS USA Inc. ,B2,US00152K2006,US:AKA,1865107,,,,False
+itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,Canadian Solar (USA) Inc.,direct,CA1366351098,US:CSIQ,1375877,,,,True
+itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,"Ningbo Boway Alloy Material Co., Ltd.",direct,CNE100000ZK1,SHG:601137,,,,,True
+itc_id,337-1424:ID,337-1424,2026-07-01,Complainant,"DuPont de Nemours, Inc.",direct,US26614N2018,US:DD,1666700,,,,True
+itc_id,337-1424:ID,337-1424,2026-07-01,Complainant,"DuPont Specialty Products USA, LLC",B2,US26614N2018,US:DD,1666700,,,,False
+itc_id,337-1429:ID,337-1429,2026-08-14,Respondent,Lenovo (United States) Inc.,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-1429:ID,337-1429,2026-08-14,Respondent,Dell Technologies Inc.,direct,US24703L2025,US:DELL,1571996,,,,True
+itc_id,337-1429:ID,337-1429,2026-08-14,Respondent,Dell Products L.P.,B2,US24703L2025,US:DELL,1571996,,,,False
+itc_id,337-837:ID,337-837,2013-07-18,Complainant,LSI Corporation,direct,US:LSI1,US:LSI1,,,,,True
+itc_id,337-837:ID,337-837,2013-07-18,Respondent,"Funai Electric Co., Ltd.",direct,US:FUAIF,US:FUAIF,,,,,True
+itc_id,337-837:ID,337-837,2013-07-18,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_fd,337-837:FD,337-837,2014-03-04,Complainant,LSI Corporation,direct,US:LSI1,US:LSI1,,,,,True
+itc_fd,337-837:FD,337-837,2014-03-04,Respondent,"Funai Electric Co., Ltd.",direct,US:FUAIF,US:FUAIF,,,,,True
+itc_fd,337-837:FD,337-837,2014-03-04,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_id,337-874:ID,337-874,2013-07-05,Respondent,"Hasbro, Inc.",direct,US4180561072,US:HAS,46080,,,,True
+itc_id,337-874:ID,337-874,2013-07-05,Respondent,"Diageo North America, Inc.",B2,US25243Q2057,US:DEO,835403,,,,False
+itc_fd,337-874:FD,337-874,2013-08-06,Respondent,"Hasbro, Inc.",direct,US4180561072,US:HAS,46080,,,,True
+itc_fd,337-874:FD,337-874,2013-08-06,Respondent,"Diageo North America, Inc.",B2,US25243Q2057,US:DEO,835403,,,,False
+itc_id,337-3555:ID,337-3555,2022-05-03,Complainant,ADT LLC,direct,US00090Q1031,US:ADT;US:ADT_old,1703056,,,,True
+itc_fd,337-3555:FD,337-3555,2022-06-08,Complainant,ADT LLC,direct,US00090Q1031,US:ADT;US:ADT_old,1703056,,,,True
+itc_id,337-1000:ID,337-1000,2017-05-26,Respondent,Alibaba Group Holding Ltd.,direct,US01609W1027,US:BABA,1577552,,,,True
+itc_id,337-1000:ID,337-1000,2017-05-26,Respondent,Alibaba Group Holding Ltd. (U.S.),direct,US01609W1027,US:BABA,1577552,,,,True
+itc_fd,337-1000:FD,337-1000,2017-07-28,Respondent,Alibaba Group Holding Ltd.,direct,US01609W1027,US:BABA,1577552,,,,True
+itc_fd,337-1000:FD,337-1000,2017-07-28,Respondent,Alibaba Group Holding Ltd. (U.S.),direct,US01609W1027,US:BABA,1577552,,,,True
+itc_id,337-1361:ID,337-1361,2024-05-30,Complainant,Netgear Inc.,direct,US64111Q1040,US:NTGR,1122904,,,,True
+itc_id,337-1313:ID,337-1313,2024-06-10,Respondent,"Hugel, Inc.",direct,KR7145020004,KQ:145020,,,,,True
+itc_id,337-1368:ID,337-1368,2024-08-23,Respondent,"Altria Group, Inc.",direct,US02209S1033,US:MO,764180,,,,True
+itc_fd,337-1368:FD,337-1368,2025-01-29,Respondent,"Altria Group, Inc.",direct,US02209S1033,US:MO,764180,,,,True
+itc_fd,337-501:FD,337-501,2014-04-04,Complainant,"Amkor Technology, Inc.",direct,US0316521006,US:AMKR,1047127,,,,True
+itc_id,337-648:ID,337-648,2009-09-21,Respondent,Nanya Technology Corporation,direct,TW0002408002,TW:2408,,,,,True
+itc_id,337-648:ID,337-648,2009-09-21,Respondent,"Tower Semiconductor, Ltd.",direct,IL0010823792,US:TSEM,928876,,,,True
+itc_id,337-648:ID,337-648,2009-09-21,Complainant,LSI Corporation,direct,US:LSI1,US:LSI1,,,,,True
+itc_id,337-648:ID,337-648,2009-09-21,Respondent,"Integrated Device Technology, Inc.",direct,US4581181066,US:IDTI,,,,,True
+itc_fd,337-648:FD,337-648,2010-03-22,Respondent,Nanya Technology Corporation,direct,TW0002408002,TW:2408,,,,,True
+itc_fd,337-648:FD,337-648,2010-03-22,Respondent,"Tower Semiconductor, Ltd.",direct,IL0010823792,US:TSEM,928876,,,,True
+itc_fd,337-648:FD,337-648,2010-03-22,Complainant,LSI Corporation,direct,US:LSI1,US:LSI1,,,,,True
+itc_fd,337-648:FD,337-648,2010-03-22,Respondent,"Integrated Device Technology, Inc.",direct,US4581181066,US:IDTI,,,,,True
+itc_id,337-587:ID,337-587,2008-02-13,Respondent,SMC Corporation,direct,JP3162600005,US:SMECF,,,,,True
+itc_fd,337-587:FD,337-587,2008-04-14,Respondent,SMC Corporation,direct,JP3162600005,US:SMECF,,,,,True
+itc_fd,337-568:FD,337-568,2006-08-30,Respondent,Roche Holding Ltd.,direct,US:RHHBF,US:RHHBF,,,,,True
+itc_fd,337-568:FD,337-568,2006-08-30,Complainant,Amgen Inc.,direct,US0311621009,US:AMGN,318154,,,,True
+itc_id,337-800:ID,337-800,2013-06-28,Respondent,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-800:ID,337-800,2013-06-28,Respondent,"Nokia, Inc.",direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-800:ID,337-800,2013-06-28,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-800:ID,337-800,2013-06-28,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-800:ID,337-800,2013-06-28,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_fd,337-800:FD,337-800,2014-02-12,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-605:ID,337-605,2008-12-01,Respondent,Qualcomm Inc.,direct,US7475251036,US:QCOM,804328,,,,True
+itc_id,337-605:ID,337-605,2008-12-01,Respondent,STMicroelectronics N.V.,direct,US8610121027,US:STM,932787,,,,True
+itc_fd,337-605:FD,337-605,2009-05-20,Respondent,Qualcomm Inc.,direct,US7475251036,US:QCOM,804328,,,,True
+itc_fd,337-605:FD,337-605,2009-05-20,Respondent,STMicroelectronics N.V.,direct,US8610121027,US:STM,932787,,,,True
+itc_id,337-602:ID,337-602,2008-08-08,Respondent,"SiRF Technology, Inc.",direct,US:SIRF,US:SIRF,,,,,True
+itc_id,337-602:ID,337-602,2008-08-08,Complainant,Broadcom Corporation,direct,US:BRCM,US:BRCM,,,,,True
+itc_fd,337-602:FD,337-602,2009-01-14,Respondent,"SiRF Technology, Inc.",direct,US:SIRF,US:SIRF,,,,,True
+itc_fd,337-602:FD,337-602,2009-01-14,Complainant,Broadcom Corporation,direct,US:BRCM,US:BRCM,,,,,True
+itc_id,337-1509:ID,337-1509,2026-09-30,Respondent,The Container Store,direct,US:TCSG,US:TCSG,,,,,True
+itc_id,337-1509:ID,337-1509,2026-09-30,Respondent,"Walmart, Inc.",direct,US9311421039,US:WMT,104169,,,,True
+itc_id,337-1441:ID,337-1441,2026-04-07,Complainant,Corning Incorporated,direct,US2193501051,US:GLW,24741,,,,True
+itc_id,337-1441:ID,337-1441,2026-04-07,Respondent,"Caihong Display Devices Co., Ltd., d/b/a Irico Display Devices Co., Ltd.",direct,CNE000000KG2,SHG:600707,,,,,True
+itc_fd,337-1441:FD,337-1441,2026-08-06,Complainant,Corning Incorporated,direct,US2193501051,US:GLW,24741,,,,True
+itc_fd,337-1441:FD,337-1441,2026-08-06,Respondent,"Caihong Display Devices Co., Ltd., d/b/a Irico Display Devices Co., Ltd.",direct,CNE000000KG2,SHG:600707,,,,,True
+itc_id,337-1370:ID,337-1370,2024-09-27,Respondent,Foxconn Industrial Internet Co. Ltd.,direct,CNE1000031P3,SHG:601138,,,,,True
+itc_id,337-1370:ID,337-1370,2024-09-27,Respondent,Delta Electronics (Americas) Ltd.,direct,TW0002308004,TW:2308,,,,,True
+itc_id,337-1370:ID,337-1370,2024-09-27,Respondent,Quanta Computer Inc.,direct,US74762X4079,US:QUCCF,,,,,True
+itc_id,337-1370:ID,337-1370,2024-09-27,Complainant,Vicor Corporation,direct,US9258151029,US:VICR,751978,,,,True
+itc_id,337-1370:ID,337-1370,2024-09-27,Respondent,"Delta Electronics, Inc.",direct,TW0002308004,TW:2308,,,,,True
+itc_id,337-1370:ID,337-1370,2024-09-27,Respondent,Hon Hai Precision Industry Co. Ltd. (d/b/a Foxconn Technology Group),direct,TW0002317005,TW:2317,,,,,True
+itc_fd,337-1370:FD,337-1370,2025-02-13,Respondent,Foxconn Industrial Internet Co. Ltd.,direct,CNE1000031P3,SHG:601138,,,,,True
+itc_fd,337-1370:FD,337-1370,2025-02-13,Respondent,Delta Electronics (Americas) Ltd.,direct,TW0002308004,TW:2308,,,,,True
+itc_fd,337-1370:FD,337-1370,2025-02-13,Respondent,Quanta Computer Inc.,direct,US74762X4079,US:QUCCF,,,,,True
+itc_fd,337-1370:FD,337-1370,2025-02-13,Complainant,Vicor Corporation,direct,US9258151029,US:VICR,751978,,,,True
+itc_fd,337-1370:FD,337-1370,2025-02-13,Respondent,"Delta Electronics, Inc.",direct,TW0002308004,TW:2308,,,,,True
+itc_fd,337-1370:FD,337-1370,2025-02-13,Respondent,Hon Hai Precision Industry Co. Ltd. (d/b/a Foxconn Technology Group),direct,TW0002317005,TW:2317,,,,,True
+itc_id,337-1074:ID,337-1074,2018-10-23,Complainant,"Rockwell Automation, Inc.",direct,US7739031091,US:ROK,1024478,,,,True
+itc_fd,337-1074:FD,337-1074,2019-04-08,Complainant,"Rockwell Automation, Inc.",direct,US7739031091,US:ROK,1024478,,,,True
+itc_id,337-1170:ID,337-1170,2021-03-16,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-1170:FD,337-1170,2021-07-16,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-1294:ID,337-1294,2023-02-28,Respondent,Helen of Troy Limited,direct,BMG4388N1065,US:HELE,916789,,,,True
+itc_fd,337-1294:FD,337-1294,2023-09-19,Respondent,Helen of Troy Limited,direct,BMG4388N1065,US:HELE,916789,,,,True
+itc_fd,337-543:FD,337-543,2007-06-07,Complainant,Broadcom Corporation,direct,US:BRCM,US:BRCM,,,,,True
+itc_fd,337-543:FD,337-543,2007-06-07,Respondent,Qualcomm Inc.,direct,US7475251036,US:QCOM,804328,,,,True
+itc_id,337-1200:ID,337-1200,2021-07-09,Complainant,"Universal Electronics, Inc.",direct,US9134831034,US:UEIC,101984,,,,True
+itc_id,337-1200:ID,337-1200,2021-07-09,Respondent,Roku Inc.,direct,US77543R1023,US:ROKU,1428439,,,,True
+itc_fd,337-1200:FD,337-1200,2021-11-10,Complainant,"Universal Electronics, Inc.",direct,US9134831034,US:UEIC,101984,,,,True
+itc_fd,337-1200:FD,337-1200,2021-11-10,Respondent,Roku Inc.,direct,US77543R1023,US:ROKU,1428439,,,,True
+itc_id,337-1393:ID,337-1393,2025-09-08,Complainant,Samsara Inc.,direct,US79589L1061,US:IOT,1642896,,,,True
+itc_fd,337-1393:FD,337-1393,2026-02-05,Complainant,Samsara Inc.,direct,US79589L1061,US:IOT,1642896,,,,True
+itc_id,337-1362:ID,337-1362,2024-03-15,Complainant,"West Pharmaceutical Services, Inc.",direct,US9553061055,US:WST,105770,,,,True
+itc_id,337-1362:ID,337-1362,2024-03-15,Complainant,"West Pharma. Services IL, Ltd.",B2,US9553061055,US:WST,105770,,,,False
+itc_fd,337-1362:FD,337-1362,2025-02-03,Complainant,"West Pharmaceutical Services, Inc.",direct,US9553061055,US:WST,105770,,,,True
+itc_fd,337-1362:FD,337-1362,2025-02-03,Complainant,"West Pharma. Services IL, Ltd.",B2,US9553061055,US:WST,105770,,,,False
+itc_id,337-1400:ID,337-1400,2025-07-10,Respondent,Arashi Vision (U.S.) LLC d/b/a Insta360 ,direct,SHG:688775,SHG:688775,,,,,True
+itc_id,337-1400:ID,337-1400,2025-07-10,Respondent,Arashi Vision Inc. d/b/a Insta360,direct,SHG:688775,SHG:688775,,,,,True
+itc_id,337-1400:ID,337-1400,2025-07-10,Complainant,"GoPro, Inc.",direct,US38268T1034,US:GPRO,1500435,,,,True
+itc_fd,337-1400:FD,337-1400,2026-02-26,Respondent,Arashi Vision (U.S.) LLC d/b/a Insta360 ,direct,SHG:688775,SHG:688775,,,,,True
+itc_fd,337-1400:FD,337-1400,2026-02-26,Respondent,Arashi Vision Inc. d/b/a Insta360,direct,SHG:688775,SHG:688775,,,,,True
+itc_fd,337-1400:FD,337-1400,2026-02-26,Complainant,"GoPro, Inc.",direct,US38268T1034,US:GPRO,1500435,,,,True
+itc_id,337-1325:ID,337-1325,2023-10-25,Complainant,"Hasbro, Inc.",direct,US4180561072,US:HAS,46080,,,,True
+itc_id,337-1325:ID,337-1325,2023-10-25,Complainant,"Spin Master, Inc.",direct,CA8485101031,US:SNMSF,,,,,True
+itc_fd,337-1325:FD,337-1325,2025-12-18,Complainant,"Hasbro, Inc.",direct,US4180561072,US:HAS,46080,,,,True
+itc_fd,337-1325:FD,337-1325,2025-12-18,Complainant,"Spin Master, Inc.",direct,CA8485101031,US:SNMSF,,,,,True
+itc_id,337-1352:ID,337-1352,2024-10-03,Respondent,Ascletis Pharma Inc.,direct,US:ASCLF,US:ASCLF,,,,,True
+itc_id,337-1352:ID,337-1352,2024-10-03,Complainant,"Viking Therapeutics, Inc.",direct,US92686J1060,US:VKTX,1607678,,,,True
+itc_fd,337-1352:FD,337-1352,2025-05-29,Respondent,Ascletis Pharma Inc.,direct,US:ASCLF,US:ASCLF,,,,,True
+itc_fd,337-1352:FD,337-1352,2025-05-29,Complainant,"Viking Therapeutics, Inc.",direct,US92686J1060,US:VKTX,1607678,,,,True
+itc_id,337-1365:ID,337-1365,2024-08-30,Complainant,"Shoals Technologies Group, LLC",direct,US82489W1071,US:SHLS,1831651,,,,True
+itc_fd,337-1365:FD,337-1365,2025-01-14,Complainant,"Shoals Technologies Group, LLC",direct,US82489W1071,US:SHLS,1831651,,,,True
+itc_id,337-1402:ID,337-1402,2025-07-18,Respondent,"VinFast Auto, LLC",direct,SGXZ55111462,US:VFS,1913510,,,,True
+itc_id,337-1402:ID,337-1402,2025-07-18,Complainant,ArcelorMittal,direct,US03938L2034,US:MT,1243429,,,,True
+itc_id,337-1402:ID,337-1402,2025-07-18,Respondent,VinFast Auto Ltd.,direct,SGXZ55111462,US:VFS,1913510,,,,True
+itc_fd,337-1402:FD,337-1402,2025-09-18,Respondent,"VinFast Auto, LLC",direct,SGXZ55111462,US:VFS,1913510,,,,True
+itc_fd,337-1402:FD,337-1402,2025-09-18,Complainant,ArcelorMittal,direct,US03938L2034,US:MT,1243429,,,,True
+itc_fd,337-1402:FD,337-1402,2025-09-18,Respondent,VinFast Auto Ltd.,direct,SGXZ55111462,US:VFS,1913510,,,,True
+itc_id,337-1439:ID,337-1439,2026-08-07,Complainant,Syensqo SA,direct,US:SHBBF,US:SHBBF,,,,,True
+itc_id,337-1439:ID,337-1439,2026-08-07,Complainant,"Syensqo Specialty Polymers, USA LLC",B2,US:SVYSF,US:SVYSF,930826,,,,False
+itc_id,337-1439:ID,337-1439,2026-08-07,Complainant,Syensqo Specialty Polymers Italy S.P.A.,B2,US:SVYSF,US:SVYSF,930826,,,,False
+itc_id,337-1439:ID,337-1439,2026-08-07,Respondent,"Zhejiang Juhua Co., Ltd.",direct,CNE000000WQ6,SHG:600160,,,,,True
+itc_id,337-1377:ID,337-1377,2024-12-06,Complainant,Eli Lilly and Company,direct,US5324571083,US:LLY,59478,,,,True
+itc_fd,337-1377:FD,337-1377,2025-04-09,Complainant,Eli Lilly and Company,direct,US5324571083,US:LLY,59478,,,,True
+itc_id,337-1389:ID,337-1389,2025-02-26,Respondent,Dell Products L.P.,B2,US24703L2025,US:DELL,1571996,,,,False
+itc_id,337-1389:ID,337-1389,2025-02-26,Respondent,Dell Technologies Inc.,direct,US24703L2025,US:DELL,1571996,,,,True
+itc_id,337-1389:ID,337-1389,2025-02-26,Respondent,ASUSTek Computer Inc.,direct,US04648R6053,US:ASUUY,,,,,True
+itc_id,337-1389:ID,337-1389,2025-02-26,Respondent,Acer Inc.,direct,US:ACEYY,US:ACEYY,,,,,True
+itc_fd,337-1389:FD,337-1389,2025-04-28,Respondent,Dell Products L.P.,B2,US24703L2025,US:DELL,1571996,,,,False
+itc_fd,337-1389:FD,337-1389,2025-04-28,Respondent,Dell Technologies Inc.,direct,US24703L2025,US:DELL,1571996,,,,True
+itc_fd,337-1389:FD,337-1389,2025-04-28,Respondent,ASUSTek Computer Inc.,direct,US04648R6053,US:ASUUY,,,,,True
+itc_fd,337-1389:FD,337-1389,2025-04-28,Respondent,Acer Inc.,direct,TW0002353000,TW:2353,,,,,True
+itc_id,337-1426:ID,337-1426,2026-01-21,Complainant,"Cricut, Inc.",direct,US22658D1000,US:CRCT,1828962,,,,True
+itc_fd,337-1426:FD,337-1426,2026-07-07,Complainant,"Cricut, Inc.",direct,US22658D1000,US:CRCT,1828962,,,,True
+itc_id,337-1379:ID,337-1379,2025-01-29,Complainant,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-1379:ID,337-1379,2025-01-29,Respondent,"Amazon.com Services, LLC",B2,US0231351067,US:AMZN,1018724,,,,False
+itc_id,337-1379:ID,337-1379,2025-01-29,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
+itc_id,337-1380:ID,337-1380,2024-12-20,Respondent,"Amazon.com Services, Inc.",B2,US0231351067,US:AMZN,1018724,,,,False
+itc_id,337-1380:ID,337-1380,2024-12-20,Complainant,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-1380:ID,337-1380,2024-12-20,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
+itc_id,337-1414:ID,337-1414,2025-12-02,Complainant,Infineon Technologies Americas Corp.,B2,US45662N1037,US:IFNNY,1107457,,,,False
+itc_id,337-1414:ID,337-1414,2025-12-02,Complainant,Infineon Technologies Austria AG,B2,US45662N1037,US:IFNNY,1107457,,,,False
+itc_fd,337-1414:FD,337-1414,2026-05-07,Complainant,Infineon Technologies Americas Corp.,B2,US45662N1037,US:IFNNY,1107457,,,,False
+itc_fd,337-1414:FD,337-1414,2026-05-07,Complainant,Infineon Technologies Austria AG,B2,US45662N1037,US:IFNNY,1107457,,,,False
+itc_id,337-1378:ID,337-1378,2025-07-11,Complainant,"Samsung Display Co., Ltd.",B2,US00152K2006,US:AKA,1865107,,,,False
+itc_id,337-1378:ID,337-1378,2025-07-11,Respondent,BOE Technology Group Co. Ltd.,direct,CNE0000016L5,SHE:000725,,,,,True
+itc_id,337-1376:ID,337-1376,2024-11-15,Complainant,Ericsson AB,B2,US2948216088,LSE:0IID;US:ERIC,,,,,False
+itc_id,337-1376:ID,337-1376,2024-11-15,Complainant,Telefonaktiebolaget LM Ericsson,direct,US2948216088,LSE:0IID;US:ERIC,,,,,True
+itc_id,337-1376:ID,337-1376,2024-11-15,Respondent,Lenovo (United States) Inc.,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-1376:FD,337-1376,2025-01-16,Complainant,Ericsson AB,B2,US2948216088,LSE:0IID;US:ERIC,,,,,False
+itc_fd,337-1376:FD,337-1376,2025-01-16,Complainant,Telefonaktiebolaget LM Ericsson,direct,US2948216088,LSE:0IID;US:ERIC,,,,,True
+itc_fd,337-1376:FD,337-1376,2025-01-16,Respondent,Lenovo (United States) Inc.,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-1314:ID,337-1314,2023-08-08,Respondent,"Keysight Technologies, Inc.",direct,US49338L1035,US:KEYS,1601046,,,,True
+itc_fd,337-1314:FD,337-1314,2023-12-05,Respondent,"Keysight Technologies, Inc.",direct,US49338L1035,US:KEYS,1601046,,,,True
+itc_id,337-1411:ID,337-1411,2025-09-30,Respondent,Biofrontera AG,direct,US09077D2099,US:BFRI,1858685,,,,True
+itc_id,337-1411:ID,337-1411,2025-09-30,Respondent,Biofrontera Inc.,direct,US09077D2099,US:BFRI,1858685,,,,True
+itc_fd,337-1411:FD,337-1411,2026-05-06,Respondent,Biofrontera AG,direct,US09077D2099,US:BFRI,1858685,,,,True
+itc_fd,337-1411:FD,337-1411,2026-05-06,Respondent,Biofrontera Inc.,direct,US09077D2099,US:BFRI,1858685,,,,True
+itc_id,337-1413:ID,337-1413,2026-01-23,Complainant,"Skyworks Solutions, Inc.",direct,US83088M1027,US:SWKS,4127,,,,True
+itc_id,337-1382:ID,337-1382,2025-02-07,Respondent,ASUSTeK Computer Inc.,direct,US04648R6053,US:ASUUY,,,,,True
+itc_id,337-1382:ID,337-1382,2025-02-07,Complainant,Lenovo (United States) Inc.,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-1382:FD,337-1382,2025-06-20,Respondent,ASUSTeK Computer Inc.,direct,US04648R6053,US:ASUUY,,,,,True
+itc_fd,337-1382:FD,337-1382,2025-06-20,Complainant,Lenovo (United States) Inc.,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-1341:ID,337-1341,2024-02-05,Respondent,HP Inc.,direct,US40434L1052,US:HPQ,47217,,,,True
+itc_fd,337-1341:FD,337-1341,2024-04-25,Respondent,HP Inc.,direct,US40434L1052,US:HPQ,47217,,,,True
+itc_id,337-1349:ID,337-1349,2024-04-16,Complainant,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-1227:ID,337-1227,2021-12-07,Respondent,"CommScope Holding Company, Inc.",direct,US20337X1090,US:VISN;US:COMM,,,,,True
+itc_id,337-1227:ID,337-1227,2021-12-07,Respondent,"Netgear, Inc.",direct,US64111Q1040,US:NTGR,1122904,,,,True
+itc_id,337-1227:ID,337-1227,2021-12-07,Respondent,Hewlett Packard Enterprise Co.,direct,US42824C1099,US:HPE,1645590,,,,True
+itc_id,337-1227:ID,337-1227,2021-12-07,Respondent,"CommScope, Inc.",direct,US20337X1090,US:VISN;US:COMM,,,,,True
+itc_fd,337-1227:FD,337-1227,2022-05-03,Respondent,"CommScope Holding Company, Inc.",direct,US20337X1090,US:VISN;US:COMM,,,,,True
+itc_fd,337-1227:FD,337-1227,2022-05-03,Respondent,"Netgear, Inc.",direct,US64111Q1040,US:NTGR,1122904,,,,True
+itc_fd,337-1227:FD,337-1227,2022-05-03,Respondent,Hewlett Packard Enterprise Co.,direct,US42824C1099,US:HPE,1645590,,,,True
+itc_fd,337-1227:FD,337-1227,2022-05-03,Respondent,"CommScope, Inc.",direct,US20337X1090,US:VISN;US:COMM,,,,,True
+itc_id,337-1323:ID,337-1323,2023-05-01,Respondent,ASUSTeK Computer Inc.,direct,US04648R6053,US:ASUUY,,,,,True
+itc_fd,337-1323:FD,337-1323,2023-08-01,Respondent,ASUSTeK Computer Inc.,direct,US04648R6053,US:ASUUY,,,,,True
+itc_id,337-587:ID,337-587,2010-08-05,Respondent,SMC Corporation,direct,JP3162600005,US:SMECF,,,,,True
+itc_fd,337-587:FD,337-587,2011-03-07,Respondent,SMC Corporation,direct,JP3162600005,US:SMECF,,,,,True
+itc_id,337-1350:ID,337-1350,2024-01-19,Complainant,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_id,337-1350:ID,337-1350,2024-01-19,Respondent,"Advanced Micro Devices, Inc.",direct,US0079031078,US:AMD,2488,,,,True
+itc_id,337-1167:ID,337-1167,2021-06-08,Complainant,Ethicon LLC,B2,US4781601046,US:JNJ,200406,,,,False
+itc_id,337-1167:ID,337-1167,2021-06-08,Respondent,"Intuitive Surgical Holdings, LLC",direct,US46120E6023,US:ISRG,1035267,,,,True
+itc_id,337-1167:ID,337-1167,2021-06-08,Respondent,Intuitive Surgical Inc.,direct,US46120E6023,US:ISRG,1035267,,,,True
+itc_id,337-1167:ID,337-1167,2021-06-08,Respondent,"Intuitive Surgical Operations, Inc.",B2,US46120E6023,US:ISRG,1035267,,,,False
+itc_fd,337-1167:FD,337-1167,2021-10-14,Complainant,Ethicon LLC,B2,US4781601046,US:JNJ,200406,,,,False
+itc_fd,337-1167:FD,337-1167,2021-10-14,Respondent,"Intuitive Surgical Holdings, LLC",direct,US46120E6023,US:ISRG,1035267,,,,True
+itc_fd,337-1167:FD,337-1167,2021-10-14,Respondent,Intuitive Surgical Inc.,direct,US46120E6023,US:ISRG,1035267,,,,True
+itc_fd,337-1167:FD,337-1167,2021-10-14,Respondent,"Intuitive Surgical Operations, Inc.",B2,US46120E6023,US:ISRG,1035267,,,,False
+itc_id,337-1343:ID,337-1343,2024-05-29,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
+itc_fd,337-1343:FD,337-1343,2024-08-30,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
+itc_id,337-1076:ID,337-1076,2018-10-25,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_id,337-1076:ID,337-1076,2018-10-25,Complainant,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_fd,337-1076:FD,337-1076,2019-06-06,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_fd,337-1076:FD,337-1076,2019-06-06,Complainant,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_fd,337-1298:FD,337-1298,2022-08-04,Respondent,"NetApp, Inc.",direct,US64110D1046,US:NTAP,1002047,,,,True
+itc_fd,337-522:FD,337-522,2005-10-25,Respondent,"Big Lots, Inc.",direct,US:BIGGQ,US:BIGGQ,,,,,True
+itc_fd,337-487:FD,337-487,2004-05-14,Complainant,Deere & Company,direct,US2441991054,US:DE,315189,,,,True
+itc_id,337-1410:ID,337-1410,2025-08-29,Complainant,RAI Services Company,B2,US1104481072,US:BTI,1303523,,,,False
+itc_fd,337-1410:FD,337-1410,2026-03-10,Complainant,RAI Services Company,B2,US1104481072,US:BTI,1303523,,,,False
+itc_id,337-712:ID,337-712,2011-05-20,Respondent,Cablevision Systems Corp.,direct,US:CVC,US:CVC,,,,,True
+itc_id,337-712:ID,337-712,2011-05-20,Complainant,Verizon Communications Inc.,direct,US92343V1044,US:VZ,732712,,,,True
+itc_fd,337-712:FD,337-712,2011-09-20,Respondent,Cablevision Systems Corp.,direct,US:CVC,US:CVC,,,,,True
+itc_fd,337-712:FD,337-712,2011-09-20,Complainant,Verizon Communications Inc.,direct,US92343V1044,US:VZ,732712,,,,True
+itc_fd,337-883:FD,337-883,2015-04-17,Complainant,The Dow Chemical Company,direct,US:DOW_old,US:DOW_old,,,,,True
+itc_id,337-943:ID,337-943,2015-09-21,Respondent,Creative Technology Ltd.,direct,USY1775U1070,US:CREAF,888295,,,,True
+itc_id,337-943:ID,337-943,2015-09-21,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_fd,337-943:FD,337-943,2016-05-12,Respondent,Creative Technology Ltd.,direct,USY1775U1070,US:CREAF,888295,,,,True
+itc_fd,337-943:FD,337-943,2016-05-12,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_id,337-1292:ID,337-1292,2023-01-24,Complainant,Hyundai Motor Company,direct,LSE:HYUD,LSE:HYUD,,,,,True
+itc_id,337-1292:ID,337-1292,2023-01-24,Respondent,LKQ Corporation,direct,US5018892084,US:LKQ,1065696,,,,True
+itc_id,337-1292:ID,337-1292,2023-01-24,Respondent,"TYC Brother Industrial Co., Ltd.",direct,TW0001522001,TW:1522,,,,,True
+itc_fd,337-1292:FD,337-1292,2024-03-07,Complainant,Hyundai Motor Company,direct,LSE:HYUD,LSE:HYUD,,,,,True
+itc_fd,337-1292:FD,337-1292,2024-03-07,Respondent,LKQ Corporation,direct,US5018892084,US:LKQ,1065696,,,,True
+itc_fd,337-1292:FD,337-1292,2024-03-07,Respondent,"TYC Brother Industrial Co., Ltd.",direct,TW0001522001,TW:1522,,,,,True
+itc_id,337-1308:ID,337-1308,2023-05-18,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-1308:ID,337-1308,2023-05-18,Respondent,TCL Electronics Holdings Limited,direct,US:TCLHF,US:TCLHF,2073804,,,,True
+itc_fd,337-1308:FD,337-1308,2023-07-17,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-588:FD,337-588,2008-05-14,Complainant,Fluke Corporation,direct,US:FLK,US:FLK,,,,,True
+itc_id,337-1330:ID,337-1330,2023-09-15,Complainant,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+itc_id,337-1330:ID,337-1330,2023-09-15,Respondent,"Sonos, Inc.",direct,US83570H1086,US:SONO,1314727,,,,True
+itc_fd,337-1330:FD,337-1330,2023-12-13,Complainant,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+itc_fd,337-1330:FD,337-1330,2023-12-13,Respondent,"Sonos, Inc.",direct,US83570H1086,US:SONO,1314727,,,,True
+itc_id,337-1001:ID,337-1001,2017-05-26,Respondent,Technicolor SA,direct,US8785202040,US:TCLRY,,,,,True
+itc_id,337-1001:ID,337-1001,2017-05-26,Respondent,Arris International plc,direct,GB00BZ04Y379,US:ARRS,,,,,True
+itc_id,337-1001:ID,337-1001,2017-05-26,Respondent,Arris Group Inc.,B2,GB00BZ04Y379,US:ARRS,,,,,False
+itc_id,337-1001:ID,337-1001,2017-05-26,Respondent,Comcast Holdings Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
+itc_id,337-1001:ID,337-1001,2017-05-26,Respondent,Comcast Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
+itc_fd,337-1001:FD,337-1001,2017-11-21,Respondent,Technicolor SA,direct,US8785202040,US:TCLRY,,,,,True
+itc_fd,337-1001:FD,337-1001,2017-11-21,Respondent,Arris International plc,direct,GB00BZ04Y379,US:ARRS,,,,,True
+itc_fd,337-1001:FD,337-1001,2017-11-21,Respondent,Arris Group Inc.,B2,GB00BZ04Y379,US:ARRS,,,,,False
+itc_fd,337-1001:FD,337-1001,2017-11-21,Respondent,Comcast Holdings Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
+itc_fd,337-1001:FD,337-1001,2017-11-21,Respondent,Comcast Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
+itc_fd,337-1001:FD,337-1001,2017-11-21,Complainant,Rovi Corporation,B2,US88870P1066,US:TIVO,,,,,False
+itc_id,337-1278:ID,337-1278,2022-09-16,Complainant,Zebra Technologies Corporation,direct,US9892071054,US:ZBRA,877212,,,,True
+itc_fd,337-1278:FD,337-1278,2023-02-13,Complainant,Zebra Technologies Corporation,direct,US9892071054,US:ZBRA,877212,,,,True
+itc_id,337-1016:ID,337-1016,2017-10-23,Respondent,Techtronic Industries Co. Ltd.,direct,US:TTNDF,US:TTNDF,,,,,True
+itc_fd,337-1016:FD,337-1016,2018-03-23,Respondent,Techtronic Industries Co. Ltd.,direct,US:TTNDF,US:TTNDF,,,,,True
+itc_id,337-1012:ID,337-1012,2019-07-03,Complainant,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_id,337-1012:ID,337-1012,2019-07-03,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_id,337-1277:ID,337-1277,2022-11-16,Respondent,Alarm.com Incorporated,direct,US0116421050,US:ALRM,1459200,,,,True
+itc_id,337-1277:ID,337-1277,2022-11-16,Respondent,Ademco Inc.,B2,US76118Y1047,US:REZI,1740332,,,,False
+itc_id,337-1277:ID,337-1277,2022-11-16,Respondent,"Alarm.com Holdings, Inc. ",direct,US0116421050,US:ALRM,1459200,,,,True
+itc_id,337-1277:ID,337-1277,2022-11-16,Respondent,"Itron, Inc.",direct,US4657411066,US:ITRI,780571,,,,True
+itc_fd,337-1277:FD,337-1277,2023-02-16,Respondent,Alarm.com Incorporated,direct,US0116421050,US:ALRM,1459200,,,,True
+itc_fd,337-1277:FD,337-1277,2023-02-16,Respondent,Ademco Inc.,B2,US76118Y1047,US:REZI,1740332,,,,False
+itc_fd,337-1277:FD,337-1277,2023-02-16,Respondent,"Alarm.com Holdings, Inc. ",direct,US0116421050,US:ALRM,1459200,,,,True
+itc_fd,337-1277:FD,337-1277,2023-02-16,Respondent,"Itron, Inc.",direct,US4657411066,US:ITRI,780571,,,,True
+itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,Broadcom Limited,direct,US11135F1012,US:AVGO,1730168,,,,True
+itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,Broadcom Corporation,direct,US11135F1012,US:AVGO,1730168,,,,True
+itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,Arris International plc,direct,GB00BZ04Y379,US:ARRS,,,,,True
+itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,Arris Group Inc.,B2,GB00BZ04Y379,US:ARRS,,,,,False
+itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,"Asustek Computer, Inc.",direct,US04648R6053,US:ASUUY,,,,,True
+itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,Netgear Inc.,direct,US64111Q1040,US:NTGR,1122904,,,,True
+itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,Technicolor SA,direct,US8785202040,US:TCLRY,,,,,True
+itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,"Arista Networks, Inc.",direct,US0404132054,US:ANET,1596532,,,,True
+itc_id,337-1281:ID,337-1281,2022-10-24,Complainant,"Motorola Solutions, Inc. ",direct,US6200763075,US:MSI,68505,,,,True
+itc_fd,337-1281:FD,337-1281,2023-03-31,Complainant,"Motorola Solutions, Inc. ",direct,US6200763075,US:MSI,68505,,,,True
+itc_fd,337-1329:FD,337-1329,2025-04-08,Complainant,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+itc_fd,337-1329:FD,337-1329,2025-04-08,Respondent,"Sonos, Inc.",direct,US83570H1086,US:SONO,1314727,,,,True
+itc_id,337-1032:ID,337-1032,2017-07-19,Complainant,"Pacific Biosciences of California, Inc.",direct,US69404D1081,US:PACB,1299130,,,,True
+itc_fd,337-1032:FD,337-1032,2018-02-07,Complainant,"Pacific Biosciences of California, Inc.",direct,US69404D1081,US:PACB,1299130,,,,True
+itc_id,337-487:ID,337-487,2006-12-20,Complainant,Deere & Company,direct,US2441991054,US:DE,315189,,,,True
+itc_fd,337-487:FD,337-487,2008-08-12,Complainant,Deere & Company,direct,US2441991054,US:DE,315189,,,,True
+itc_id,337-1331:ID,337-1331,2023-11-13,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-1331:FD,337-1331,2024-02-28,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-1036:ID,337-1036,2018-01-25,Complainant,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_id,337-1036:ID,337-1036,2018-01-25,Respondent,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_id,337-1036:ID,337-1036,2018-01-25,Respondent,FUJIFILM Holdings Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_fd,337-1036:FD,337-1036,2018-03-26,Complainant,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_fd,337-1036:FD,337-1036,2018-03-26,Respondent,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_fd,337-1036:FD,337-1036,2018-03-26,Respondent,FUJIFILM Holdings Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_fd,337-1290:FD,337-1290,2023-04-11,Complainant,LG Electronics Inc.,direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-1043:ID,337-1043,2019-04-12,Respondent,"Hon Hai Precision Industry Co., Ltd.",direct,TW0002317005,TW:2317,,,,,True
+itc_fd,337-1043:FD,337-1043,2019-08-22,Respondent,"Hon Hai Precision Industry Co., Ltd.",direct,TW0002317005,TW:2317,,,,,True
+itc_id,337-1047:ID,337-1047,2018-05-11,Complainant,Broadcom Corporation,direct,US11135F1012,US:AVGO,1730168,,,,True
+itc_id,337-1047:ID,337-1047,2018-05-11,Respondent,"Sigma Designs, Inc.",direct,US8265651039,US:SIGM,,,,,True
+itc_fd,337-1047:FD,337-1047,2018-09-18,Complainant,Broadcom Corporation,direct,US11135F1012,US:AVGO,1730168,,,,True
+itc_id,337-1050:ID,337-1050,2018-07-23,Respondent,GC Corporation,direct,US:GC,US:GC,,,,,True
+itc_fd,337-1050:FD,337-1050,2018-12-18,Respondent,GC Corporation,direct,US:GC,US:GC,,,,,True
+itc_id,337-1046:ID,337-1046,2018-04-27,Respondent,Toshiba Corporation,direct,US:TOSBF,US:TOSBF,,,,,True
+itc_id,337-1046:ID,337-1046,2018-04-27,Complainant,"Macronix International Co., Ltd.",direct,TW0002337003,TW:2337,,,,,True
+itc_fd,337-1046:FD,337-1046,2018-10-09,Respondent,Toshiba Corporation,direct,US:TOSBF,US:TOSBF,,,,,True
+itc_fd,337-1046:FD,337-1046,2018-10-09,Complainant,"Macronix International Co., Ltd.",direct,TW0002337003,TW:2337,,,,,True
+itc_id,337-1044:ID,337-1044,2018-04-13,Complainant,"Advanced Micro Devices, Inc.",direct,US0079031078,US:AMD,2488,,,,True
+itc_fd,337-1044:FD,337-1044,2018-08-22,Complainant,"Advanced Micro Devices, Inc.",direct,US0079031078,US:AMD,2488,,,,True
+itc_id,337-1058:ID,337-1058,2018-08-17,Respondent,FUJIFILM Holdings Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_id,337-1058:ID,337-1058,2018-08-17,Complainant,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_id,337-1058:ID,337-1058,2018-08-17,Respondent,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_fd,337-1058:FD,337-1058,2019-03-25,Respondent,FUJIFILM Holdings Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_fd,337-1058:FD,337-1058,2019-03-25,Complainant,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_fd,337-1058:FD,337-1058,2019-03-25,Respondent,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_id,337-1057:ID,337-1057,2018-06-25,Complainant,iRobot Corporation,direct,US4627261005,US:IRBT;US:IRBTQ,,,,,True
+itc_fd,337-1057:FD,337-1057,2018-11-30,Complainant,iRobot Corporation,direct,US4627261005,US:IRBT;US:IRBTQ,,,,,True
+itc_id,337-1053:ID,337-1053,2018-07-03,Complainant,"Motorola Solutions, Inc.",direct,US6200763075,US:MSI,68505,,,,True
+itc_id,337-1053:ID,337-1053,2018-07-03,Respondent,Hytera Communications Corp. Ltd.,direct,CNE1000013B1,SHE:002583,,,,,True
+itc_fd,337-1053:FD,337-1053,2018-11-16,Complainant,"Motorola Solutions, Inc.",direct,US6200763075,US:MSI,68505,,,,True
+itc_fd,337-1053:FD,337-1053,2018-11-16,Respondent,Hytera Communications Corp. Ltd.,direct,CNE1000013B1,SHE:002583,,,,,True
+itc_id,337-1063:ID,337-1063,2018-07-26,Complainant,"Hologic, Inc.",direct,US4364401012,US:HOLX,,,,,True
+itc_id,337-1063:ID,337-1063,2018-07-26,Respondent,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_id,337-1438:ID,337-1438,2026-02-06,Complainant,"Shoals Technologies Group, LLC",direct,US82489W1071,US:SHLS,1831651,,,,True
+itc_fd,337-1438:FD,337-1438,2026-06-25,Complainant,"Shoals Technologies Group, LLC",direct,US82489W1071,US:SHLS,1831651,,,,True
+itc_id,337-1059:ID,337-1059,2018-08-17,Complainant,ASML Netherlands B.V.,B2,NL0010273215,AS:ASML;US:ASMLF,,,,,False
+itc_id,337-1059:ID,337-1059,2018-08-17,Respondent,Nikon Corporation,direct,US6541112024,US:NINOY,,,,,True
+itc_id,337-1059:ID,337-1059,2018-08-17,Respondent,Nikon Inc.,direct,US6541112024,US:NINOY,,,,,True
+itc_id,337-1059:ID,337-1059,2018-08-17,Respondent,"Nikon (Thailand) Co., Ltd.",direct,US6541112024,US:NINOY,,,,,True
+itc_id,337-1318:ID,337-1318,2023-07-07,Complainant,"Advanced Micro Devices, Inc.",direct,US0079031078,US:AMD,2488,,,,True
+itc_id,337-1318:ID,337-1318,2023-07-07,Respondent,"TCL Electronics Holdings Limited f/k/a TCL Multimedia Technology Holdings, Ltd.",direct,US:TCLHF,US:TCLHF,2073804,,,,True
+itc_id,337-1318:ID,337-1318,2023-07-07,Respondent,TCL Holdings (BVI) Limited,direct,CNE000001GL8,SHE:000100,,,,,True
+itc_id,337-1318:ID,337-1318,2023-07-07,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_fd,337-1318:FD,337-1318,2024-01-24,Complainant,"Advanced Micro Devices, Inc.",direct,US0079031078,US:AMD,2488,,,,True
+itc_fd,337-1318:FD,337-1318,2024-01-24,Respondent,"TCL Electronics Holdings Limited f/k/a TCL Multimedia Technology Holdings, Ltd.",direct,US:TCLHF,US:TCLHF,2073804,,,,True
+itc_fd,337-1318:FD,337-1318,2024-01-24,Respondent,TCL Holdings (BVI) Limited,direct,CNE000001GL8,SHE:000100,,,,,True
+itc_fd,337-1318:FD,337-1318,2024-01-24,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_id,337-1065:ID,337-1065,2018-09-28,Complainant,Qualcomm Inc.,direct,US7475251036,US:QCOM,804328,,,,True
+itc_id,337-1065:ID,337-1065,2018-09-28,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-1065:FD,337-1065,2019-03-26,Complainant,Qualcomm Inc.,direct,US7475251036,US:QCOM,804328,,,,True
+itc_fd,337-1065:FD,337-1065,2019-03-26,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-1048:FD,337-1048,2017-08-04,Complainant,Moog Inc.,direct,US6153942023,US:MOG-A;US:MOG,67887,,,,True
+itc_id,337-1067:ID,337-1067,2018-10-01,Respondent,Caterpillar Inc.,direct,US1491231015,US:CAT,18230,,,,True
+itc_fd,337-1067:FD,337-1067,2019-07-18,Respondent,Caterpillar Inc.,direct,US1491231015,US:CAT,18230,,,,True
+itc_id,337-1291:ID,337-1291,2023-01-24,Complainant,Kia Corporation,direct,KR7000270009,KO:000270,,,,,True
+itc_id,337-1291:ID,337-1291,2023-01-24,Respondent,LKQ Corporation,direct,US5018892084,US:LKQ,1065696,,,,True
+itc_id,337-1291:ID,337-1291,2023-01-24,Respondent,"TYC Brother Industrial Co., Ltd.",direct,TW0001522001,TW:1522,,,,,True
+itc_fd,337-1291:FD,337-1291,2024-03-07,Complainant,Kia Corporation,direct,KR7000270009,KO:000270,,,,,True
+itc_fd,337-1291:FD,337-1291,2024-03-07,Respondent,LKQ Corporation,direct,US5018892084,US:LKQ,1065696,,,,True
+itc_fd,337-1291:FD,337-1291,2024-03-07,Respondent,"TYC Brother Industrial Co., Ltd.",direct,TW0001522001,TW:1522,,,,,True
+itc_id,337-1005:ID,337-1005,2017-08-11,Complainant,"Ajinomoto Co., Inc.",direct,US:AJINF,US:AJINF,,,,,True
+itc_id,337-1005:ID,337-1005,2017-08-11,Respondent,CJ CheilJedang Corp.,direct,KR7097950000,KO:097950,,,,,True
+itc_fd,337-1005:FD,337-1005,2017-12-18,Complainant,"Ajinomoto Co., Inc.",direct,US:AJINF,US:AJINF,,,,,True
+itc_fd,337-1005:FD,337-1005,2017-12-18,Respondent,CJ CheilJedang Corp.,direct,KR7097950000,KO:097950,,,,,True
+itc_id,337-1068:ID,337-1068,2018-09-20,Complainant,"Bio-Rad Laboratories, Inc.",direct,US0905722072,US:BIO,12208,,,,True
+itc_fd,337-1068:FD,337-1068,2019-12-18,Complainant,"Bio-Rad Laboratories, Inc.",direct,US0905722072,US:BIO,12208,,,,True
+itc_fd,337-1068:FD,337-1068,2019-12-18,Respondent,"10X Genomics, Inc.",direct,US88025U1097,US:TXG,1770787,,,,True
+itc_id,337-1075:ID,337-1075,2018-06-07,Complainant,"Dexcom, Inc.",direct,US2521311074,US:DXCM,1093557,,,,True
+itc_fd,337-1075:FD,337-1075,2019-04-04,Complainant,"Dexcom, Inc.",direct,US2521311074,US:DXCM,1093557,,,,True
+itc_id,337-1002:ID,337-1002,2017-10-02,Complainant,United States Steel Corporation,direct,US9129091081,US:X,,,,,True
+itc_id,337-1002:ID,337-1002,2017-10-02,Respondent,"Baoshan Iron & Steel Co., Ltd.",direct,CNE0000015R4,SHG:600019,,,,,True
+itc_id,337-1002:ID,337-1002,2017-10-02,Respondent,Jiangsu Shagang Group,direct,CNE000001P11,SHE:002075,,,,,True
+itc_id,337-1002:ID,337-1002,2017-10-02,Respondent,Shandong Iron and Steel Group Co. Ltd.,direct,CNE000001JV1,SHG:600022,,,,,True
+itc_id,337-1002:ID,337-1002,2017-10-02,Respondent,Maanshan Iron and Steel Co. Ltd.,direct,US:MAANF,US:MAANF,,,,,True
+itc_id,337-1002:ID,337-1002,2017-10-02,Respondent,Hunan Valin Steel Co. Ltd.,direct,CNE000001006,SHE:000932,,,,,True
+itc_id,337-1002:ID,337-1002,2017-10-02,Respondent,"Shandong Iron and Steel Co., Ltd.",direct,CNE000001JV1,SHG:600022,,,,,True
+itc_id,337-1091:ID,337-1091,2019-03-01,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
+itc_fd,337-1091:FD,337-1091,2019-11-22,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
+itc_id,337-1098:ID,337-1098,2019-04-26,Respondent,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-1098:ID,337-1098,2019-04-26,Respondent,NEC Corporation,direct,US:NIPNF,US:NIPNF,,,,,True
+itc_fd,337-1098:FD,337-1098,2019-10-03,Respondent,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+itc_fd,337-1098:FD,337-1098,2019-10-03,Respondent,NEC Corporation,direct,US:NIPNF,US:NIPNF,,,,,True
+itc_id,337-1093:ID,337-1093,2019-03-26,Complainant,Qualcomm Inc.,direct,US7475251036,US:QCOM,804328,,,,True
+itc_id,337-1093:ID,337-1093,2019-03-26,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-1100:ID,337-1100,2019-07-12,Respondent,"Bio-Rad Laboratories, Inc.",direct,US0905722072,US:BIO,12208,,,,True
+itc_fd,337-1100:FD,337-1100,2020-02-12,Complainant,"10X Genomics, Inc.",direct,US88025U1097,US:TXG,1770787,,,,True
+itc_fd,337-1100:FD,337-1100,2020-02-12,Respondent,"Bio-Rad Laboratories, Inc.",direct,US0905722072,US:BIO,12208,,,,True
+itc_id,337-1023:ID,337-1023,2017-11-14,Complainant,"Netlist, Inc.",direct,US64118P1093,US:NLST,1282631,,,,True
+itc_id,337-1023:ID,337-1023,2017-11-14,Respondent,SK hynix Inc.,direct,US78392B1070,US:HXSCL,2120882,,,,True
+itc_fd,337-1023:FD,337-1023,2018-01-16,Complainant,"Netlist, Inc.",direct,US64118P1093,US:NLST,1282631,,,,True
+itc_fd,337-1023:FD,337-1023,2018-01-16,Respondent,SK hynix Inc.,direct,US78392B1070,US:HXSCL,2120882,,,,True
+itc_id,337-1090:ID,337-1090,2019-04-26,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
+itc_id,337-1111:ID,337-1111,2019-02-14,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_fd,337-1111:FD,337-1111,2019-10-04,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_id,337-1012:ID,337-1012,2017-09-01,Complainant,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_id,337-1012:ID,337-1012,2017-09-01,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_fd,337-1012:FD,337-1012,2018-03-08,Complainant,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
+itc_fd,337-1012:FD,337-1012,2018-03-08,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_id,337-1026:ID,337-1026,2017-10-26,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-1026:FD,337-1026,2018-03-22,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-1119:ID,337-1119,2019-11-13,Complainant,Broadcom Corporation,direct,US11135F1012,US:AVGO,1730168,,,,True
+itc_id,337-1119:ID,337-1119,2019-11-13,Respondent,Denso Corporation,direct,US:DNZOF,US:DNZOF,,,,,True
+itc_id,337-1119:ID,337-1119,2019-11-13,Respondent,u-blox AG ,direct,US:UBLXF,US:UBLXF,,,,,True
+itc_id,337-1119:ID,337-1119,2019-11-13,Respondent,Toyota Motor Corporation,direct,US8923313071,US:TM,1094517,,,,True
+itc_id,337-1119:ID,337-1119,2019-11-13,Respondent,Panasonic Corporation,direct,JP3866800000,US:PCRFF,,,,,True
+itc_id,337-1119:ID,337-1119,2019-11-13,Respondent,Renesas Electronics Corporation,direct,US:RNECF,US:RNECF,,,,,True
+itc_fd,337-1119:FD,337-1119,2020-04-30,Complainant,Broadcom Corporation,direct,US11135F1012,US:AVGO,1730168,,,,True
+itc_fd,337-1119:FD,337-1119,2020-04-30,Respondent,Denso Corporation,direct,US:DNZOF,US:DNZOF,,,,,True
+itc_fd,337-1119:FD,337-1119,2020-04-30,Respondent,u-blox AG ,direct,US:UBLXF,US:UBLXF,,,,,True
+itc_fd,337-1119:FD,337-1119,2020-04-30,Respondent,Toyota Motor Corporation,direct,US8923313071,US:TM,1094517,,,,True
+itc_fd,337-1119:FD,337-1119,2020-04-30,Respondent,Panasonic Corporation,direct,JP3866800000,US:PCRFF,,,,,True
+itc_fd,337-1119:FD,337-1119,2020-04-30,Respondent,Renesas Electronics Corporation,direct,US:RNECF,US:RNECF,,,,,True
+itc_id,337-1103:ID,337-1103,2019-06-04,Complainant,Rovi Corporation,B2,US88870P1066,US:TIVO,,,,,False
+itc_id,337-1103:ID,337-1103,2019-06-04,Respondent,Comcast Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
+itc_id,337-1103:ID,337-1103,2019-06-04,Respondent,Comcast Holdings Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
+itc_fd,337-1103:FD,337-1103,2020-04-23,Complainant,Rovi Corporation,B2,US88870P1066,US:TIVO,,,,,False
+itc_fd,337-1103:FD,337-1103,2020-04-23,Respondent,Comcast Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
+itc_fd,337-1103:FD,337-1103,2020-04-23,Respondent,Comcast Holdings Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
+itc_id,337-1130:ID,337-1130,2019-09-05,Complainant,Heineken International B.V.,B2,US4230081014,US:HKHHY,1142231,,,,False
+itc_fd,337-1130:FD,337-1130,2020-03-11,Complainant,Heineken International B.V.,B2,US4230081014,US:HKHHY,1142231,,,,False
+itc_id,337-1132:ID,337-1132,2019-11-08,Complainant,FCA US LLC,B2,NL00150001Q9,US:STLA,1605484,,,,False
+itc_id,337-1132:ID,337-1132,2019-11-08,Respondent,Mahindra & Mahindra Ltd.,direct,US:MAHMF,US:MAHMF,,,,,True
+itc_fd,337-1132:FD,337-1132,2020-06-11,Complainant,FCA US LLC,B2,NL00150001Q9,US:STLA,1605484,,,,False
+itc_fd,337-1132:FD,337-1132,2020-06-11,Respondent,Mahindra & Mahindra Ltd.,direct,US:MAHMF,US:MAHMF,,,,,True
+itc_id,337-1144:ID,337-1144,2020-04-30,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
+itc_fd,337-1144:FD,337-1144,2020-11-17,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
+itc_id,337-1131:ID,337-1131,2020-01-10,Respondent,Analog Devices Inc.,direct,US0326541051,US:ADI,6281,,,,True
+itc_id,337-1131:ID,337-1131,2020-01-10,Respondent,Emerson Electric Co.,direct,US2910111044,US:EMR,32604,,,,True
+itc_fd,337-1131:FD,337-1131,2020-04-21,Respondent,Analog Devices Inc.,direct,US0326541051,US:ADI,6281,,,,True
+itc_fd,337-1131:FD,337-1131,2020-04-21,Respondent,Emerson Electric Co.,direct,US2910111044,US:EMR,32604,,,,True
+itc_id,337-1123:ID,337-1123,2019-08-12,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
+itc_id,337-1123:ID,337-1123,2019-08-12,Respondent,Tractor Supply Company,direct,US8923561067,US:TSCO,916365,,,,True
+itc_id,337-1123:ID,337-1123,2019-08-12,Respondent,Walmart Inc.,direct,US9311421039,US:WMT,104169,,,,True
+itc_id,337-1123:ID,337-1123,2019-08-12,Respondent,Lowe's Companies,direct,US5486611073,US:LOW,60667,,,,True
+itc_fd,337-1123:FD,337-1123,2019-10-11,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
+itc_fd,337-1123:FD,337-1123,2019-10-11,Respondent,Tractor Supply Company,direct,US8923561067,US:TSCO,916365,,,,True
+itc_fd,337-1123:FD,337-1123,2019-10-11,Respondent,Walmart Inc.,direct,US9311421039,US:WMT,104169,,,,True
+itc_fd,337-1123:FD,337-1123,2019-10-11,Respondent,Lowe's Companies,direct,US5486611073,US:LOW,60667,,,,True
+itc_id,337-1148:ID,337-1148,2020-05-22,Respondent,"Asustek Computer, Inc.",direct,US04648R6053,US:ASUUY,,,,,True
+itc_id,337-1148:ID,337-1148,2020-05-22,Respondent,Intel Corporation,direct,US4581401001,US:INTC,50863,,,,True
+itc_id,337-1148:ID,337-1148,2020-05-22,Respondent,Lenovo Group Limited,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-1148:ID,337-1148,2020-05-22,Respondent,"Lenovo (United States), Inc",direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-1148:ID,337-1148,2020-05-22,Respondent,"Micro-Star International Co., Ltd.",direct,TW0002377009,TW:2377,,,,,True
+itc_id,337-1148:ID,337-1148,2020-05-22,Respondent,"Acer, Inc.",direct,US:ACEYY,US:ACEYY,,,,,True
+itc_fd,337-1148:FD,337-1148,2020-09-23,Respondent,"Asustek Computer, Inc.",direct,US04648R6053,US:ASUUY,,,,,True
+itc_fd,337-1148:FD,337-1148,2020-09-23,Respondent,Intel Corporation,direct,US4581401001,US:INTC,50863,,,,True
+itc_fd,337-1148:FD,337-1148,2020-09-23,Respondent,Lenovo Group Limited,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-1148:FD,337-1148,2020-09-23,Respondent,"Lenovo (United States), Inc",direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-1148:FD,337-1148,2020-09-23,Respondent,"Micro-Star International Co., Ltd.",direct,TW0002377009,TW:2377,,,,,True
+itc_fd,337-1148:FD,337-1148,2020-09-23,Respondent,"Acer, Inc.",direct,US:ACEYY,US:ACEYY,,,,,True
+itc_id,337-1140:ID,337-1140,2020-01-28,Complainant,Ingevity Corp.,direct,US45688C1071,US:NGVT,1653477,,,,True
+itc_fd,337-1140:FD,337-1140,2020-04-06,Complainant,Ingevity Corp.,direct,US45688C1071,US:NGVT,1653477,,,,True
+itc_id,337-1138:ID,337-1138,2020-02-18,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_id,337-1138:ID,337-1138,2020-02-18,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-1138:ID,337-1138,2020-02-18,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_id,337-1138:ID,337-1138,2020-02-18,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-1138:FD,337-1138,2020-06-01,Respondent,HTC Corporation,direct,US:HTCKF,US:HTCKF,,,,,True
+itc_fd,337-1138:FD,337-1138,2020-06-01,Respondent,ZTE Corporation,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_fd,337-1138:FD,337-1138,2020-06-01,Respondent,ZTE (USA) Inc.,direct,CNE000000TK5,SHE:000063,,,,,True
+itc_fd,337-1138:FD,337-1138,2020-06-01,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-1157:FD,337-1157,2020-03-05,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
+itc_fd,337-1160:FD,337-1160,2020-08-18,Complainant,Hyundai Motor Company,direct,KR7005380001,KO:005380;US:HYMLF,,,,,True
+itc_id,337-1151:ID,337-1151,2020-04-10,Respondent,"JinkoSolar Holding Co., Ltd. ",direct,US47759T1007,US:JKS,1481513,,,,True
+itc_id,337-1151:ID,337-1151,2020-04-10,Respondent,JinkoSolar (U.S.) Inc. ,direct,US47759T1007,US:JKS,1481513,,,,True
+itc_id,337-1151:ID,337-1151,2020-04-10,Complainant,Hanwha Solutions Corporation,direct,KR7009830001,KO:009830,,,,,True
+itc_fd,337-1151:FD,337-1151,2020-06-03,Respondent,"JinkoSolar Holding Co., Ltd. ",direct,US47759T1007,US:JKS,1481513,,,,True
+itc_fd,337-1151:FD,337-1151,2020-06-03,Respondent,JinkoSolar (U.S.) Inc. ,direct,US47759T1007,US:JKS,1481513,,,,True
+itc_fd,337-1151:FD,337-1151,2020-06-03,Complainant,Hanwha Solutions Corporation,direct,KR7009830001,KO:009830,,,,,True
+itc_fd,337-1159:FD,337-1159,2021-02-10,Complainant,"LG Chem, Ltd.",direct,KR7051911006,KO:051915,,,,,True
+itc_fd,337-1159:FD,337-1159,2021-02-10,Respondent,"SK Innovation Co., Ltd.",direct,KR7096770003,KO:096770,,,,,True
+itc_id,337-1155:ID,337-1155,2020-05-15,Complainant,"Mohawk Industries, Inc. ",direct,US6081901042,US:MHK,851968,,,,True
+itc_fd,337-1155:FD,337-1155,2020-09-16,Complainant,"Mohawk Industries, Inc. ",direct,US6081901042,US:MHK,851968,,,,True
+itc_id,337-1174:ID,337-1174,2020-07-23,Complainant,"Brother Industries (U.S.A.), Inc.",direct,US:BRTHF,US:BRTHF,,,,,True
+itc_id,337-1174:ID,337-1174,2020-07-23,Complainant,"Brother Industries, Ltd.",direct,US:BRTHF,US:BRTHF,,,,,True
+itc_fd,337-1174:FD,337-1174,2020-11-23,Complainant,"Brother Industries (U.S.A.), Inc.",direct,US:BRTHF,US:BRTHF,,,,,True
+itc_fd,337-1174:FD,337-1174,2020-11-23,Complainant,"Brother Industries, Ltd.",direct,US:BRTHF,US:BRTHF,,,,,True
+itc_id,337-1181:ID,337-1181,2021-03-31,Complainant,"LG Chem, Ltd.",direct,KR7051911006,KO:051915,,,,,True
+itc_id,337-1181:ID,337-1181,2021-03-31,Complainant,"Toray Industries, Inc.",direct,US:TRYIF,US:TRYIF,,,,,True
+itc_id,337-1181:ID,337-1181,2021-03-31,Respondent,"SK Innovation Co., Ltd.",direct,KR7096770003,KO:096770,,,,,True
+itc_id,337-1168:ID,337-1168,2020-06-26,Complainant,Lighting Science Group Corporation,direct,US53224G7079,US:LSCG,,,,,True
+itc_id,337-1168:ID,337-1168,2020-06-26,Respondent,"Acuity Brands, Inc.",direct,US00508Y1029,LSE:0H90;US:AYI,,,,,True
+itc_id,337-1168:ID,337-1168,2020-06-26,Respondent,"Cree, Inc.",direct,US9778521024,US:CREE;US:WOLF_old2,,,,,True
+itc_id,337-1168:ID,337-1168,2020-06-26,Respondent,General Electric Co.,direct,US3696043013,US:GE,40545,,,,True
+itc_id,337-1168:ID,337-1168,2020-06-26,Respondent,OSRAM Licht AG,direct,US:OSAGF,US:OSAGF,,,,,True
+itc_id,337-1168:ID,337-1168,2020-06-26,Respondent,Signify N.V. f/k/a Philips Lighting N.V.,direct,US82670P1012,US:PHPPY,,,,,True
+itc_fd,337-1168:FD,337-1168,2020-10-01,Complainant,Lighting Science Group Corporation,direct,US53224G7079,US:LSCG,,,,,True
+itc_fd,337-1168:FD,337-1168,2020-10-01,Respondent,"Acuity Brands, Inc.",direct,US00508Y1029,LSE:0H90;US:AYI,,,,,True
+itc_fd,337-1168:FD,337-1168,2020-10-01,Respondent,"Cree, Inc.",direct,US9778521024,US:CREE;US:WOLF_old2,,,,,True
+itc_fd,337-1168:FD,337-1168,2020-10-01,Respondent,General Electric Co.,direct,US3696043013,US:GE,40545,,,,True
+itc_fd,337-1168:FD,337-1168,2020-10-01,Respondent,OSRAM Licht AG,direct,US:OSAGF,US:OSAGF,,,,,True
+itc_fd,337-1168:FD,337-1168,2020-10-01,Respondent,Signify N.V. f/k/a Philips Lighting N.V.,direct,US82670P1012,US:PHPPY,,,,,True
+itc_id,337-1166:ID,337-1166,2020-07-09,Complainant,Illinois Tool Works Inc.,direct,US4523081093,US:ITW,49826,,,,True
+itc_fd,337-1166:FD,337-1166,2021-10-14,Complainant,Illinois Tool Works Inc.,direct,US4523081093,US:ITW,49826,,,,True
+itc_id,337-1191:ID,337-1191,2021-08-13,Complainant,"Sonos, Inc.",direct,US83570H1086,US:SONO,1314727,,,,True
+itc_id,337-1191:ID,337-1191,2021-08-13,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+itc_fd,337-1191:FD,337-1191,2022-01-06,Complainant,"Sonos, Inc.",direct,US83570H1086,US:SONO,1314727,,,,True
+itc_fd,337-1191:FD,337-1191,2022-01-06,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+itc_id,337-1185:ID,337-1185,2021-04-20,Respondent,"Alarm.com Holdings, Inc. ",direct,US0116421050,US:ALRM,1459200,,,,True
+itc_id,337-1185:ID,337-1185,2021-04-20,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+itc_id,337-1185:ID,337-1185,2021-04-20,Respondent,Alarm.com Incorporated,direct,US0116421050,US:ALRM,1459200,,,,True
+itc_fd,337-1185:FD,337-1185,2021-07-20,Respondent,"Alarm.com Holdings, Inc. ",direct,US0116421050,US:ALRM,1459200,,,,True
+itc_fd,337-1185:FD,337-1185,2021-07-20,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+itc_fd,337-1185:FD,337-1185,2021-07-20,Respondent,Alarm.com Incorporated,direct,US0116421050,US:ALRM,1459200,,,,True
+itc_id,337-1186:ID,337-1186,2021-06-01,Complainant,Knowles Corporation,direct,US49926D1090,US:KN,1587523,,,,True
+itc_id,337-1186:ID,337-1186,2021-06-01,Complainant,"Knowles Electronics (Suzhou) Co., Ltd. ",B2,US49926D1090,US:KN,1587523,,,,False
+itc_fd,337-1186:FD,337-1186,2021-10-04,Complainant,Knowles Corporation,direct,US49926D1090,US:KN,1587523,,,,True
+itc_fd,337-1186:FD,337-1186,2021-10-04,Complainant,"Knowles Electronics (Suzhou) Co., Ltd. ",B2,US49926D1090,US:KN,1587523,,,,False
+itc_id,337-1197:ID,337-1197,2021-07-02,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_fd,337-1197:FD,337-1197,2021-09-03,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_id,337-1204:ID,337-1204,2021-07-08,Complainant,"CMC Materials, Inc.",direct,US12571T1007,US:CCMP,,,,,True
+itc_id,337-1204:ID,337-1204,2021-07-08,Respondent,"DuPont De Nemours, Inc.",direct,US26614N2018,US:DD,1666700,,,,True
+itc_fd,337-1204:FD,337-1204,2021-12-16,Complainant,"CMC Materials, Inc.",direct,US12571T1007,US:CCMP,,,,,True
+itc_fd,337-1204:FD,337-1204,2021-12-16,Respondent,"DuPont De Nemours, Inc.",direct,US26614N2018,US:DD,1666700,,,,True
+itc_id,337-1224:ID,337-1224,2021-10-22,Complainant,Koninklijke Philips N.V.,direct,US:RYLPF,US:RYLPF,313216,,,,True
+itc_id,337-1224:ID,337-1224,2021-10-22,Respondent,Dell Technologies Inc.,direct,US24703L2025,US:DELL,1571996,,,,True
+itc_id,337-1224:ID,337-1224,2021-10-22,Respondent,"Lenovo (United States), Inc.",direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-1224:ID,337-1224,2021-10-22,Respondent,Lenovo Group Ltd.,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-1224:ID,337-1224,2021-10-22,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_id,337-1224:ID,337-1224,2021-10-22,Respondent,Intel Corporation,direct,US4581401001,US:INTC,50863,,,,True
+itc_id,337-1224:ID,337-1224,2021-10-22,Respondent,"HP, Inc.",direct,US40434L1052,US:HPQ,47217,,,,True
+itc_id,337-1224:ID,337-1224,2021-10-22,Respondent,TCL Electronics Holdings Ltd. (f/k/a TCL Multimedia Technology Holdings Ltd.),direct,US:TCLHF,US:TCLHF,2073804,,,,True
+itc_fd,337-1224:FD,337-1224,2022-03-23,Complainant,Koninklijke Philips N.V.,direct,US:RYLPF,US:RYLPF,313216,,,,True
+itc_fd,337-1224:FD,337-1224,2022-03-23,Respondent,Dell Technologies Inc.,direct,US24703L2025,US:DELL,1571996,,,,True
+itc_fd,337-1224:FD,337-1224,2022-03-23,Respondent,"Lenovo (United States), Inc.",direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-1224:FD,337-1224,2022-03-23,Respondent,Lenovo Group Ltd.,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-1224:FD,337-1224,2022-03-23,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_fd,337-1224:FD,337-1224,2022-03-23,Respondent,Intel Corporation,direct,US4581401001,US:INTC,50863,,,,True
+itc_fd,337-1224:FD,337-1224,2022-03-23,Respondent,"HP, Inc.",direct,US40434L1052,US:HPQ,47217,,,,True
+itc_fd,337-1224:FD,337-1224,2022-03-23,Respondent,TCL Electronics Holdings Ltd. (f/k/a TCL Multimedia Technology Holdings Ltd.),direct,US:TCLHF,US:TCLHF,2073804,,,,True
+itc_id,337-1221:ID,337-1221,2021-10-07,Respondent,"Stanley Black & Decker, INC.",direct,US8545021011,US:SWK,93556,,,,True
+itc_fd,337-1221:FD,337-1221,2022-02-15,Respondent,"Stanley Black & Decker, INC.",direct,US8545021011,US:SWK,93556,,,,True
+itc_id,337-1220:ID,337-1220,2021-11-19,Respondent,General Electric Company,direct,US3696043013,US:GE,40545,,,,True
+itc_id,337-1220:ID,337-1220,2021-11-19,Respondent,"The Home Depot, Inc.",direct,US4370761029,US:HD,354950,,,,True
+itc_fd,337-1220:FD,337-1220,2022-02-16,Respondent,General Electric Company,direct,US3696043013,US:GE,40545,,,,True
+itc_fd,337-1220:FD,337-1220,2022-02-16,Respondent,"The Home Depot, Inc.",direct,US4370761029,US:HD,354950,,,,True
+itc_id,337-1216:ID,337-1216,2021-09-03,Complainant,Helen of Troy Limited,direct,BMG4388N1065,US:HELE,916789,,,,True
+itc_fd,337-1216:FD,337-1216,2022-01-05,Complainant,Helen of Troy Limited,direct,BMG4388N1065,US:HELE,916789,,,,True
+itc_id,337-1218:ID,337-1218,2021-09-10,Respondent,Siemens Gamesa Renewable Energy Inc.,direct,ES0143416115,LSE:0H4N,,,,,True
+itc_id,337-1218:ID,337-1218,2021-09-10,Complainant,General Electric Company,direct,US3696043013,US:GE,40545,,,,True
+itc_fd,337-1218:FD,337-1218,2022-01-18,Respondent,Siemens Gamesa Renewable Energy Inc.,direct,ES0143416115,LSE:0H4N,,,,,True
+itc_fd,337-1218:FD,337-1218,2022-01-18,Complainant,General Electric Company,direct,US3696043013,US:GE,40545,,,,True
+itc_id,337-1228:ID,337-1228,2021-12-13,Respondent,Ocado Group Plc,direct,US:OCDDY,US:OCDDY,,,,,True
+itc_fd,337-1228:FD,337-1228,2022-03-10,Respondent,Ocado Group Plc,direct,US:OCDDY,US:OCDDY,,,,,True
+itc_id,337-1226:ID,337-1226,2021-10-28,Respondent,"CVS Pharmacy, Inc.",B2,US1266501006,US:CVS,64803,,,,False
+itc_id,337-1226:ID,337-1226,2021-10-28,Respondent,"Walmart, Inc.",direct,US9311421039,US:WMT,104169,,,,True
+itc_fd,337-1226:FD,337-1226,2022-10-06,Respondent,"CVS Pharmacy, Inc.",B2,US1266501006,US:CVS,64803,,,,False
+itc_fd,337-1226:FD,337-1226,2022-10-06,Respondent,"Walmart, Inc.",direct,US9311421039,US:WMT,104169,,,,True
+itc_id,337-1252:ID,337-1252,2022-10-07,Complainant,iRobot Corporation,direct,US4627261005,US:IRBT;US:IRBTQ,,,,,True
+itc_fd,337-1252:FD,337-1252,2023-03-21,Complainant,iRobot Corporation,direct,US4627261005,US:IRBT;US:IRBTQ,,,,,True
+itc_id,337-1242:ID,337-1242,2021-09-15,Respondent,"Vivint Smart Home, Inc.",direct,US9285421098,US:VVNT,,,,,True
+itc_id,337-1242:ID,337-1242,2021-09-15,Respondent,Arlo Technologies Inc.,direct,US04206A1016,US:ARLO,1736946,,,,True
+itc_fd,337-1242:FD,337-1242,2021-11-10,Respondent,"Vivint Smart Home, Inc.",direct,US9285421098,US:VVNT,,,,,True
+itc_fd,337-1242:FD,337-1242,2021-11-10,Respondent,Arlo Technologies Inc.,direct,US04206A1016,US:ARLO,1736946,,,,True
+itc_id,337-1241:ID,337-1241,2022-03-11,Complainant,Amphenol Corp.,direct,US0320951017,US:APH,820313,,,,True
+itc_id,337-1241:ID,337-1241,2022-03-11,Respondent,Luxshare Precision Limited (HK),B2,US00152K2006,US:AKA,1865107,,,,False
+itc_id,337-1241:ID,337-1241,2022-03-11,Respondent,"Luxshare Precision Industry Co., Ltd.",direct,CNE100000TP3,SHE:002475,,,,,True
+itc_fd,337-1241:FD,337-1241,2022-09-08,Complainant,Amphenol Corp.,direct,US0320951017,US:APH,820313,,,,True
+itc_fd,337-1241:FD,337-1241,2022-09-08,Respondent,Luxshare Precision Limited (HK),B2,US00152K2006,US:AKA,1865107,,,,False
+itc_fd,337-1241:FD,337-1241,2022-09-08,Respondent,"Luxshare Precision Industry Co., Ltd.",direct,CNE100000TP3,SHE:002475,,,,,True
+itc_id,337-1240:ID,337-1240,2022-04-01,Complainant,Koninklijke Philips N.V.,direct,US:RYLPF,US:RYLPF,313216,,,,True
+itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,"Thales USA, Inc.",B2,FR0000121329,LSE:0IW5;PA:HO,,,,,False
+itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,CalAmp Corp.,direct,US1281261099,US:CAMP_old,,,,,True
+itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,"Quectel Wireless Solutions Co., Ltd.",direct,CNE100003N01,SHG:603236,,,,,True
+itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,Telit Communications PLC,direct,US:TTCNF,US:TTCNF,,,,,True
+itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,"Telit Wireless Solutions, Inc.",B2,US:TTCNF,US:TTCNF,,,,,False
+itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,Thales S.A.,direct,US:THLEF,US:THLEF,,,,,True
+itc_fd,337-1240:FD,337-1240,2022-07-06,Complainant,Koninklijke Philips N.V.,direct,US:RYLPF,US:RYLPF,313216,,,,True
+itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,"Thales USA, Inc.",B2,FR0000121329,LSE:0IW5;PA:HO,,,,,False
+itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,CalAmp Corp.,direct,US1281261099,US:CAMP_old,,,,,True
+itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,"Quectel Wireless Solutions Co., Ltd.",direct,CNE100003N01,SHG:603236,,,,,True
+itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,Telit Communications PLC,direct,US:TTCNF,US:TTCNF,,,,,True
+itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,"Telit Wireless Solutions, Inc.",B2,US:TTCNF,US:TTCNF,,,,,False
+itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,Thales S.A.,direct,US:THLEF,US:THLEF,,,,,True
+itc_id,337-1223:ID,337-1223,2021-10-22,Respondent,Canadian Solar Inc.,direct,CA1366351098,US:CSIQ,1375877,,,,True
+itc_id,337-1223:ID,337-1223,2021-10-22,Respondent,Canadian Solar (USA) Inc.,direct,CA1366351098,US:CSIQ,1375877,,,,True
+itc_id,337-1260:ID,337-1260,2022-02-11,Complainant,"Canon, Inc.",direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+itc_fd,337-1260:FD,337-1260,2022-07-20,Complainant,"Canon, Inc.",direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+itc_id,337-1258:ID,337-1258,2022-04-04,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+itc_fd,337-1258:FD,337-1258,2022-06-22,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+itc_id,337-1256:ID,337-1256,2022-04-29,Respondent,"Best Buy Co., Inc.",direct,US0865161014,US:BBY,764478,,,,True
+itc_id,337-1256:ID,337-1256,2022-04-29,Respondent,"O’Reilly Automotive, Inc.",direct,US67103H1077,US:ORLY,898173,,,,True
+itc_fd,337-1256:FD,337-1256,2022-08-29,Respondent,"O’Reilly Automotive, Inc.",direct,US67103H1077,US:ORLY,898173,,,,True
+itc_id,337-1259:ID,337-1259,2022-03-15,Complainant,Canon Inc.,direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+itc_id,337-1259:ID,337-1259,2022-03-15,Respondent,"Easy Group, LLC",direct,KR7035810001,KQ:035810,,,,,True
+itc_id,337-1259:ID,337-1259,2022-03-15,Respondent,Ninestar Corporation,direct,CNE1000007W9,SHE:002180,,,,,True
+itc_fd,337-1259:FD,337-1259,2022-08-01,Complainant,Canon Inc.,direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+itc_fd,337-1259:FD,337-1259,2022-08-01,Respondent,"Easy Group, LLC",direct,KR7035810001,KQ:035810,,,,,True
+itc_fd,337-1259:FD,337-1259,2022-08-01,Respondent,Ninestar Corporation,direct,CNE1000007W9,SHE:002180,,,,,True
+itc_id,337-1263:ID,337-1263,2022-06-28,Complainant,"Roku, Inc.",direct,US77543R1023,US:ROKU,1428439,,,,True
+itc_id,337-1263:ID,337-1263,2022-06-28,Respondent,"Altice USA, Inc.",direct,US02156K1034,US:OPTU;US:ATUS,,,,,True
+itc_id,337-1263:ID,337-1263,2022-06-28,Respondent,"Charter Communications Holdings, LLC",direct,US16119P1084,US:CHTR,1091667,,,,True
+itc_id,337-1263:ID,337-1263,2022-06-28,Respondent,"Charter Communications, Inc.",direct,US16119P1084,US:CHTR,1091667,,,,True
+itc_id,337-1263:ID,337-1263,2022-06-28,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-1263:ID,337-1263,2022-06-28,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-1263:ID,337-1263,2022-06-28,Respondent,Universal Electronics BV,direct,US9134831034,US:UEIC,101984,,,,True
+itc_id,337-1263:ID,337-1263,2022-06-28,Respondent,"Universal Electronics, Inc.",direct,US9134831034,US:UEIC,101984,,,,True
+itc_id,337-1263:ID,337-1263,2022-06-28,Respondent,"Wideopenwest, Inc.",direct,US96758W1018,US:WOW,,,,,True
+itc_fd,337-1263:FD,337-1263,2022-10-28,Complainant,"Roku, Inc.",direct,US77543R1023,US:ROKU,1428439,,,,True
+itc_fd,337-1263:FD,337-1263,2022-10-28,Respondent,"Altice USA, Inc.",direct,US02156K1034,US:OPTU;US:ATUS,,,,,True
+itc_fd,337-1263:FD,337-1263,2022-10-28,Respondent,"Charter Communications Holdings, LLC",direct,US16119P1084,US:CHTR,1091667,,,,True
+itc_fd,337-1263:FD,337-1263,2022-10-28,Respondent,"Charter Communications, Inc.",direct,US16119P1084,US:CHTR,1091667,,,,True
+itc_fd,337-1263:FD,337-1263,2022-10-28,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_fd,337-1263:FD,337-1263,2022-10-28,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-1263:FD,337-1263,2022-10-28,Respondent,Universal Electronics BV,direct,US9134831034,US:UEIC,101984,,,,True
+itc_fd,337-1263:FD,337-1263,2022-10-28,Respondent,"Universal Electronics, Inc.",direct,US9134831034,US:UEIC,101984,,,,True
+itc_fd,337-1263:FD,337-1263,2022-10-28,Respondent,"Wideopenwest, Inc.",direct,US96758W1018,US:WOW,,,,,True
+itc_id,337-562:ID,337-562,2012-11-28,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
+itc_fd,337-562:FD,337-562,2013-01-04,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Complainant,"Spansion, Inc.",direct,US84649R2004,US:CODE,,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Complainant,Spansion LLC,direct,US84649R2004,US:CODE,,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Respondent,"Hon Hai Precision Industry Co., Ltd.",direct,US:HNHPD,US:HNHPD,,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Respondent,"Asustek Computer, Inc.",direct,US04648R6053,US:ASUUY,,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Respondent,"Lenovo (United States), Inc",direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Respondent,Transcend Information Inc. (Shanghai Factory),direct,TW0002451002,TW:2451,,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Respondent,Transcend Information Inc. (US),direct,TW0002451002,TW:2451,,,,,True
+itc_id,337-664:ID,337-664,2010-10-22,Respondent,"Transcend Information, Inc.",direct,TW0002451002,TW:2451,,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Complainant,"Spansion, Inc.",direct,US84649R2004,US:CODE,,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Complainant,Spansion LLC,direct,US84649R2004,US:CODE,,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Respondent,"Hon Hai Precision Industry Co., Ltd.",direct,US:HNHPD,US:HNHPD,,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Respondent,"Asustek Computer, Inc.",direct,US04648R6053,US:ASUUY,,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Respondent,"Lenovo (United States), Inc",direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Respondent,Transcend Information Inc. (Shanghai Factory),direct,TW0002451002,TW:2451,,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Respondent,Transcend Information Inc. (US),direct,TW0002451002,TW:2451,,,,,True
+itc_fd,337-664:FD,337-664,2010-12-22,Respondent,"Transcend Information, Inc.",direct,TW0002451002,TW:2451,,,,,True
+itc_id,337-670:ID,337-670,2010-02-23,Respondent,"CompX International, Inc.",direct,US20563P1012,US:CIX,1049606,,,,True
+itc_fd,337-670:FD,337-670,2010-07-09,Respondent,"CompX International, Inc.",direct,US20563P1012,US:CIX,1049606,,,,True
+itc_id,337-685:ID,337-685,2011-02-28,Complainant,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-685:ID,337-685,2011-02-28,Respondent,"Spansion, Inc.",direct,US84649R2004,US:CODE,,,,,True
+itc_id,337-685:ID,337-685,2011-02-28,Respondent,Spansion LLC,direct,US84649R2004,US:CODE,,,,,True
+itc_id,337-685:ID,337-685,2011-02-28,Respondent,D-Link Corporation,direct,TW0002332004,TW:2332,,,,,True
+itc_id,337-669:ID,337-669,2010-03-12,Respondent,Emcore Corporation,direct,US2908462037,US:EMKR,,,,,True
+itc_fd,337-669:FD,337-669,2010-07-12,Respondent,Emcore Corporation,direct,US2908462037,US:EMKR,,,,,True
+itc_id,337-680:ID,337-680,2010-07-16,Complainant,Cognex Corporation,direct,US1924221039,US:CGNX,851205,,,,True
+itc_id,337-680:ID,337-680,2010-07-16,Respondent,Omron Corporation,direct,US:OMRNF,US:OMRNF,,,,,True
+itc_fd,337-680:FD,337-680,2010-11-15,Complainant,Cognex Corporation,direct,US1924221039,US:CGNX,851205,,,,True
+itc_fd,337-680:FD,337-680,2010-11-15,Respondent,Omron Corporation,direct,US:OMRNF,US:OMRNF,,,,,True
+itc_id,337-695:ID,337-695,2010-11-22,Respondent,Analog Devices Inc.,direct,US0326541051,US:ADI,6281,,,,True
+itc_fd,337-695:FD,337-695,2011-01-21,Respondent,Analog Devices Inc.,direct,US0326541051,US:ADI,6281,,,,True
+itc_id,337-690:ID,337-690,2010-09-23,Complainant,"Ricoh Company, Ltd.",direct,US:RICOF,US:RICOF,,,,,True
+itc_fd,337-690:FD,337-690,2011-01-25,Complainant,"Ricoh Company, Ltd.",direct,US:RICOF,US:RICOF,,,,,True
+itc_id,337-686:ID,337-686,2010-07-29,Complainant,The Lincoln Electric Company,direct,US5339001068,US:LECO,59527,,,,True
+itc_fd,337-686:FD,337-686,2010-09-24,Complainant,The Lincoln Electric Company,direct,US5339001068,US:LECO,59527,,,,True
+itc_id,337-694:ID,337-694,2010-12-16,Complainant,Pioneer Corporation,direct,US:PNCOF,US:PNCOF,,,,,True
+itc_id,337-694:ID,337-694,2010-12-16,Respondent,Garmin Corporation,direct,CH0114405324,US:GRMN,1121788,,,,True
+itc_fd,337-694:FD,337-694,2011-06-24,Complainant,Pioneer Corporation,direct,US:PNCOF,US:PNCOF,,,,,True
+itc_fd,337-694:FD,337-694,2011-06-24,Respondent,Garmin Corporation,direct,CH0114405324,US:GRMN,1121788,,,,True
+itc_id,337-701:ID,337-701,2011-03-25,Complainant,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-701:ID,337-701,2011-03-25,Complainant,Nokia Inc.,direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-701:ID,337-701,2011-03-25,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-687:ID,337-687,2010-09-17,Complainant,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-687:ID,337-687,2010-09-17,Respondent,"AmTran Technology Co., Ltd.",direct,TW0002489002,TW:2489,,,,,True
+itc_id,337-700:ID,337-700,2010-12-23,Complainant,Analog Devices Inc.,direct,US0326541051,US:ADI,6281,,,,True
+itc_fd,337-700:FD,337-700,2011-05-10,Complainant,Analog Devices Inc.,direct,US0326541051,US:ADI,6281,,,,True
+itc_id,337-692:ID,337-692,2010-12-22,Complainant,"Murata Manufacturing Co., Ltd.",direct,US:MRAAF,US:MRAAF,1450468,,,,True
+itc_id,337-692:ID,337-692,2010-12-22,Respondent,"Samsung Electro-Mechanics Co., Ltd.",direct,KR7009150004,KO:009150,,,,,True
+itc_fd,337-692:FD,337-692,2011-04-22,Complainant,"Murata Manufacturing Co., Ltd.",direct,US:MRAAF,US:MRAAF,1450468,,,,True
+itc_fd,337-692:FD,337-692,2011-04-22,Respondent,"Samsung Electro-Mechanics Co., Ltd.",direct,KR7009150004,KO:009150,,,,,True
+itc_id,337-710:ID,337-710,2011-07-15,Complainant,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-710:FD,337-710,2011-12-19,Complainant,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-703:ID,337-703,2011-01-24,Complainant,Eastman Kodak Company,direct,US:EK,US:EK,,,,,True
+itc_id,337-703:ID,337-703,2011-01-24,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-703:FD,337-703,2012-07-19,Complainant,Eastman Kodak Company,direct,US:EKDKQ,US:EKDKQ,,,,,True
+itc_fd,337-703:FD,337-703,2012-07-19,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-709:ID,337-709,2011-04-04,Respondent,"Funai Electric Co., Ltd.",direct,US:FUAIF,US:FUAIF,,,,,True
+itc_fd,337-709:FD,337-709,2011-06-06,Complainant,"Freescale Semiconductor, Inc.",direct,US:FSL,US:FSL,,,,,True
+itc_fd,337-709:FD,337-709,2011-06-06,Respondent,"Funai Electric Co., Ltd.",direct,US:FUAIF,US:FUAIF,,,,,True
+itc_id,337-714:ID,337-714,2011-04-29,Complainant,Elan Microelectronics Corporation,direct,TW0002458007,TW:2458,,,,,True
+itc_id,337-714:ID,337-714,2011-04-29,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-714:FD,337-714,2011-06-30,Complainant,Elan Microelectronics Corporation,direct,TW0002458007,TW:2458,,,,,True
+itc_fd,337-714:FD,337-714,2011-06-30,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-724:ID,337-724,2011-07-01,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-724:FD,337-724,2011-11-21,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-717:ID,337-717,2011-05-12,Complainant,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-717:ID,337-717,2011-05-12,Respondent,Eastman Kodak Company,direct,US:EK,US:EK,,,,,True
+itc_fd,337-717:FD,337-717,2011-07-15,Complainant,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-717:FD,337-717,2011-07-15,Respondent,Eastman Kodak Company,direct,US:EK,US:EK,,,,,True
+itc_id,337-740:ID,337-740,2011-06-01,Complainant,"Lexmark International, Inc.",direct,US:LXK,US:LXK,,,,,True
+itc_fd,337-740:FD,337-740,2011-09-27,Complainant,"Lexmark International, Inc.",direct,US:LXK,US:LXK,,,,,True
+itc_id,337-741:ID,337-741,2012-01-12,Respondent,"Qisda (Suzhou) Co., Ltd.",direct,TW0002352002,TW:2352,,,,,True
+itc_id,337-741:ID,337-741,2012-01-12,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_id,337-741:ID,337-741,2012-01-12,Respondent,Innolux Corporation,direct,TW0003481008,TW:3481,,,,,True
+itc_id,337-741:ID,337-741,2012-01-12,Respondent,Qisda Corporation,direct,TW0002352002,TW:2352,,,,,True
+itc_fd,337-741:FD,337-741,2012-06-14,Respondent,"Qisda (Suzhou) Co., Ltd.",direct,TW0002352002,TW:2352,,,,,True
+itc_fd,337-741:FD,337-741,2012-06-14,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_fd,337-741:FD,337-741,2012-06-14,Respondent,Innolux Corporation,direct,TW0003481008,TW:3481,,,,,True
+itc_fd,337-741:FD,337-741,2012-06-14,Respondent,Qisda Corporation,direct,TW0002352002,TW:2352,,,,,True
+itc_id,337-749:ID,337-749,2012-01-12,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_id,337-749:ID,337-749,2012-01-12,Respondent,"Qisda (Suzhou) Co., Ltd.",direct,TW0002352002,TW:2352,,,,,True
+itc_id,337-749:ID,337-749,2012-01-12,Respondent,AU Optronics Corporation,direct,US0022551073,US:AUOTY;US:AUO,,,,,True
+itc_id,337-749:ID,337-749,2012-01-12,Respondent,Qisda Corporation,direct,TW0002352002,TW:2352,,,,,True
+itc_id,337-749:ID,337-749,2012-01-12,Respondent,Innolux Corporation,direct,TW0003481008,TW:3481,,,,,True
+itc_fd,337-749:FD,337-749,2012-06-14,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
+itc_fd,337-749:FD,337-749,2012-06-14,Respondent,"Qisda (Suzhou) Co., Ltd.",direct,TW0002352002,TW:2352,,,,,True
+itc_fd,337-749:FD,337-749,2012-06-14,Respondent,AU Optronics Corporation,direct,US0022551073,US:AUOTY;US:AUO,,,,,True
+itc_fd,337-749:FD,337-749,2012-06-14,Respondent,Qisda Corporation,direct,TW0002352002,TW:2352,,,,,True
+itc_fd,337-749:FD,337-749,2012-06-14,Respondent,Innolux Corporation,direct,TW0003481008,TW:3481,,,,,True
+itc_id,337-1449:ID,337-1449,2026-06-26,Complainant,Stryker Corporation ,direct,US8636671013,US:SYK,310764,,,,True
+itc_id,337-1433:ID,337-1433,2026-07-23,Complainant,Corning Incorporated,direct,US2193501051,US:GLW,24741,,,,True
+itc_id,337-1433:ID,337-1433,2026-07-23,Respondent,"Caihong Display Devices Co., Ltd., d/b/a Irico Display Devices Co., Ltd.",direct,CNE000000KG2,SHG:600707,,,,,True
+itc_id,337-756:ID,337-756,2012-02-01,Complainant,"Schweitzer-Mauduit International, Inc., ",direct,US:SWM,US:SWM,,,,,True
+itc_fd,337-756:FD,337-756,2012-06-05,Complainant,"Schweitzer-Mauduit International, Inc., ",direct,US:SWM,US:SWM,,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Complainant,Rambus Inc.,direct,US7509171069,US:RMBS,917273,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,LSI Corporation,direct,US:LSI1,US:LSI1,,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,MediaTek Inc.,direct,TW0002454006,TW:2454;US:MDTKF,,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,NVIDIA Corporation,direct,US67066G1040,US:NVDA,1045810,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,STMicroelectronics Inc.,direct,NL0000226223,LSE:0INB,,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,STMicroelectronics N.V.,direct,US8610121027,US:STM,932787,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,"Asustek Computer, Inc.",direct,US04648R6053,US:ASUUY,,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,Biostar Microtech International Corp.,direct,TW0002399003,TW:2399,,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,"Cisco Systems, Inc.",direct,US17275R1023,US:CSCO,858877,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,"Micro-Star International Co., Ltd.",direct,TW0002377009,TW:2377,,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,"Pine Technology Holdings, Ltd.",direct,BMG709641044,HK:1079,,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,Seagate Technology LLC,direct,IE00BKVD2N49,LSE:0AD3;US:STX,1137789,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,"Motorola Mobility, Inc.",direct,US:MMI_old,US:MMI_old,,,,,True
+itc_id,337-753:ID,337-753,2012-03-02,Respondent,Elitegroup Computer Systems Co. Ltd.,direct,TW0002331006,TW:2331,,,,,True
+itc_fd,337-753:FD,337-753,2012-07-25,Complainant,Rambus Inc.,direct,US7509171069,US:RMBS,917273,,,,True
+itc_fd,337-753:FD,337-753,2012-07-25,Respondent,LSI Corporation,direct,US:LSI1,US:LSI1,,,,,True
+itc_fd,337-753:FD,337-753,2012-07-25,Respondent,STMicroelectronics Inc.,direct,NL0000226223,LSE:0INB,,,,,True
+itc_fd,337-753:FD,337-753,2012-07-25,Respondent,STMicroelectronics N.V.,direct,US8610121027,US:STM,932787,,,,True
+itc_fd,337-753:FD,337-753,2012-07-25,Respondent,"Asustek Computer, Inc.",direct,US04648R6053,US:ASUUY,,,,,True
+itc_fd,337-753:FD,337-753,2012-07-25,Respondent,"Cisco Systems, Inc.",direct,US17275R1023,US:CSCO,858877,,,,True
+itc_fd,337-753:FD,337-753,2012-07-25,Respondent,Seagate Technology LLC,direct,IE00BKVD2N49,LSE:0AD3;US:STX,1137789,,,,True
+itc_id,337-752:ID,337-752,2012-04-23,Respondent,Microsoft Corporation,direct,US5949181045,US:MSFT,789019,,,,True
+itc_id,337-752:ID,337-752,2012-04-23,Complainant,Motorola Mobility LLC,direct,US:MMI_old,US:MMI_old,,,,,True
+itc_id,337-752:ID,337-752,2012-04-23,Complainant,"Motorola Mobility, Inc.",direct,US:MMI_old,US:MMI_old,,,,,True
+itc_fd,337-752:FD,337-752,2013-05-23,Respondent,Microsoft Corporation,direct,US5949181045,US:MSFT,789019,,,,True
+itc_id,337-786:ID,337-786,2012-07-12,Respondent,MediaTek Inc.,direct,TW0002454006,TW:2454;US:MDTKF,,,,,True
+itc_id,337-786:ID,337-786,2012-07-12,Complainant,"Freescale Semiconductor, Inc.",direct,US:FSL,US:FSL,,,,,True
+itc_fd,337-786:FD,337-786,2012-09-12,Respondent,MediaTek Inc.,direct,TW0002454006,TW:2454;US:MDTKF,,,,,True
+itc_fd,337-786:FD,337-786,2012-09-12,Complainant,"Freescale Semiconductor, Inc.",direct,US:FSL,US:FSL,,,,,True
+itc_id,337-770:ID,337-770,2012-08-31,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_fd,337-770:FD,337-770,2013-09-12,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
+itc_id,337-772:ID,337-772,2012-05-10,Complainant,Kaneka Corporation,direct,JP3215800008,US:KANKF,,,,,True
+itc_id,337-772:ID,337-772,2012-05-10,Respondent,SKC Inc.,direct,KR7011790003,KO:011790,,,,,True
+itc_fd,337-772:FD,337-772,2012-10-05,Complainant,Kaneka Corporation,direct,JP3215800008,US:KANKF,,,,,True
+itc_fd,337-772:FD,337-772,2012-10-05,Respondent,SKC Inc.,direct,KR7011790003,KO:011790,,,,,True
+itc_id,337-781:ID,337-781,2012-12-14,Respondent,Intel Corporation,direct,US4581401001,US:INTC,50863,,,,True
+itc_id,337-781:ID,337-781,2012-12-14,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-781:FD,337-781,2013-02-15,Respondent,Intel Corporation,direct,US4581401001,US:INTC,50863,,,,True
+itc_fd,337-781:FD,337-781,2013-02-15,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-785:ID,337-785,2012-11-16,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-785:ID,337-785,2012-11-16,Respondent,"LG Innotek Co., Ltd.",direct,KR7011070000,KO:011070,,,,,True
+itc_fd,337-613:FD,337-613,2015-08-28,Respondent,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+itc_fd,337-613:FD,337-613,2015-08-28,Respondent,"Nokia, Inc.",direct,US6549022043,US:NOK,924613,,,,True
+itc_id,337-792:ID,337-792,2012-10-25,Complainant,Cypress Semiconductor Corporation,direct,US2328061096,US:CY,,,,,True
+itc_id,337-792:ID,337-792,2012-10-25,Respondent,"GSI Technology, Inc.",direct,US36241U1060,US:GSIT,1126741,,,,True
+itc_id,337-792:ID,337-792,2012-10-25,Respondent,"Cisco Systems, Inc.",direct,US17275R1023,US:CSCO,858877,,,,True
+itc_id,337-792:ID,337-792,2012-10-25,Respondent,"Avnet, Inc.",direct,US0538071038,US:AVT,8858,,,,True
+itc_fd,337-792:FD,337-792,2013-06-07,Complainant,Cypress Semiconductor Corporation,direct,US2328061096,US:CY,,,,,True
+itc_fd,337-792:FD,337-792,2013-06-07,Respondent,"GSI Technology, Inc.",direct,US36241U1060,US:GSIT,1126741,,,,True
+itc_fd,337-792:FD,337-792,2013-06-07,Respondent,"Cisco Systems, Inc.",direct,US17275R1023,US:CSCO,858877,,,,True
+itc_fd,337-792:FD,337-792,2013-06-07,Respondent,"Avnet, Inc.",direct,US0538071038,US:AVT,8858,,,,True
+itc_id,337-794:ID,337-794,2012-09-14,Complainant,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_id,337-794:ID,337-794,2012-09-14,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-794:FD,337-794,2013-06-04,Complainant,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+itc_fd,337-794:FD,337-794,2013-06-04,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-790:ID,337-790,2012-09-27,Respondent,Xiamen Kingdomway Group Company,direct,CNE1000018X4,SHE:002626,,,,,True
+itc_id,337-790:ID,337-790,2012-09-27,Respondent,"Mitsubishi Gas Chemical Company, Inc.",direct,JP3896800004,US:MBGCF,2079706,,,,True
+itc_id,337-790:ID,337-790,2012-09-27,Complainant,Kaneka Corporation,direct,JP3215800008,US:KANKF,,,,,True
+itc_id,337-790:ID,337-790,2012-09-27,Respondent,"Zhejiang Medicine Co., Ltd.",direct,CNE0000010J2,SHG:600216,,,,,True
+itc_fd,337-790:FD,337-790,2012-11-29,Respondent,Xiamen Kingdomway Group Company,direct,CNE1000018X4,SHE:002626,,,,,True
+itc_fd,337-790:FD,337-790,2012-11-29,Respondent,"Mitsubishi Gas Chemical Company, Inc.",direct,JP3896800004,US:MBGCF,2079706,,,,True
+itc_fd,337-790:FD,337-790,2012-11-29,Complainant,Kaneka Corporation,direct,JP3215800008,US:KANKF,,,,,True
+itc_fd,337-790:FD,337-790,2012-11-29,Respondent,"Zhejiang Medicine Co., Ltd.",direct,CNE0000010J2,SHG:600216,,,,,True
+itc_id,337-784:ID,337-784,2012-07-09,Respondent,"LG Electronics, Inc.",direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-784:ID,337-784,2012-07-09,Respondent,"LG Innotek Co., Ltd.",direct,KR7011070000,KO:011070,,,,,True
+itc_id,337-805:ID,337-805,2012-10-22,Respondent,"LG Display Co., Ltd.",direct,US50186V1026,US:LPL,1290109,,,,True
+itc_id,337-805:ID,337-805,2012-10-22,Respondent,LG Electronics Inc.,direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_fd,337-805:FD,337-805,2013-04-29,Respondent,"LG Display Co., Ltd.",direct,US50186V1026,US:LPL,1290109,,,,True
+itc_fd,337-805:FD,337-805,2013-04-29,Respondent,LG Electronics Inc.,direct,US50186Q2021,LSE:LGLD,,,,,True
+itc_id,337-918:ID,337-918,2015-05-12,Complainant,"Canon, Inc.",direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+itc_fd,337-918:FD,337-918,2015-08-31,Complainant,"Canon, Inc.",direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+itc_fd,337-500:FD,337-500,2004-12-22,Complainant,Kimberly-Clark Corporation,direct,US4943681035,US:KMB,55785,,,,True
+itc_id,337-1265:ID,337-1265,2022-09-09,Respondent,"Peloton Interactive, Inc.",direct,US70614W1009,US:PTON,1639825,,,,True
+itc_id,337-1265:ID,337-1265,2022-09-09,Respondent,lululemon athletica inc.,direct,US5500211090,US:LULU,1397187,,,,True
+itc_fd,337-1265:FD,337-1265,2023-03-08,Respondent,"Peloton Interactive, Inc.",direct,US70614W1009,US:PTON,1639825,,,,True
+itc_fd,337-1265:FD,337-1265,2023-03-08,Respondent,lululemon athletica inc.,direct,US5500211090,US:LULU,1397187,,,,True
+itc_id,337-1266:ID,337-1266,2022-06-27,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-1266:FD,337-1266,2022-12-22,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-545:ID,337-545,2006-07-03,Respondent,"Fujian Yongan Forestry (Group) Joint Stock Co., Ltd.",direct,CNE000000CS4,SHE:000663,,,,,True
+itc_fd,337-545:FD,337-545,2009-06-23,Respondent,"Fujian Yongan Forestry (Group) Joint Stock Co., Ltd.",direct,CNE000000CS4,SHE:000663,,,,,True
+itc_fd,337-1067:FD,337-1067,2021-11-03,Respondent,Caterpillar Inc.,direct,US1491231015,US:CAT,18230,,,,True
+itc_id,337-1454:ID,337-1454,2026-08-06,Respondent,ASUStek Computer Inc.,direct,TW0002357001,TW:2357,,,,,True
+itc_id,337-565:ID,337-565,2007-03-30,Complainant,Seiko Epson Corporation,direct,JP3414750004,US:SEKEF,,,,,True
+itc_fd,337-565:FD,337-565,2007-10-19,Complainant,Seiko Epson Corporation,direct,JP3414750004,US:SEKEF,,,,,True
+itc_id,337-567:ID,337-567,2008-04-11,Complainant,"Crocs, Inc.",direct,US2270461096,US:CROX,1334036,,,,True
+itc_fd,337-567:FD,337-567,2008-07-07,Complainant,"Crocs, Inc.",direct,US2270461096,US:CROX,1334036,,,,True
+itc_fd,337-564:FD,337-564,2007-09-24,Complainant,Linear Technology Corporation,direct,US5356781063,US:LLTC,,,,,True
+itc_fd,337-617:FD,337-617,2009-04-10,Complainant,"Funai Electric Co., Ltd.",direct,US:FUAIF,US:FUAIF,,,,,True
+itc_fd,337-617:FD,337-617,2009-04-10,Respondent,"AmTran Technology Co., Ltd.",direct,TW0002489002,TW:2489,,,,,True
+itc_fd,337-617:FD,337-617,2009-04-10,Respondent,"TPV Technology, Ltd.",direct,BMG8984D1074,HK:0903,,,,,True
+itc_id,337-890:ID,337-890,2016-11-20,Complainant,ResMed Corp.,direct,US7611521078,US:RMD,943819,,,,True
+itc_fd,337-890:FD,337-890,2017-01-12,Complainant,ResMed Corp.,direct,US7611521078,US:RMD,943819,,,,True
+itc_id,337-1270:ID,337-1270,2023-01-09,Complainant,"Crocs, Inc.",direct,US2270461096,US:CROX,1334036,,,,True
+itc_fd,337-1270:FD,337-1270,2023-09-14,Complainant,"Crocs, Inc.",direct,US2270461096,US:CROX,1334036,,,,True
+itc_id,337-1431:ID,337-1431,2026-04-30,Respondent,Parker Hannifin Corporation,direct,US7010941042,US:PH,76334,,,,True
+itc_id,337-1431:ID,337-1431,2026-04-30,Respondent,"Zhejiang Unifull Industrial Fibre Co., Ltd.",direct,CNE100000Q19,SHE:002427,,,,,True
+itc_fd,337-1431:FD,337-1431,2026-07-16,Respondent,Parker Hannifin Corporation,direct,US7010941042,US:PH,76334,,,,True
+itc_fd,337-1431:FD,337-1431,2026-07-16,Respondent,"Zhejiang Unifull Industrial Fibre Co., Ltd.",direct,CNE100000Q19,SHE:002427,,,,,True
+itc_id,337-1264:ID,337-1264,2022-01-11,Respondent,"Anhui Jinhe Industrial Co., Ltd.",direct,CNE1000015C4,SHE:002597,,,,,True
+itc_id,337-1264:ID,337-1264,2022-01-11,Complainant,Celanese International Corporation,B2,US1508701034,US:CE,1306830,,,,False
+itc_fd,337-1264:FD,337-1264,2022-04-01,Respondent,"Anhui Jinhe Industrial Co., Ltd.",direct,CNE1000015C4,SHE:002597,,,,,True
+itc_fd,337-1264:FD,337-1264,2022-04-01,Complainant,Celanese International Corporation,B2,US1508701034,US:CE,1306830,,,,False
+itc_id,337-1236:ID,337-1236,2022-03-03,Respondent,"Iljin Diamond Co., Ltd.",direct,KR7081000002,KO:081000,,,,,True
+itc_id,337-1236:ID,337-1236,2022-03-03,Respondent,"Iljin Holdings Co., Ltd.",direct,KR7015860000,KO:015860,,,,,True
+itc_id,337-1236:ID,337-1236,2022-03-03,Respondent,"SF Diamond Co., Ltd.",direct,CNE100001021,SHE:300179,,,,,True
+itc_fd,337-1236:FD,337-1236,2022-10-03,Respondent,"Iljin Diamond Co., Ltd.",direct,KR7081000002,KO:081000,,,,,True
+itc_fd,337-1236:FD,337-1236,2022-10-03,Respondent,"Iljin Holdings Co., Ltd.",direct,KR7015860000,KO:015860,,,,,True
+itc_fd,337-1236:FD,337-1236,2022-10-03,Respondent,"SF Diamond Co., Ltd.",direct,CNE100001021,SHE:300179,,,,,True
+itc_id,337-1460:ID,337-1460,2026-04-14,Respondent,"Altria Group, Inc.",direct,US02209S1033,US:MO,764180,,,,True
+itc_id,337-1276:ID,337-1276,2023-01-10,Complainant,Masimo Corporation,direct,US5747951003,US:MASI,,,,,True
+itc_id,337-1276:ID,337-1276,2023-01-10,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_fd,337-1276:FD,337-1276,2023-10-26,Complainant,Masimo Corporation,direct,US5747951003,US:MASI,,,,,True
+itc_fd,337-1276:FD,337-1276,2023-10-26,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
+itc_id,337-1432:ID,337-1432,2026-07-01,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
