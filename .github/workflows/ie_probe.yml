@@ -1,0 +1,32 @@
+# courts.ie counts-only probe: public listing pages, robots.txt honoured; no judgment text kept.
+name: ie-probe
+on:
+  workflow_dispatch:
+  push:
+    branches: [resolver-probe]
+    paths: ["scripts/ie_probe.py", ".github/workflows/ie_probe.yml", "data/ie/ie_trigger.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      EODHD_API_KEY: ${{ secrets.EODHD_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install --quiet pandas numpy scipy requests lxml
+      - run: mkdir -p data/itc && python scripts/ie_probe.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ie/ || exit 0
+          git commit -m "IE probe $(date -u +%FT%H:%MZ) [skip ci]" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 10; done
