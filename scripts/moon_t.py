@@ -207,6 +207,7 @@ def eod_history(s: str) -> pd.DataFrame:
 
 
 _earn_store: dict | None = None
+EARN_FAIL: dict[str, int] = {}
 
 
 def eodhd_earnings(s: str) -> set[dt.date]:
@@ -226,6 +227,9 @@ def eodhd_earnings(s: str) -> set[dt.date]:
             out = sorted({e["report_date"] for e in r.json().get("earnings", []) if e.get("report_date")})
         except Exception as exc:  # noqa: BLE001
             log(f"EODHD earnings {s}: {str(exc)[:80]}")
+            key = str(exc)[:3]
+            EARN_FAIL[key] = EARN_FAIL.get(key, 0) + 1
+            return set()                       # not cached: a failed lookup is not an empty calendar
         _earn_store[s] = out
         EARN_CACHE.parent.mkdir(parents=True, exist_ok=True)
         EARN_CACHE.write_text(json.dumps(_earn_store))
@@ -281,7 +285,8 @@ class Line:
             mret = np.log(j["m"]).diff()
             r = np.log(j["x"]).diff()
             beta = (r.rolling(250, min_periods=200).cov(mret) / mret.rolling(250, min_periods=200).var()).shift(1)
-            self.models[kind] = dict(ar=ar, mret=mret, beta=beta, bench=b)
+            zero = (r == 0).astype(float).rolling(60, min_periods=40).mean().shift(1)     # stale-price share to day -1
+            self.models[kind] = dict(ar=ar, mret=mret, beta=beta, bench=b, zero=zero)
 
     def model_for(self, day0: pd.Timestamp):
         for kind in ("fund", "index"):
@@ -321,6 +326,7 @@ def reaction(line: Line, day0: pd.Timestamp, cik: str) -> dict | None:
         ed = eodhd_earnings(line.s)
         earn = near_local(idx[pos], ed, idx) or near_local(idx[pos + 1], ed, idx)
     return dict(model=kind, bench=m["bench"], pos=pos, R=R, z=z, sigma=float(sg[pos]), calm=calm, earn=earn,
+                zero_share=float(m["zero"].get(idx[pos], np.nan)),
                 reacting=bool(abs(z) >= REACT_Z and calm and not earn), a=a, idx=idx,
                 beta=float(m["beta"].get(idx[pos], np.nan)))
 
@@ -409,7 +415,7 @@ def load_lines(s: pd.DataFrame) -> tuple[dict[str, Line], dict, dict]:
 
 # ----------------------------------------------------------------------------- stage 1: coverage, D and n*
 
-def stage_nstar(power: bool = False) -> None:
+def stage_nstar(power: bool = False) -> None:  # noqa: C901
     """With power=True (on the draft, before the freeze): the same D, reported for delta 0.25 and 0.30 in
     data/moon_t/power.json; nstar.json is not written. Reads control-day returns only, never an event return."""
     if not power:
@@ -426,7 +432,7 @@ def stage_nstar(power: bool = False) -> None:
         if not power:
             sys.exit(f"no rule 8a benchmark series for markets with events: {missing}; see benchmark_coverage.json")
         log(f"power: markets without a benchmark series are left out: {missing}")
-    vals, seen = [], set()
+    vals, seen, diag = [], set(), []
     for (ln, cik), g in ev.groupby(["line", "cik"]):
         L = lines[ln]
         rpos = [int(L.idx.searchsorted(d)) for d in g["day0"]]
@@ -440,6 +446,7 @@ def stage_nstar(power: bool = False) -> None:
                     continue
                 a, p = x["a"], x["pos"]
                 vals.append(float(np.sign(x["R"]) * a[p + 2: p + 2 + HOLD].sum()) / (x["sigma"] * math.sqrt(HOLD)))
+                diag.append((ln, str(L.idx[q].date()), x["sigma"], x["zero_share"], vals[-1]))
     v = np.asarray(vals)
     D = float(np.std(v, ddof=1)) if len(v) > 1 else float("nan")
     nstar = int(math.ceil(((Z_A + Z_B) * D / DELTA) ** 2)) if np.isfinite(D) else None
@@ -453,6 +460,25 @@ def stage_nstar(power: bool = False) -> None:
         rec["nstar_by_delta"] = {str(d): (int(math.ceil(((Z_A + Z_B) * D / d) ** 2)) if np.isfinite(D) else None)
                                  for d in (0.25, 0.30)}
         rec["control_day_reaction_rate"] = float(len(v) / max(len(seen), 1))
+        d = pd.DataFrame(diag, columns=["line", "date", "sigma", "zero_share", "value"])
+        q = [0.001, 0.01, 0.05, 0.25, 0.5, 0.75, 0.95, 0.99, 0.999]
+        rec["control_value_quantiles"] = {str(k): float(x) for k, x in zip(q, np.quantile(v, q))} if len(v) else {}
+        rec["control_sigma_quantiles"] = {str(k): float(x) for k, x in zip(q, np.quantile(d["sigma"], q))} if len(d) else {}
+        mad = float(np.median(np.abs(v - np.median(v))) * 1.4826) if len(v) else float("nan")
+        rec["D_robust_MAD"] = mad
+        screens = {}
+        for name, keep in (("sigma >= 0.002", d["sigma"] >= 0.002),
+                           ("zero-return share < 0.2", d["zero_share"].fillna(1) < 0.2),
+                           ("both", (d["sigma"] >= 0.002) & (d["zero_share"].fillna(1) < 0.2))):
+            vv = d.loc[keep, "value"].values
+            Dk = float(np.std(vv, ddof=1)) if len(vv) > 1 else float("nan")
+            screens[name] = dict(control_days=int(len(vv)), lines=int(d.loc[keep, "line"].nunique()), D=Dk,
+                                 nstar_by_delta={str(dd): (int(math.ceil(((Z_A + Z_B) * Dk / dd) ** 2)) if np.isfinite(Dk) else None)
+                                                 for dd in (0.25, 0.30)})
+        rec["candidate_stale_price_screens"] = screens
+        top = d.reindex(d["value"].abs().sort_values(ascending=False).index).head(25)
+        rec["largest_control_values"] = top.to_dict("records")
+        rec["earnings_lookup_failures"] = EARN_FAIL
         rec["note"] = ("power analysis on the draft: no event return read. Reacting events needed = n*; placed events "
                        "times the reaction rate gives the expected reacting count (Earth's rate was about 6 per cent).")
         out = NSTAR.with_name("power.json")
