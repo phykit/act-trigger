@@ -167,14 +167,21 @@ def build(lists: dict[str, pd.DataFrame]) -> tuple[pd.DataFrame, pd.DataFrame, l
     t = pd.read_csv(RES / "tier_c_links.csv", dtype=str, keep_default_na=False)
     for x in t[t["accepted"] != ""].itertuples(index=False):
         add("AI coders (tier C)", x.court, x.ruling, "", x.date, x.side, x.name, "C", "US", x.accepted)
-    # ITC Section 337 merits events (rule 2a); the probe did not record GLEIF start dates, so G links are undated
+    # ITC Section 337 merits events (rule 2a). GLEIF start dates for tier G come from scripts/itc_gleif_dates.py
+    # (the probe used them but did not record them); a G link is dated only if its start is on or before the date.
     i = pd.read_csv(ITC / "parties_resolved.csv", dtype=str, keep_default_na=False)
+    gd = ITC / "gleif_link_dates.csv"
+    dated = {}
+    if gd.exists():
+        d = pd.read_csv(gd, dtype=str, keep_default_na=False)
+        dated = {(a, b, c, e): f == "True" for a, b, c, e, f in zip(d["inv"], d["kind"], d["role"], d["name"], d["in_force"])}
     for x in i[i["tier"] != ""].itertuples(index=False):
         if x.exchange not in BENCH:
             notes[f"ITC: exchange without a benchmark ({x.exchange})"] = notes.get(f"ITC: exchange without a benchmark ({x.exchange})", 0) + 1
             continue
         add("ITC " + ("direct" if x.tier == "N" else "GLEIF parent"), "itc_" + x.kind.lower(), f"{x.inv}:{x.kind}", x.inv, x.date,
-            x.role, x.name, "direct" if x.tier == "N" else "B2", x.exchange, x.code, x.tier == "N")
+            x.role, x.name, "direct" if x.tier == "N" else "B2", x.exchange, x.code,
+            x.tier == "N" or dated.get((x.inv, x.kind, x.role, x.name), False))
     sides = pd.DataFrame(rows)
     # EU judgments: candidates only (outside the draft's scope)
     eu_rows = []
