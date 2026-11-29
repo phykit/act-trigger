@@ -10,7 +10,7 @@
       "Condition": {
         "StringEquals": {
           "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-          "token.actions.githubusercontent.com:sub": "repo:phykit/act-trigger:ref:refs/heads/main"
+          "token.actions.githubusercontent.com:sub": "repo:phykit@134169215/act-trigger@1431613267:ref:refs/heads/main"
         }
       }
     }

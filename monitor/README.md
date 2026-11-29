@@ -31,7 +31,7 @@ US$0.20 a month.
 1. **OIDC provider.** IAM > Identity providers > Add provider > OpenID Connect.
    Provider URL `https://token.actions.githubusercontent.com`, audience `sts.amazonaws.com`.
 2. **Deployment role.** IAM > Roles > Create role > Custom trust policy. Paste
-   `iam/deploy-trust-policy.json`, replacing `ACCOUNT_ID` with your 12-digit account ID. Name the
+   `iam/deploy-trust-policy.json`, replacing `ACCOUNT_ID` with your 12-digit account ID. GitHub sends this repository's subject with its numeric owner and repository IDs (`repo:phykit@134169215/act-trigger@1431613267:...`), and the policy must match that form. Name the
    role `gha-court-monitor-deploy` (not `court-monitor-...`, which would let the role edit itself).
    Add an inline policy from `iam/deploy-permissions-policy.json`. Copy the role ARN.
 3. **GitHub token (optional but recommended).** Create a fine-grained token for
