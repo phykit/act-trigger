@@ -13,6 +13,7 @@ on:
       - "scripts/moon_t_sides.py"
       - "scripts/itc_gleif_dates.py"
       - "scripts/moon_t_freeze.py"
+      - "scripts/moon_t_ptab.py"
       - "scripts/moon_t.py"
       - ".github/workflows/moon_t_prep.yml"
 
@@ -48,6 +49,14 @@ jobs:
           set -o pipefail
           mkdir -p data/moon_t/logs
           python scripts/itc_gleif_dates.py 2>&1 | tee data/moon_t/logs/itc_gleif_dates.log
+      - name: PTAB parties (rule 2; once the Tide ODP fetch has written data/tide/ptab_decisions.csv)
+        run: |
+          set -o pipefail
+          if [ -f data/tide/ptab_decisions.csv ]; then
+            python scripts/moon_t_ptab.py 2>&1 | tee data/moon_t/logs/ptab.log
+          else
+            echo "data/tide/ptab_decisions.csv absent: PTAB not added (USPTO key pending)"
+          fi
       - name: Eligible sides and benchmark codes
         run: |
           set -o pipefail
@@ -67,7 +76,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/itc/gleif_link_dates.csv data/resolver/eodhd_*.csv data/moon_t/sides*.csv data/moon_t/sides_summary.md data/moon_t/bench_check.md \
+          for f in data/itc/gleif_link_dates.csv data/eu/gleif_link_dates.csv data/moon_t/ptab_sides.csv data/moon_t/ptab_summary.md data/resolver/eodhd_*.csv data/moon_t/sides*.csv data/moon_t/sides_summary.md data/moon_t/bench_check.md \
                    data/moon_t/power.json data/moon_t/databento_estimate.json data/moon_t/benchmark_coverage.json data/moon_t/eodhd_earnings.json data/moon_t/logs; do
             [ -e "$f" ] && git add "$f"
           done

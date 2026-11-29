@@ -197,6 +197,14 @@ def build(lists: dict[str, pd.DataFrame]) -> tuple[pd.DataFrame, pd.DataFrame, l
             add("EU " + ("direct" if x.tier == "N" else "GLEIF parent"), "eu", x.celex, "", x.date, "party", x.name,
                 "direct" if x.tier == "N" else "B2", x.exchange, x.code, x.tier == "N" or edated.get((x.celex, x.name), False))
     sides = pd.DataFrame(rows)
+    # PTAB final written decisions (rule 2), resolved by scripts/moon_t_ptab.py once the USPTO key is in place
+    pt = OUT / "ptab_sides.csv"
+    if pt.exists():
+        p = pd.read_csv(pt, dtype=str, keep_default_na=False)
+        p["source"] = "PTAB " + p["tier"].map({"B1": "Exhibit 21 parent", "B2": "GLEIF parent"}).fillna(p["tier"])
+        sides = pd.concat([sides, p[sides.columns]], ignore_index=True)
+    else:
+        notes["PTAB: data/moon_t/ptab_sides.csv absent (USPTO key pending)"] = 1
     return sides, [f"{k} ({v})" for k, v in notes.items()]
 
 
@@ -214,7 +222,7 @@ def summary(sides: pd.DataFrame, notes: list[str]) -> list[str]:
          f"\nUS lines given a home-market line by ISIN: {int(((home != 'US') & sides['lines'].str.contains('US:')).sum())}. "
          f"Rows with a GLEIF link but no start date (excluded from the confirmatory sample): {(sides['link_dated'] == 'False').sum()}.\n\n",
          "Not added: " + ("; ".join(notes) or "none") + ".\n\n",
-         "PTAB parties are not yet included: they await the USPTO key.\n"]
+         f"PTAB rows: {(sides['forum'] == 'ptab').sum()}.\n"]
     return L
 
 
