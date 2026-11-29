@@ -362,43 +362,45 @@ def place_events(s: pd.DataFrame, lines: dict[str, Line], us_only: bool = False,
                     continue
                 pos = first_session(L.idx, ex, r.forum, decided)
                 if HISTORY <= pos < len(L.idx) and (L.idx[pos] - pd.Timestamp(decided)).days <= 7:
-                    chosen = (s_, ex, issuer, cik, label, L.idx[pos])
+                    chosen = (s_, ex, issuer, cik, label, L.idx[pos], group)
                     break
             if chosen:
                 break
         if not chosen:
             bump("no line with a session on day 0 and 260 prior sessions (rules 7 and 16a)")
             continue
-        s_, ex, issuer, cik, label, d0 = chosen
+        s_, ex, issuer, cik, label, d0, group = chosen
         if label.endswith(">fallback"):
             bump("party's own lines unusable; parent link used (rule 16a)")
         if ex != "US":
             bump(f"home-market line used: {ex}")
         rows.append(dict(forum=r.forum, ruling=r.ruling, inv=r.inv, decision_date=r.date, side=r.side, name=r.name,
-                         tier=label, issuer=issuer, line=s_, exchange=ex, cik=cik, link_dated=bool(r.link_dated), day0=d0))
+                         tier=label, issuer=issuer, line=s_, exchange=ex, cik=cik, link_dated=bool(r.link_dated), day0=d0,
+                         lines_all=f"{r.lines};{r.fallback_lines}".strip(";")))
     ev = pd.DataFrame(rows)
     if ev.empty:
         return ev, notes
     out = []
-    for _, g in ev.groupby("issuer"):
-        for ln, gl in g.groupby("line"):       # an issuer's line can change over time (rule 7); overlap per line
-            idx = lines[ln].idx
-            gl = gl.assign(pos=[int(idx.searchsorted(d)) for d in gl["day0"]])
-            last = None
-            for pos, gg in gl.sort_values("pos").groupby("pos", sort=True):
-                if gg["side"].nunique() > 1 and gg["ruling"].nunique() == 1:
-                    bump("same issuer on both sides of one decision")
-                    continue
-                if last is not None and pos - last <= OVERLAP:
+    for _, g in ev.groupby("issuer"):           # rule 8: one event per (issuer, day 0); overlap per issuer
+        last = None                              # (day 0, line) of the last kept event
+        for d0, gg in g.sort_values("day0").groupby("day0", sort=True):
+            if gg["side"].nunique() > 1 and gg["ruling"].nunique() == 1:
+                bump("same issuer on both sides of one decision")
+                continue
+            keep = gg.assign(rank=gg["tier"].str.split(">").str[0].map(TIER_RANK)).sort_values("rank").iloc[0]
+            if last is not None:
+                idx = lines[keep["line"]].idx      # sessions counted on the later event's line
+                if int(idx.searchsorted(d0)) - int(idx.searchsorted(last)) <= OVERLAP:
                     bump("overlapping event (rule 8)")
                     continue
-                last = pos
-                keep = gg.assign(rank=gg["tier"].str.split(">").str[0].map(TIER_RANK)).sort_values("rank").iloc[0]
-                row = keep.drop(labels=["rank", "pos"]).to_dict()
-                row["inv_all"] = ";".join(sorted({x for x in gg["inv"] if x}))
-                if len(gg) > 1:
-                    bump("rows merged into one event per (issuer, day 0)", len(gg) - 1)
-                out.append(row)
+            last = d0
+            row = keep.drop(labels=["rank"]).to_dict()
+            row["inv_all"] = ";".join(sorted({x for x in gg["inv"] if x}))
+            row["rulings_all"] = ";".join(sorted({f"{a}:{b}" for a, b in zip(gg["forum"], gg["ruling"])}))
+            row["us_codes"] = ";".join(sorted({c for x in gg["lines_all"] for c in x.split(";") if c.startswith("US:")}))
+            if len(gg) > 1:
+                bump("rows merged into one event per (issuer, day 0)", len(gg) - 1)
+            out.append(row)
     out = pd.DataFrame(out)
     out["day0"] = pd.to_datetime(out["day0"])
     return out, notes
@@ -485,6 +487,8 @@ def stage_nstar(power: bool = False) -> None:  # noqa: C901
         top = d.reindex(d["value"].abs().sort_values(ascending=False).index).head(25)
         rec["largest_control_values"] = top.to_dict("records")
         rec["earnings_lookup_failures"] = EARN_FAIL
+        ev[["forum", "ruling", "decision_date", "issuer", "line", "exchange", "tier", "day0"]].to_csv(
+            NSTAR.with_name("events_placed.csv"), index=False)     # positions only, no return
         rec["note"] = ("power analysis on the draft: no event return read. Reacting events needed = n*; placed events "
                        "times the reaction rate gives the expected reacting count (Earth's rate was about 6 per cent).")
         out = NSTAR.with_name("power.json")
@@ -531,8 +535,8 @@ def event_returns(ev: pd.DataFrame, lines: dict[str, Line], hl: dict) -> pd.Data
 # ----------------------------------------------------------------------------- inference (rules 14 to 18)
 
 def clusters(df: pd.DataFrame, by: str = "date") -> np.ndarray:
-    """Union-find: events sharing a day 0 or (ITC) an investigation are one cluster; by="issuer" for the
-    parent-firm variant."""
+    """Union-find: events sharing a decision (its date or identifier) or (ITC) an investigation are one cluster;
+    by="issuer" for the parent-firm variant."""
     n = len(df)
     parent = list(range(n))
 
@@ -544,7 +548,9 @@ def clusters(df: pd.DataFrame, by: str = "date") -> np.ndarray:
 
     keys: dict[str, int] = {}
     for i, r in enumerate(df.itertuples(index=False)):
-        ks = [f"t:{r.issuer}"] if by == "issuer" else [f"d:{r.day0}"] + [f"i:{x}" for x in str(r.inv_all).split(";") if x]
+        ks = ([f"t:{r.issuer}"] if by == "issuer" else
+              [f"d:{r.decision_date}"] + [f"r:{x}" for x in str(r.rulings_all).split(";") if x]
+              + [f"i:{x}" for x in str(r.inv_all).split(";") if x])     # rule 14: by decision, not day 0
         for k in ks:
             if k in keys:
                 a, b = find(i), find(keys[k])
@@ -762,9 +768,17 @@ def counts(d: dict) -> str:
     return "; ".join(f"{k} ({n})" for k, n in d.items()) or "none"
 
 
+def is_calibration(r, cal: set) -> bool:
+    """Rule 6: any of the issuer's US lines with the decision date or day 0 among the seen events (an issuer now
+    traded on its home-market line was seen by Earth v2 on its US line)."""
+    codes = {f"{c.split(':', 1)[1]}.US" for c in str(r["us_codes"]).split(";") if c} | {r["line"]}
+    dates = {r["decision_date"], r["day0"]}
+    return any((c, d) in cal for c in codes for d in dates)
+
+
 def confirmatory(ev: pd.DataFrame, cal: set) -> tuple[pd.DataFrame, pd.DataFrame]:
-    ev["calibration"] = [(x, d) in cal for x, d in zip(ev["line"], ev["day0"])]
-    ev["sample"] = np.where(ev["day0"] >= HOLDOUT_START, "holdout", "primary")
+    ev["calibration"] = [is_calibration(r, cal) for r in ev.to_dict("records")]
+    ev["sample"] = np.where(pd.to_datetime(ev["decision_date"]).dt.date >= HOLDOUT_START, "holdout", "primary")   # rule 3
     react = ev[ev["reacting"]].copy()
     return react, react[~react["calibration"] & react["link_dated"]]
 
@@ -802,7 +816,9 @@ def stage_run() -> tuple[str, pd.DataFrame]:
          f"- Reacting calibration events (rule 6): {int(react['calibration'].sum())}; GLEIF links without start dates: "
          f"{int((~react['link_dated']).sum())}.\n",
          f"- Confirmatory reacting events: primary {len(prim)} (with costs {sn.get('n', 0)}), holdout {len(hold)}; "
-         f"by exchange: {counts(prim['exchange'].value_counts().to_dict())}.\n\n",
+         f"by exchange: {counts(prim['exchange'].value_counts().to_dict())}.\n",
+         f"- Deployability (operator input 2, at least 25 a year): confirmatory reacting events with costs per year "
+         f"{counts(prim[np.isfinite(prim['SN'].astype(float))].groupby(pd.to_datetime(prim['decision_date']).dt.year).size().to_dict()) if len(prim) and 'SN' in prim else 'none'}.\n\n",
          "## Decision (rules 14 to 18)\n\n", HEAD, srow("Primary, SN (decides)", sn), srow("Primary, SG (gross)", sg),
          srow("Holdout, SN", stats(hold)),
          f"\nHolm (rule 15): Moon-T is run before Tide, so it is tested at {ALPHA_FIRST}; Holm-adjusted p = "
@@ -931,10 +947,16 @@ def synthetic(drift: float, seed: int = 11) -> None:
 
 def selftest() -> None:
     os.environ.setdefault("RULINGS_SCRATCH", str(SCRATCH / "results"))
-    df = pd.DataFrame(dict(issuer=list("ABCD"), day0=[dt.date(2020, 1, 2)] * 2 + [dt.date(2020, 1, 3), dt.date(2020, 1, 6)],
-                           inv_all=["", "", "337-1", "337-1"]))
+    df = pd.DataFrame(dict(issuer=list("ABCDE"),
+                           decision_date=[dt.date(2020, 1, 2)] * 2 + [dt.date(2020, 1, 3), dt.date(2020, 1, 6), dt.date(2020, 1, 8)],
+                           day0=[dt.date(2020, 1, 2), dt.date(2020, 1, 3), dt.date(2020, 1, 3), dt.date(2020, 1, 6), dt.date(2020, 1, 8)],
+                           rulings_all=["x:1", "x:1", "itc_id:2", "itc_fd:3", "y:9"], inv_all=["", "", "337-1", "337-1", ""]))
     lab = clusters(df)
-    assert lab[0] == lab[1] and lab[2] == lab[3] and lab[0] != lab[2], "clusters: shared date or investigation"
+    assert lab[0] == lab[1], "rule 14: one decision is one cluster even when day 0 differs by market"
+    assert lab[2] == lab[3] and lab[0] != lab[2] and lab[4] not in (lab[0], lab[2]), "rule 14: investigation clusters"
+    cal = {("ABC.US", dt.date(2020, 1, 2))}
+    assert is_calibration(dict(us_codes="US:ABC", line="ABC.LSE", decision_date=dt.date(2020, 1, 2), day0=dt.date(2020, 1, 3)), cal), \
+        "rule 6: a seen issuer moved to its home-market line is still calibration"
     assert cluster_bootstrap_p(np.array([1.0, 1.0, 1.0]), np.array([0, 0, 0])) == 0.0
     t = pd.DataFrame(dict(forum=["x", "x"], ruling=["1", "1"], side=["p", "p"], name=["n", "n"], tier=["C", "B1"], issuer=["Q", "R"]))
     r, n = resolve_tiers(t)

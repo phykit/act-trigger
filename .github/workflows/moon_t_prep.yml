@@ -77,7 +77,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for f in data/itc/gleif_link_dates.csv data/eu/gleif_link_dates.csv data/moon_t/ptab_sides.csv data/moon_t/ptab_summary.md data/resolver/eodhd_*.csv data/moon_t/sides*.csv data/moon_t/sides_summary.md data/moon_t/bench_check.md \
-                   data/moon_t/power.json data/moon_t/databento_estimate.json data/moon_t/benchmark_coverage.json data/moon_t/eodhd_earnings.json data/moon_t/logs; do
+                   data/moon_t/power.json data/moon_t/events_placed.csv data/moon_t/databento_estimate.json data/moon_t/benchmark_coverage.json data/moon_t/eodhd_earnings.json data/moon_t/logs; do
             [ -e "$f" ] && git add "$f"
           done
           git status --short | head -40
