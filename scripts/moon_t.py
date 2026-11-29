@@ -208,6 +208,7 @@ def eod_history(s: str) -> pd.DataFrame:
 
 _earn_store: dict | None = None
 EARN_FAIL: dict[str, int] = {}
+_earn_failed: set[str] = set()      # failed this run: not retried, and not written to the cache as an empty calendar
 
 
 def eodhd_earnings(s: str) -> set[dt.date]:
@@ -217,6 +218,8 @@ def eodhd_earnings(s: str) -> set[dt.date]:
         return SYN_EARN.get(s, set())
     if _earn_store is None:
         _earn_store = json.loads(EARN_CACHE.read_text()) if EARN_CACHE.exists() else {}
+    if s in _earn_failed:
+        return set()
     if s not in _earn_store:
         out = []
         try:
@@ -229,6 +232,7 @@ def eodhd_earnings(s: str) -> set[dt.date]:
             log(f"EODHD earnings {s}: {str(exc)[:80]}")
             key = str(exc)[:3]
             EARN_FAIL[key] = EARN_FAIL.get(key, 0) + 1
+            _earn_failed.add(s)
             return set()                       # not cached: a failed lookup is not an empty calendar
         _earn_store[s] = out
         EARN_CACHE.parent.mkdir(parents=True, exist_ok=True)
