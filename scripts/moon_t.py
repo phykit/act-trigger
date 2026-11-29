@@ -672,6 +672,59 @@ def quoted_spreads(reqs: list[tuple[str, dt.date]]) -> tuple[dict, str]:
             f"run; estimated cost of new requests US${est:.2f} (cap US${DATABENTO_CAP:.2f})")
 
 
+def stage_dbcost() -> None:
+    """Upper bound on the quoted-spread variant's Databento cost, before the freeze: every placed event on a US line
+    with entry on or after 1 May 2018 (reacting or not, so no event return is read), its entry and exit sessions and
+    SPY's, priced with Databento's free cost endpoint. Writes data/moon_t/databento_estimate.json."""
+    if not SIDES.exists():
+        sys.exit("data/moon_t/sides.csv does not exist")
+    key = os.environ.get("DATABENTO_API_KEY", "")
+    s, _ = resolve_tiers(load_sides())
+    lines, _, _ = load_lines(s)
+    ev, _ = place_events(s, lines)
+    us = ev[ev["exchange"] == "US"]
+    reqs = set()
+    for r in us.itertuples(index=False):
+        idx = lines[r.line].idx
+        p = int(idx.searchsorted(r.day0))
+        if p + 1 + HOLD >= len(idx):
+            continue
+        entry, exit_ = idx[p + 1].date(), idx[p + 1 + HOLD].date()
+        if entry < DATABENTO_FROM:
+            continue
+        code = r.line.rsplit(".", 1)[0]
+        reqs |= {(code, entry), (code, exit_), ("SPY", entry), ("SPY", exit_)}
+    by_day: dict[dt.date, list[str]] = {}
+    for c, d in reqs:
+        by_day.setdefault(d, []).append(c.replace("-", "."))
+    rec = dict(computed_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), events_us_from_2018=0,
+               symbol_days=len(reqs), days=len(by_day), cap_usd=DATABENTO_CAP)
+    rec["events_us_from_2018"] = int(sum(1 for c, d in reqs if c != "SPY") // 2)
+    if not key:
+        rec["status"] = "not estimated: DATABENTO_API_KEY is not set"
+    else:
+        import databento as db  # noqa: PLC0415
+        client = db.Historical(key)
+        total, failed = 0.0, 0
+        for d, syms in sorted(by_day.items()):
+            a, b = _close_window(d)
+            try:
+                total += float(client.metadata.get_cost(dataset="XNAS.ITCH", schema="bbo-1m", symbols=sorted(set(syms)), start=a, end=b))
+            except Exception as exc:  # noqa: BLE001
+                failed += 1
+                if failed <= 5:
+                    log(f"Databento cost estimate failed for {d}: {str(exc)[:100]}")
+        rate = 0.06
+        rec.update(status="estimated", upper_bound_usd=round(total, 4), failed_days=failed,
+                   expected_usd_at_6pct_reaction=round(total * rate, 4),
+                   note="Upper bound prices every placed US event; the run downloads only reacting confirmatory events "
+                        "(Earth's reaction rate was about 6 per cent).")
+    out = DATA / "databento_estimate.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(rec, indent=2))
+    log(f"Databento estimate: {rec}")
+
+
 def quoted_variant(conf: pd.DataFrame) -> tuple[pd.DataFrame, str]:
     if conf.empty or "SN" not in conf:
         return conf.iloc[0:0], "no events"
@@ -929,10 +982,12 @@ def main() -> None:
         stage_nstar()
     elif stage == "power":
         stage_nstar(power=True)
+    elif stage == "dbcost":
+        stage_dbcost()
     elif stage == "run":
         stage_run()
     else:
-        sys.exit("usage: python scripts/moon_t.py power|nstar|run   (RULINGS_SELFTEST=1 for the self-test)")
+        sys.exit("usage: python scripts/moon_t.py power|dbcost|nstar|run   (RULINGS_SELFTEST=1 for the self-test)")
 
 
 if __name__ == "__main__":

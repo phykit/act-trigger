@@ -12,6 +12,7 @@ on:
     paths:
       - "scripts/moon_t_sides.py"
       - "scripts/itc_gleif_dates.py"
+      - "scripts/moon_t_freeze.py"
       - "scripts/moon_t.py"
       - ".github/workflows/moon_t_prep.yml"
 
@@ -29,12 +30,14 @@ jobs:
     env:
       EODHD_API_KEY: ${{ secrets.EODHD_API_KEY }}
       SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+      DATABENTO_API_KEY: ${{ secrets.DATABENTO_API_KEY }}
+      DATABENTO_MAX_USD: "20"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -q pandas numpy scipy requests
+      - run: pip install -q pandas numpy scipy requests databento
       - name: Check key (never prints the value)
         run: |
           if [ -n "$EODHD_API_KEY" ]; then echo "EODHD_API_KEY present"; else echo "EODHD_API_KEY missing"; exit 1; fi
@@ -54,13 +57,18 @@ jobs:
         run: |
           set -o pipefail
           python scripts/moon_t.py power 2>&1 | tee data/moon_t/logs/power.log
+      - name: Databento cost estimate (no download, no event return)
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python scripts/moon_t.py dbcost 2>&1 | tee data/moon_t/logs/dbcost.log
       - name: Commit
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for f in data/itc/gleif_link_dates.csv data/resolver/eodhd_*.csv data/moon_t/sides*.csv data/moon_t/sides_summary.md data/moon_t/bench_check.md \
-                   data/moon_t/power.json data/moon_t/benchmark_coverage.json data/moon_t/eodhd_earnings.json data/moon_t/logs; do
+                   data/moon_t/power.json data/moon_t/databento_estimate.json data/moon_t/benchmark_coverage.json data/moon_t/eodhd_earnings.json data/moon_t/logs; do
             [ -e "$f" ] && git add "$f"
           done
           git status --short | head -40
