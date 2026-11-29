@@ -13,7 +13,7 @@ nstar.json was written against the same specification hash.
 
 Input contract, data/moon_t/sides.csv (built from the resolver outputs once the eligible count is settled; nothing
 in this script resolves parties):
-  forum           scotus | cafc | itc_id | itc_fd | ptab | eu
+  forum           scotus | cafc | itc_id | itc_fd | ptab | eu (rule 2b, added 29 November 2026)
   ruling          identifier, unique within forum (ITC: "<inv>:<ID|FD>")
   inv             ITC investigation number, blank otherwise (bootstrap clusters, rule 14)
   date            decision date, YYYY-MM-DD
@@ -75,6 +75,7 @@ DRAWS, SEED = 10_000, 20261128                    # rule 14
 ALPHA_FIRST = 0.025                               # rule 15: Moon-T run before Tide
 TIER_RANK = {"direct": 0, "A": 1, "B1": 2, "B2": 3, "B3": 4, "C": 5}
 ITC_REVIEW_DAYS = 60
+SIGMA_FLOOR, ZERO_MAX = 0.002, 0.20               # rule 9 stale-price screen (29 November 2026)
 DATABENTO_FROM = dt.date(2018, 5, 1)
 DATABENTO_CAP = float(os.environ.get("DATABENTO_MAX_USD", "20"))
 NY = ZoneInfo("America/New_York")
@@ -323,15 +324,16 @@ def reaction(line: Line, day0: pd.Timestamp, cik: str) -> dict | None:
     z = R / (sg[pos] * math.sqrt(2))
     s0, s1 = float(m["mret"].get(idx[pos], np.nan)), float(m["mret"].get(idx[pos + 1], np.nan))
     calm = np.isfinite(s0) and np.isfinite(s1) and abs(s0) <= CALM and abs(s1) <= CALM
-    if cik:
+    zero_share = float(m["zero"].get(idx[pos], np.nan))
+    usable = sg[pos] >= SIGMA_FLOOR and np.isfinite(zero_share) and zero_share < ZERO_MAX      # stale-price screen
+    if cik:                                    # rule 9 as amended: only US filers are screened for earnings
         ed = us_filer_earnings(cik)
         earn = near_earnings(idx[pos].date(), ed) or near_earnings(idx[pos + 1].date(), ed)
     else:
-        ed = eodhd_earnings(line.s)
-        earn = near_local(idx[pos], ed, idx) or near_local(idx[pos + 1], ed, idx)
+        earn = None
     return dict(model=kind, bench=m["bench"], pos=pos, R=R, z=z, sigma=float(sg[pos]), calm=calm, earn=earn,
-                zero_share=float(m["zero"].get(idx[pos], np.nan)),
-                reacting=bool(abs(z) >= REACT_Z and calm and not earn), a=a, idx=idx,
+                zero_share=zero_share, usable=bool(usable),
+                reacting=bool(usable and abs(z) >= REACT_Z and calm and not earn), a=a, idx=idx,
                 beta=float(m["beta"].get(idx[pos], np.nan)))
 
 
@@ -471,7 +473,7 @@ def stage_nstar(power: bool = False) -> None:  # noqa: C901
         mad = float(np.median(np.abs(v - np.median(v))) * 1.4826) if len(v) else float("nan")
         rec["D_robust_MAD"] = mad
         screens = {}
-        for name, keep in (("sigma >= 0.002", d["sigma"] >= 0.002),
+        for name, keep in (("sigma >= 0.002 (now applied in rule 9; kept for comparison)", d["sigma"] >= 0.002),
                            ("zero-return share < 0.2", d["zero_share"].fillna(1) < 0.2),
                            ("both", (d["sigma"] >= 0.002) & (d["zero_share"].fillna(1) < 0.2))):
             vv = d.loc[keep, "value"].values
@@ -505,8 +507,9 @@ def event_returns(ev: pd.DataFrame, lines: dict[str, Line], hl: dict) -> pd.Data
             r["status"] = "window incomplete or no benchmark model"
             rows.append(r)
             continue
-        r.update(status="ok", model=x["model"], benchmark=x["bench"], z=x["z"], sigma=x["sigma"], calm=x["calm"],
-                 reacting=x["reacting"])
+        r.update(status="ok" if x["usable"] else "stale price (rule 9 screen)", model=x["model"], benchmark=x["bench"],
+                 z=x["z"], sigma=x["sigma"], calm=x["calm"], zero_share=x["zero_share"],
+                 earnings_screened=x["earn"] is not None, reacting=x["reacting"])
         if x["reacting"]:
             a, p, idx = x["a"], x["pos"], x["idx"]
             G = float(np.sign(x["R"]) * a[p + 2: p + 2 + HOLD].sum())
@@ -775,6 +778,8 @@ def stage_run() -> tuple[str, pd.DataFrame]:
     L.append(srow("Directly listed parties", stats(prim[prim["tier"] == "direct"])))
     L.append(srow("Parent-resolved parties", stats(prim[prim["tier"] != "direct"])))
     L.append(srow("Raw (unscaled) N", stats(prim, col="N")))
+    if len(prim) and "earnings_screened" in prim:
+        L.append(srow("Earnings-screened issuers only (US filers; rule 9 as amended)", stats(prim[prim["earnings_screened"] == True])))  # noqa: E712
     L.append(srow("Calibration events alone", stats(react[react["calibration"]])))
     L.append(srow("GLEIF links without start dates", stats(react[~react["link_dated"] & ~react["calibration"]])))
     L.append(srow("Bootstrap clustered by parent firm", stats(prim, by="issuer")))

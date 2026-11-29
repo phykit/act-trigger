@@ -6,8 +6,7 @@ Steps, each writing under data/moon_t/ (summaries) or data/resolver/ (EODHD symb
   1. EODHD symbol lists for every rule 8a exchange and for INDX (cached; US and LSE are already present).
   2. Benchmark code check: every rule 8a fund and index code is looked up in those lists (bench_check.md).
   3. Sides: one row per (decision, side, named party, link), tier per rule 4, lines joined by ISIN (sides.csv,
-     sides_summary.md). EU judgments are outside the draft's scope (rules 1 to 2a); they are written to
-     sides_eu_candidates.csv and counted, never added to sides.csv.
+     sides_summary.md). EU judgments are pooled under rule 2b (operator decision, 29 November 2026).
 
 Run: EODHD_API_KEY=... python scripts/moon_t_sides.py      (RULINGS_SELFTEST=1 skips the network and checks the logic)
 """
@@ -182,20 +181,26 @@ def build(lists: dict[str, pd.DataFrame]) -> tuple[pd.DataFrame, pd.DataFrame, l
         add("ITC " + ("direct" if x.tier == "N" else "GLEIF parent"), "itc_" + x.kind.lower(), f"{x.inv}:{x.kind}", x.inv, x.date,
             x.role, x.name, "direct" if x.tier == "N" else "B2", x.exchange, x.code,
             x.tier == "N" or dated.get((x.inv, x.kind, x.role, x.name), False))
-    sides = pd.DataFrame(rows)
-    # EU judgments: candidates only (outside the draft's scope)
-    eu_rows = []
+    # EU judgments (rule 2b, pooled from 29 November 2026); GLEIF links dated as for the ITC
     if (EU / "parties_resolved.csv").exists():
         e = pd.read_csv(EU / "parties_resolved.csv", dtype=str, keep_default_na=False)
+        ed = EU / "gleif_link_dates.csv"
+        edated = {}
+        if ed.exists():
+            d = pd.read_csv(ed, dtype=str, keep_default_na=False)
+            edated = {(a, b): f == "True" for a, b, f in zip(d["celex"], d["name"], d["in_force"])}
         for x in e[e["tier"] != ""].itertuples(index=False):
-            if x.exchange in BENCH:
-                ln, issuer = lines_for(x.exchange, x.code, by_line, by_isin)
-                eu_rows.append(dict(forum="eu", ruling=x.celex, date=x.date, name=x.name, tier="direct" if x.tier == "N" else "B2",
-                                    issuer=issuer, lines=ln, trademark=x.trademark))
-    return sides, pd.DataFrame(eu_rows), [f"{k} ({v})" for k, v in notes.items()]
+            if x.exchange not in BENCH:
+                k = f"EU: exchange without a benchmark ({x.exchange})"
+                notes[k] = notes.get(k, 0) + 1
+                continue
+            add("EU " + ("direct" if x.tier == "N" else "GLEIF parent"), "eu", x.celex, "", x.date, "party", x.name,
+                "direct" if x.tier == "N" else "B2", x.exchange, x.code, x.tier == "N" or edated.get((x.celex, x.name), False))
+    sides = pd.DataFrame(rows)
+    return sides, [f"{k} ({v})" for k, v in notes.items()]
 
 
-def summary(sides: pd.DataFrame, eu: pd.DataFrame, notes: list[str]) -> list[str]:
+def summary(sides: pd.DataFrame, notes: list[str]) -> list[str]:
     home = sides["lines"].str.split(";").str[0].str.split(":").str[0]
     L = ["# Moon-T eligible sides (counts only; no prices)\n\n",
          f"Rows: {len(sides)}; distinct issuers: {sides['issuer'].nunique()}; distinct (issuer, decision date): "
@@ -209,9 +214,6 @@ def summary(sides: pd.DataFrame, eu: pd.DataFrame, notes: list[str]) -> list[str
          f"\nUS lines given a home-market line by ISIN: {int(((home != 'US') & sides['lines'].str.contains('US:')).sum())}. "
          f"Rows with a GLEIF link but no start date (excluded from the confirmatory sample): {(sides['link_dated'] == 'False').sum()}.\n\n",
          "Not added: " + ("; ".join(notes) or "none") + ".\n\n",
-         f"EU judgments (outside the draft's scope; candidates only): {len(eu)} party-events, "
-         f"{eu[['issuer', 'date']].drop_duplicates().shape[0] if len(eu) else 0} distinct (issuer, date); "
-         f"trademark cases {int((eu['trademark'] == 'True').sum()) if len(eu) else 0}.\n\n",
          "PTAB parties are not yet included: they await the USPTO key.\n"]
     return L
 
@@ -220,13 +222,11 @@ def main() -> None:
     lists = {ex: symbol_list(ex) for ex in EXCHANGES}
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "bench_check.md").write_text("".join(bench_check(lists)))
-    sides, eu, notes = build(lists)
+    sides, notes = build(lists)
     sides.drop(columns="source").to_csv(OUT / "sides.csv", index=False)
     sides.to_csv(OUT / "sides_with_source.csv", index=False)
-    if len(eu):
-        eu.to_csv(OUT / "sides_eu_candidates.csv", index=False)
-    (OUT / "sides_summary.md").write_text("".join(summary(sides, eu, notes)))
-    log(f"sides: {len(sides)} rows, {sides['issuer'].nunique()} issuers; EU candidates {len(eu)}")
+    (OUT / "sides_summary.md").write_text("".join(summary(sides, notes)))
+    log(f"sides: {len(sides)} rows, {sides['issuer'].nunique()} issuers")
 
 
 if __name__ == "__main__":
