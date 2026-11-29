@@ -1,0 +1,100 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  court-monitor watchdog (phase 1, step 1): hourly checks on Project Air's capture in
+  phykit/act-trigger, with email alerts. Expected cost: well under US$1 a month.
+
+Parameters:
+  AlertEmail:
+    Type: String
+    Description: Address that receives alerts (confirm the SNS subscription email once).
+
+Resources:
+  AlertTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: court-monitor-alerts
+      Subscription:
+        - Protocol: email
+          Endpoint: !Ref AlertEmail
+
+  WatchdogFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: court-monitor-watchdog
+      CodeUri: watchdog/
+      Handler: app.handler
+      Runtime: python3.12
+      Architectures: [arm64]
+      MemorySize: 128
+      Timeout: 60
+      Environment:
+        Variables:
+          TOPIC_ARN: !Ref AlertTopic
+          STATE_PARAM: /court-monitor/watchdog-state
+          TOKEN_PARAM: /court-monitor/github-token
+      Policies:
+        - SNSPublishMessagePolicy:
+            TopicName: !GetAtt AlertTopic.TopicName
+        - Statement:
+            - Effect: Allow
+              Action: [ssm:GetParameter, ssm:PutParameter]
+              Resource:
+                - !Sub arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter/court-monitor/watchdog-state
+                - !Sub arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter/court-monitor/github-token
+      Events:
+        Hourly:
+          Type: ScheduleV2
+          Properties:
+            Name: court-monitor-hourly
+            ScheduleExpression: rate(1 hour)
+        WeeklyHeartbeat:
+          Type: ScheduleV2
+          Properties:
+            Name: court-monitor-heartbeat
+            ScheduleExpression: cron(0 8 ? * MON *)
+            ScheduleExpressionTimezone: Europe/London
+            Input: '{"heartbeat": true}'
+
+  WatchdogLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: /aws/lambda/court-monitor-watchdog
+      RetentionInDays: 30
+
+  # The watchdog watching itself: errors, and silence (no invocation for three hours).
+  WatchdogErrorsAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: court-monitor-watchdog-errors
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions: [{Name: FunctionName, Value: !Ref WatchdogFunction}]
+      Statistic: Sum
+      Period: 3600
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: [!Ref AlertTopic]
+
+  WatchdogSilentAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: court-monitor-watchdog-silent
+      Namespace: AWS/Lambda
+      MetricName: Invocations
+      Dimensions: [{Name: FunctionName, Value: !Ref WatchdogFunction}]
+      Statistic: Sum
+      Period: 3600
+      EvaluationPeriods: 3
+      Threshold: 1
+      ComparisonOperator: LessThanThreshold
+      TreatMissingData: breaching
+      AlarmActions: [!Ref AlertTopic]
+
+Outputs:
+  FunctionName:
+    Value: !Ref WatchdogFunction
+  TopicArn:
+    Value: !Ref AlertTopic

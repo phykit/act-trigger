@@ -1,0 +1,60 @@
+# Deploys the court-monitor watchdog (monitor/) to AWS eu-west-2. Started by hand only.
+# Uses GitHub OIDC: no AWS keys are stored in GitHub. Setup steps are in monitor/README.md.
+name: monitor-deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "deploy, test-alert (send one test email), or check-now (run the checks once)"
+        type: choice
+        options: [deploy, test-alert, check-now]
+        default: deploy
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: monitor-deploy
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: eu-west-2
+      - name: Unit tests
+        if: inputs.action == 'deploy'
+        run: python -m unittest discover -s monitor/tests -v
+      - uses: aws-actions/setup-sam@v2
+        if: inputs.action == 'deploy'
+        with:
+          use-installer: true
+      - name: Deploy
+        if: inputs.action == 'deploy'
+        working-directory: monitor
+        env:
+          ALERT_EMAIL: ${{ vars.ALERT_EMAIL }}
+        run: |
+          test -n "$ALERT_EMAIL" || { echo "Set the ALERT_EMAIL repository variable first"; exit 1; }
+          sam build
+          sam deploy --stack-name court-monitor --resolve-s3 --capabilities CAPABILITY_IAM \
+            --parameter-overrides AlertEmail="$ALERT_EMAIL" \
+            --no-confirm-changeset --no-fail-on-empty-changeset
+      - name: Send a test alert
+        if: inputs.action == 'test-alert'
+        run: |
+          aws lambda invoke --function-name court-monitor-watchdog \
+            --cli-binary-format raw-in-base64-out --payload '{"test": true}' out.json
+          cat out.json
+      - name: Run the checks once
+        if: inputs.action == 'check-now'
+        run: |
+          aws lambda invoke --function-name court-monitor-watchdog out.json
+          cat out.json
