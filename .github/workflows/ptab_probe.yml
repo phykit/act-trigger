@@ -1,0 +1,47 @@
+# PTAB counts-only probe: ODP PTAB v3 final written decisions, parties resolved to listed lines; no prices kept.
+# Needs EODHD_API_KEY and USPTO_API_KEY; exits cleanly with a note while USPTO_API_KEY is absent.
+name: ptab-probe
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [resolver-probe]
+    paths:
+      - "scripts/ptab_probe.py"
+      - ".github/workflows/ptab_probe.yml"
+      - "data/ptab/ptab_trigger.txt"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      EODHD_API_KEY: ${{ secrets.EODHD_API_KEY }}
+      USPTO_API_KEY: ${{ secrets.USPTO_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pandas numpy scipy requests lxml
+      - name: PTAB probe
+        run: |
+          mkdir -p data/ptab data/itc
+          if [ -z "$USPTO_API_KEY" ]; then echo "USPTO_API_KEY missing: probe prepared, not run"; exit 0; fi
+          set -o pipefail
+          python scripts/ptab_probe.py 2>&1 | tee data/ptab/ptab_probe.log
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ptab/ 2>/dev/null || exit 0
+          git commit -m "PTAB probe $(date -u +%FT%H:%MZ) [skip ci]" || exit 0
+          ok=0; for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { ok=1; break; }; sleep 10; done; [ "$ok" = 1 ] || exit 1
