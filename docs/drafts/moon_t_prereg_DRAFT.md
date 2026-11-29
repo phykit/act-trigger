@@ -31,14 +31,16 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
    - **C, AI resolution.** Two independent AI coders, blind to prices, each citing a source document dated before day 0; accepted only if both name the same listed parent.
 5. Where tiers disagree, the highest tier wins (A, then B1, then B2, then C), and the disagreement is counted.
 6. **Calibration events.** Any (ticker, day 0) that appears among Moon run 4's 37 events or Earth v2's reacting events (either arm) is a calibration event. Calibration events are reported but excluded from every confirmatory statistic.
-7. **Security master and prices.** EDGAR's current company list plus EODHD's active and delisted US lists, matched on normalised name and listing dates; daily prices from EODHD. A company or parent listed only outside the US is out of scope; US OTC and ADR lines are in scope, subject to the cost gate.
-8. One event per (ticker, day 0); the overlap rule of Tide item 5 applies.
+7. **Security master and prices (amended 29 November 2026 by operator decision, before any price was read).** EDGAR's current company list plus EODHD's active and delisted lists for US, LSE, Xetra, Euronext Paris and Amsterdam, SIX, Korea (KO and KQ), Tokyo, Hong Kong, Taiwan, Shanghai and Shenzhen, matched on normalised name and listing dates; daily prices from EODHD. Each event uses one line per issuer: the home-market primary listing where it traded on day 0, otherwise the US line (including OTC and ADR lines). Returns are in the line's own currency; no currency hedge is applied.
+8. One event per (issuer, day 0), whichever line rule 7 selects; the overlap rule of Tide item 5 applies.
+8a. **Benchmarks.** Each line's market model, screen and hedge use its own market's benchmark, fixed here: US SPY; LSE ISF (FTSE 100); Xetra EXS1 (DAX); Paris CAC 40 ETF; Amsterdam IAEX (AEX); SIX CSSMI (SMI); KO KODEX 200; KQ KOSDAQ 150 ETF; Tokyo 1306 (TOPIX); Hong Kong 2800 (Tracker Fund); Taiwan 0050; Shanghai 510300 (CSI 300); Shenzhen 159919 (CSI 300). If a fund's EODHD history does not cover the estimation window, the market's headline index on EODHD (.INDX) is used instead, and the substitution is reported.
+8b. **Day 0 across time zones.** Day 0 is the first session of the line's own market that opens after the decision is published: the decision date itself for US lines and for European lines on EU judgments (delivered in the Luxembourg morning); the next local session for Asian lines on US-dated ITC and US court decisions, and for any line where the decision date is not a local trading day.
 
 ## Definitions
 
-9. **Market model, sigma, timing and screens.** As Tide items 1 and 2 (two-day reaction R = AR(0) + AR(+1); z = R / (sigma x sqrt 2); reacting if |z| >= 2; SPY within plus or minus 2% on both days; no 8-K item 2.02 within two business days). Entry at the close of day +1 for every court, because no historical source timestamps the decisions.
-10. **Gross return.** G = sign(R) x CAR(+2, +6), beta-hedged with SPY.
-11. **Cost.** The cost gate (`prereg/cost_gate_prereg.md`) as Tide item 5: N = G minus twice the Corwin and Schultz spread on the stock and |beta| times twice SPY's.
+9. **Market model, sigma, timing and screens.** As Tide items 1 and 2 (two-day reaction R = AR(0) + AR(+1); z = R / (sigma x sqrt 2); reacting if |z| >= 2; the line's benchmark (rule 8a) within plus or minus 2% on both days; for US filers, no 8-K item 2.02 within two business days; for other issuers, no results announcement on EODHD's earnings calendar within two local sessions). Entry at the close of day +1 for every court, because no historical source timestamps the decisions.
+10. **Gross return.** G = sign(R) x CAR(+2, +6), beta-hedged with the line's benchmark (rule 8a).
+11. **Cost.** The cost gate (`prereg/cost_gate_prereg.md`) as Tide item 5: N = G minus twice the Corwin and Schultz spread on the stock and |beta| times twice the benchmark's.
 12. **Volatility-scaled net return (the tradeable statistic).** SN = N / (sigma x sqrt 5), with sigma the stock's trailing 60-day residual volatility lagged one day. This is the return of a position sized to equal risk across events.
 13. **Reference dispersion.** The standard deviation of the scaled five-day residual return over the same companies' non-event days (the control days of Tide item 6), computed before any event return. It sets the event count required by rule 16.
 
@@ -51,7 +53,7 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
 17. **Support.** Mean SN above zero; Holm-adjusted p below 0.05; median SN above zero; mean SN after removing the largest 5% of events above zero; at least n* confirmatory reacting events with costs.
 18. **SUPPORT (GROSS ONLY)**, **Kill**, **Unscorable** (fewer than n* events) and **Inconclusive**: as Tide.
 19. **Holdout and forward.** A Support goes to paper trading only if the holdout's mean SN is also above zero. From the day this specification is frozen, the resolver runs inside Air, and every forward parent event is logged with its quoted spread and borrow availability from an Interactive Brokers paper account.
-20. **Variants reported, never deciding.** By forum (Supreme Court, Federal Circuit, ITC initial determination, ITC final determination); ITC Presidential-review end; directly listed parties versus parent-resolved parties; long-only; raw (unscaled) mean N; by tier (A, B1, B2, C); by court; calibration events alone; GLEIF links without start dates; bootstrap clustered by parent firm; at most five events per parent.
+20. **Variants reported, never deciding.** US lines only (the rule before the 29 November amendment); by forum (Supreme Court, Federal Circuit, ITC initial determination, ITC final determination); ITC Presidential-review end; directly listed parties versus parent-resolved parties; long-only; raw (unscaled) mean N; by tier (A, B1, B2, C); by court; calibration events alone; GLEIF links without start dates; bootstrap clustered by parent firm; at most five events per parent.
 
 ## Known limitations (stated before the run)
 
@@ -65,6 +67,7 @@ Every event in items 1 and 2 is a calibration event (rule 6) and is excluded fro
 - ADR and OTC lines found through OpenFIGI are thin; spreads are within the cost gate, but borrow is often unavailable. The long-only variant shows what survives without shorts.
 - Concentration: a few parents (for example Dr. Reddy's and Alphabet) carry many events, which clustering by date does not address. Reported, never deciding: a bootstrap clustered by parent firm, and the result with at most five events per parent.
 - Shortfall: if confirmatory reacting events fall below n*, the result is Unscorable. delta is not relaxed and no resolver tier is added after any price is read.
+- Home-market lines (rule 7, amended 29 November 2026): returns are unhedged for currency; benchmark funds differ in tracking quality by market; Asian lines react a session later than US lines to US decisions, so overnight news can intrude. Reported, never deciding: US lines only, the original rule.
 - Rule 16a requires a closing price on day 0 and on 260 trading days before it; the 28 November count checked only that the line traded on the ruling date, so the confirmatory count under 16a will be lower.
 
 ## Operator inputs (required before freezing)
