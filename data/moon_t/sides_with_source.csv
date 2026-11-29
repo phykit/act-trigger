@@ -540,8 +540,8 @@ ITC direct,itc_id,337-1145:ID,337-1145,2020-07-06,Respondent,"Evolus, Inc.",dire
 ITC direct,itc_fd,337-1145:FD,337-1145,2020-12-16,Respondent,"Evolus, Inc.",direct,US30052C1071,US:EOLS,1570562,,,,True
 ITC direct,itc_id,337-1451:ID,337-1451,2026-05-15,Complainant,Seiko Epson Corporation,direct,JP3414750004,US:SEKEF,,,,,True
 ITC direct,itc_fd,337-1451:FD,337-1451,2026-09-23,Complainant,Seiko Epson Corporation,direct,JP3414750004,US:SEKEF,,,,,True
-ITC GLEIF parent,itc_id,337-1199:ID,337-1199,2021-05-14,Respondent,Philip Morris Products S.A.,B2,US7181721090,US:PM,1413329,,,,False
-ITC GLEIF parent,itc_fd,337-1199:FD,337-1199,2021-09-29,Respondent,Philip Morris Products S.A.,B2,US7181721090,US:PM,1413329,,,,False
+ITC GLEIF parent,itc_id,337-1199:ID,337-1199,2021-05-14,Respondent,Philip Morris Products S.A.,B2,US7181721090,US:PM,1413329,,,,True
+ITC GLEIF parent,itc_fd,337-1199:FD,337-1199,2021-09-29,Respondent,Philip Morris Products S.A.,B2,US7181721090,US:PM,1413329,,,,True
 ITC direct,itc_id,337-1073:ID,337-1073,2018-11-13,Respondent,"Aisin Seiki Co., Ltd.",direct,US00956Q1067,US:ASEKY,,,,,True
 ITC direct,itc_id,337-1073:ID,337-1073,2018-11-13,Respondent,"Honda Motor Co., Ltd.",direct,US4381283088,US:HMC,715153,,,,True
 ITC direct,itc_id,337-1073:ID,337-1073,2018-11-13,Respondent,Toyota Motor Corporation,direct,US8923313071,US:TM,1094517,,,,True
@@ -549,9 +549,9 @@ ITC direct,itc_fd,337-1073:FD,337-1073,2019-07-19,Respondent,"Aisin Seiki Co., L
 ITC direct,itc_fd,337-1073:FD,337-1073,2019-07-19,Respondent,"Honda Motor Co., Ltd.",direct,US4381283088,US:HMC,715153,,,,True
 ITC direct,itc_fd,337-1073:FD,337-1073,2019-07-19,Respondent,Toyota Motor Corporation,direct,US8923313071,US:TM,1094517,,,,True
 ITC direct,itc_id,337-1081:ID,337-1081,2018-12-19,Respondent,Lowe's Companies,direct,US5486611073,US:LOW,60667,,,,True
-ITC GLEIF parent,itc_id,337-1081:ID,337-1081,2018-12-19,Complainant,Philips Lighting Holding B.V.,B2,US82670P1012,US:PHPPY,,,,,False
+ITC GLEIF parent,itc_id,337-1081:ID,337-1081,2018-12-19,Complainant,Philips Lighting Holding B.V.,B2,US82670P1012,US:PHPPY,,,,,True
 ITC direct,itc_fd,337-1081:FD,337-1081,2019-07-01,Respondent,Lowe's Companies,direct,US5486611073,US:LOW,60667,,,,True
-ITC GLEIF parent,itc_fd,337-1081:FD,337-1081,2019-07-01,Complainant,Philips Lighting Holding B.V.,B2,US82670P1012,US:PHPPY,,,,,False
+ITC GLEIF parent,itc_fd,337-1081:FD,337-1081,2019-07-01,Complainant,Philips Lighting Holding B.V.,B2,US82670P1012,US:PHPPY,,,,,True
 ITC direct,itc_id,337-1088:ID,337-1088,2019-02-14,Complainant,Caterpillar Inc.,direct,US1491231015,US:CAT,18230,,,,True
 ITC direct,itc_fd,337-1088:FD,337-1088,2019-06-27,Complainant,Caterpillar Inc.,direct,US1491231015,US:CAT,18230,,,,True
 ITC direct,itc_id,337-1003:ID,337-1003,2017-09-29,Complainant,"Aspen Aerogels, Inc.",direct,US04523Y1055,US:ASPN,1145986,,,,True
@@ -751,7 +751,7 @@ ITC direct,itc_fd,337-945:FD,337-945,2017-05-04,Respondent,"Arista Networks, Inc
 ITC direct,itc_id,337-956:ID,337-956,2016-05-27,Complainant,Baxalta Incorporated,direct,US:BXLT,US:BXLT,,,,,True
 ITC direct,itc_id,337-956:ID,337-956,2016-05-27,Respondent,Novo Nordisk A/S,direct,US6701002056,US:NVO,353278,,,,True
 ITC direct,itc_id,337-956:ID,337-956,2016-05-27,Complainant,Baxter International Inc.,direct,US0718131099,US:BAX,10456,,,,True
-ITC GLEIF parent,itc_id,337-956:ID,337-956,2016-05-27,Complainant,Baxalta US Inc.,B2,US:BXLT,US:BXLT,,,,,False
+ITC GLEIF parent,itc_id,337-956:ID,337-956,2016-05-27,Complainant,Baxalta US Inc.,B2,US:BXLT,US:BXLT,,,,,True
 ITC direct,itc_id,337-939:ID,337-939,2015-12-16,Complainant,RealD Inc.,direct,US:RLD,US:RLD,,,,,True
 ITC direct,itc_id,337-947:ID,337-947,2016-07-29,Respondent,"Unity Opto Technology Co., Ltd.",direct,TW0002499001,TW:2499,,,,,True
 ITC direct,itc_id,337-947:ID,337-947,2016-07-29,Complainant,"Cree, Inc.",direct,US9778521024,US:CREE;US:WOLF_old2,,,,,True
@@ -804,23 +804,23 @@ ITC direct,itc_id,337-1267:ID,337-1267,2022-08-12,Respondent,Bayerische Motoren 
 ITC direct,itc_id,337-1267:ID,337-1267,2022-08-12,Respondent,General Motors LLC,direct,US37045V1008,US:GM,1467858,,,,True
 ITC direct,itc_fd,337-1267:FD,337-1267,2022-12-07,Respondent,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
 ITC direct,itc_fd,337-1267:FD,337-1267,2022-12-07,Respondent,General Motors LLC,direct,US37045V1008,US:GM,1467858,,,,True
-ITC GLEIF parent,itc_id,337-1351:ID,337-1351,2024-01-09,Complainant,"Samsung Display Co., Ltd.",B2,US00152K2006,US:AKA,1865107,,,,False
-ITC GLEIF parent,itc_fd,337-1351:FD,337-1351,2025-03-19,Complainant,"Samsung Display Co., Ltd.",B2,US00152K2006,US:AKA,1865107,,,,False
+ITC GLEIF parent,itc_id,337-1351:ID,337-1351,2024-01-09,Complainant,"Samsung Display Co., Ltd.",B2,US00152K2006,US:AKA,1865107,,,,True
+ITC GLEIF parent,itc_fd,337-1351:FD,337-1351,2025-03-19,Complainant,"Samsung Display Co., Ltd.",B2,US00152K2006,US:AKA,1865107,,,,True
 ITC direct,itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,Hanwha Solutions Corporation,direct,KR7009830001,KO:009830,,,,,True
-ITC GLEIF parent,itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,Recurrent Energy SH Proco LLC,B2,CA1366351098,US:CSIQ,1375877,,,,False
-ITC GLEIF parent,itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,Hanwha Q CELLS USA Inc. ,B2,US00152K2006,US:AKA,1865107,,,,False
+ITC GLEIF parent,itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,Recurrent Energy SH Proco LLC,B2,CA1366351098,US:CSIQ,1375877,,,,True
+ITC GLEIF parent,itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,Hanwha Q CELLS USA Inc. ,B2,US00152K2006,US:AKA,1865107,,,,True
 ITC direct,itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,Canadian Solar (USA) Inc.,direct,CA1366351098,US:CSIQ,1375877,,,,True
 ITC direct,itc_id,337-1271:ID,337-1271,2022-09-01,Respondent,"Ningbo Boway Alloy Material Co., Ltd.",direct,CNE100000ZK1,SHG:601137,,,,,True
 ITC direct,itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,Hanwha Solutions Corporation,direct,KR7009830001,KO:009830,,,,,True
-ITC GLEIF parent,itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,Recurrent Energy SH Proco LLC,B2,CA1366351098,US:CSIQ,1375877,,,,False
-ITC GLEIF parent,itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,Hanwha Q CELLS USA Inc. ,B2,US00152K2006,US:AKA,1865107,,,,False
+ITC GLEIF parent,itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,Recurrent Energy SH Proco LLC,B2,CA1366351098,US:CSIQ,1375877,,,,True
+ITC GLEIF parent,itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,Hanwha Q CELLS USA Inc. ,B2,US00152K2006,US:AKA,1865107,,,,True
 ITC direct,itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,Canadian Solar (USA) Inc.,direct,CA1366351098,US:CSIQ,1375877,,,,True
 ITC direct,itc_fd,337-1271:FD,337-1271,2023-02-27,Respondent,"Ningbo Boway Alloy Material Co., Ltd.",direct,CNE100000ZK1,SHG:601137,,,,,True
 ITC direct,itc_id,337-1424:ID,337-1424,2026-07-01,Complainant,"DuPont de Nemours, Inc.",direct,US26614N2018,US:DD,1666700,,,,True
-ITC GLEIF parent,itc_id,337-1424:ID,337-1424,2026-07-01,Complainant,"DuPont Specialty Products USA, LLC",B2,US26614N2018,US:DD,1666700,,,,False
+ITC GLEIF parent,itc_id,337-1424:ID,337-1424,2026-07-01,Complainant,"DuPont Specialty Products USA, LLC",B2,US26614N2018,US:DD,1666700,,,,True
 ITC direct,itc_id,337-1429:ID,337-1429,2026-08-14,Respondent,Lenovo (United States) Inc.,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
 ITC direct,itc_id,337-1429:ID,337-1429,2026-08-14,Respondent,Dell Technologies Inc.,direct,US24703L2025,US:DELL,1571996,,,,True
-ITC GLEIF parent,itc_id,337-1429:ID,337-1429,2026-08-14,Respondent,Dell Products L.P.,B2,US24703L2025,US:DELL,1571996,,,,False
+ITC GLEIF parent,itc_id,337-1429:ID,337-1429,2026-08-14,Respondent,Dell Products L.P.,B2,US24703L2025,US:DELL,1571996,,,,True
 ITC direct,itc_id,337-837:ID,337-837,2013-07-18,Complainant,LSI Corporation,direct,US:LSI1,US:LSI1,,,,,True
 ITC direct,itc_id,337-837:ID,337-837,2013-07-18,Respondent,"Funai Electric Co., Ltd.",direct,US:FUAIF,US:FUAIF,,,,,True
 ITC direct,itc_id,337-837:ID,337-837,2013-07-18,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
@@ -828,9 +828,9 @@ ITC direct,itc_fd,337-837:FD,337-837,2014-03-04,Complainant,LSI Corporation,dire
 ITC direct,itc_fd,337-837:FD,337-837,2014-03-04,Respondent,"Funai Electric Co., Ltd.",direct,US:FUAIF,US:FUAIF,,,,,True
 ITC direct,itc_fd,337-837:FD,337-837,2014-03-04,Respondent,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
 ITC direct,itc_id,337-874:ID,337-874,2013-07-05,Respondent,"Hasbro, Inc.",direct,US4180561072,US:HAS,46080,,,,True
-ITC GLEIF parent,itc_id,337-874:ID,337-874,2013-07-05,Respondent,"Diageo North America, Inc.",B2,US25243Q2057,US:DEO,835403,,,,False
+ITC GLEIF parent,itc_id,337-874:ID,337-874,2013-07-05,Respondent,"Diageo North America, Inc.",B2,US25243Q2057,US:DEO,835403,,,,True
 ITC direct,itc_fd,337-874:FD,337-874,2013-08-06,Respondent,"Hasbro, Inc.",direct,US4180561072,US:HAS,46080,,,,True
-ITC GLEIF parent,itc_fd,337-874:FD,337-874,2013-08-06,Respondent,"Diageo North America, Inc.",B2,US25243Q2057,US:DEO,835403,,,,False
+ITC GLEIF parent,itc_fd,337-874:FD,337-874,2013-08-06,Respondent,"Diageo North America, Inc.",B2,US25243Q2057,US:DEO,835403,,,,True
 ITC direct,itc_id,337-3555:ID,337-3555,2022-05-03,Complainant,ADT LLC,direct,US00090Q1031,US:ADT;US:ADT_old,1703056,,,,True
 ITC direct,itc_fd,337-3555:FD,337-3555,2022-06-08,Complainant,ADT LLC,direct,US00090Q1031,US:ADT;US:ADT_old,1703056,,,,True
 ITC direct,itc_id,337-1000:ID,337-1000,2017-05-26,Respondent,Alibaba Group Holding Ltd.,direct,US01609W1027,US:BABA,1577552,,,,True
@@ -901,9 +901,9 @@ ITC direct,itc_fd,337-1200:FD,337-1200,2021-11-10,Respondent,Roku Inc.,direct,US
 ITC direct,itc_id,337-1393:ID,337-1393,2025-09-08,Complainant,Samsara Inc.,direct,US79589L1061,US:IOT,1642896,,,,True
 ITC direct,itc_fd,337-1393:FD,337-1393,2026-02-05,Complainant,Samsara Inc.,direct,US79589L1061,US:IOT,1642896,,,,True
 ITC direct,itc_id,337-1362:ID,337-1362,2024-03-15,Complainant,"West Pharmaceutical Services, Inc.",direct,US9553061055,US:WST,105770,,,,True
-ITC GLEIF parent,itc_id,337-1362:ID,337-1362,2024-03-15,Complainant,"West Pharma. Services IL, Ltd.",B2,US9553061055,US:WST,105770,,,,False
+ITC GLEIF parent,itc_id,337-1362:ID,337-1362,2024-03-15,Complainant,"West Pharma. Services IL, Ltd.",B2,US9553061055,US:WST,105770,,,,True
 ITC direct,itc_fd,337-1362:FD,337-1362,2025-02-03,Complainant,"West Pharmaceutical Services, Inc.",direct,US9553061055,US:WST,105770,,,,True
-ITC GLEIF parent,itc_fd,337-1362:FD,337-1362,2025-02-03,Complainant,"West Pharma. Services IL, Ltd.",B2,US9553061055,US:WST,105770,,,,False
+ITC GLEIF parent,itc_fd,337-1362:FD,337-1362,2025-02-03,Complainant,"West Pharma. Services IL, Ltd.",B2,US9553061055,US:WST,105770,,,,True
 ITC direct,itc_id,337-1400:ID,337-1400,2025-07-10,Respondent,Arashi Vision (U.S.) LLC d/b/a Insta360 ,direct,SHG:688775,SHG:688775,,,,,True
 ITC direct,itc_id,337-1400:ID,337-1400,2025-07-10,Respondent,Arashi Vision Inc. d/b/a Insta360,direct,SHG:688775,SHG:688775,,,,,True
 ITC direct,itc_id,337-1400:ID,337-1400,2025-07-10,Complainant,"GoPro, Inc.",direct,US38268T1034,US:GPRO,1500435,,,,True
@@ -927,37 +927,37 @@ ITC direct,itc_fd,337-1402:FD,337-1402,2025-09-18,Respondent,"VinFast Auto, LLC"
 ITC direct,itc_fd,337-1402:FD,337-1402,2025-09-18,Complainant,ArcelorMittal,direct,US03938L2034,US:MT,1243429,,,,True
 ITC direct,itc_fd,337-1402:FD,337-1402,2025-09-18,Respondent,VinFast Auto Ltd.,direct,SGXZ55111462,US:VFS,1913510,,,,True
 ITC direct,itc_id,337-1439:ID,337-1439,2026-08-07,Complainant,Syensqo SA,direct,US:SHBBF,US:SHBBF,,,,,True
-ITC GLEIF parent,itc_id,337-1439:ID,337-1439,2026-08-07,Complainant,"Syensqo Specialty Polymers, USA LLC",B2,US:SVYSF,US:SVYSF,930826,,,,False
-ITC GLEIF parent,itc_id,337-1439:ID,337-1439,2026-08-07,Complainant,Syensqo Specialty Polymers Italy S.P.A.,B2,US:SVYSF,US:SVYSF,930826,,,,False
+ITC GLEIF parent,itc_id,337-1439:ID,337-1439,2026-08-07,Complainant,"Syensqo Specialty Polymers, USA LLC",B2,US:SVYSF,US:SVYSF,930826,,,,True
+ITC GLEIF parent,itc_id,337-1439:ID,337-1439,2026-08-07,Complainant,Syensqo Specialty Polymers Italy S.P.A.,B2,US:SVYSF,US:SVYSF,930826,,,,True
 ITC direct,itc_id,337-1439:ID,337-1439,2026-08-07,Respondent,"Zhejiang Juhua Co., Ltd.",direct,CNE000000WQ6,SHG:600160,,,,,True
 ITC direct,itc_id,337-1377:ID,337-1377,2024-12-06,Complainant,Eli Lilly and Company,direct,US5324571083,US:LLY,59478,,,,True
 ITC direct,itc_fd,337-1377:FD,337-1377,2025-04-09,Complainant,Eli Lilly and Company,direct,US5324571083,US:LLY,59478,,,,True
-ITC GLEIF parent,itc_id,337-1389:ID,337-1389,2025-02-26,Respondent,Dell Products L.P.,B2,US24703L2025,US:DELL,1571996,,,,False
+ITC GLEIF parent,itc_id,337-1389:ID,337-1389,2025-02-26,Respondent,Dell Products L.P.,B2,US24703L2025,US:DELL,1571996,,,,True
 ITC direct,itc_id,337-1389:ID,337-1389,2025-02-26,Respondent,Dell Technologies Inc.,direct,US24703L2025,US:DELL,1571996,,,,True
 ITC direct,itc_id,337-1389:ID,337-1389,2025-02-26,Respondent,ASUSTek Computer Inc.,direct,US04648R6053,US:ASUUY,,,,,True
 ITC direct,itc_id,337-1389:ID,337-1389,2025-02-26,Respondent,Acer Inc.,direct,US:ACEYY,US:ACEYY,,,,,True
-ITC GLEIF parent,itc_fd,337-1389:FD,337-1389,2025-04-28,Respondent,Dell Products L.P.,B2,US24703L2025,US:DELL,1571996,,,,False
+ITC GLEIF parent,itc_fd,337-1389:FD,337-1389,2025-04-28,Respondent,Dell Products L.P.,B2,US24703L2025,US:DELL,1571996,,,,True
 ITC direct,itc_fd,337-1389:FD,337-1389,2025-04-28,Respondent,Dell Technologies Inc.,direct,US24703L2025,US:DELL,1571996,,,,True
 ITC direct,itc_fd,337-1389:FD,337-1389,2025-04-28,Respondent,ASUSTek Computer Inc.,direct,US04648R6053,US:ASUUY,,,,,True
 ITC direct,itc_fd,337-1389:FD,337-1389,2025-04-28,Respondent,Acer Inc.,direct,TW0002353000,TW:2353,,,,,True
 ITC direct,itc_id,337-1426:ID,337-1426,2026-01-21,Complainant,"Cricut, Inc.",direct,US22658D1000,US:CRCT,1828962,,,,True
 ITC direct,itc_fd,337-1426:FD,337-1426,2026-07-07,Complainant,"Cricut, Inc.",direct,US22658D1000,US:CRCT,1828962,,,,True
 ITC direct,itc_id,337-1379:ID,337-1379,2025-01-29,Complainant,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
-ITC GLEIF parent,itc_id,337-1379:ID,337-1379,2025-01-29,Respondent,"Amazon.com Services, LLC",B2,US0231351067,US:AMZN,1018724,,,,False
+ITC GLEIF parent,itc_id,337-1379:ID,337-1379,2025-01-29,Respondent,"Amazon.com Services, LLC",B2,US0231351067,US:AMZN,1018724,,,,True
 ITC direct,itc_id,337-1379:ID,337-1379,2025-01-29,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
-ITC GLEIF parent,itc_id,337-1380:ID,337-1380,2024-12-20,Respondent,"Amazon.com Services, Inc.",B2,US0231351067,US:AMZN,1018724,,,,False
+ITC GLEIF parent,itc_id,337-1380:ID,337-1380,2024-12-20,Respondent,"Amazon.com Services, Inc.",B2,US0231351067,US:AMZN,1018724,,,,True
 ITC direct,itc_id,337-1380:ID,337-1380,2024-12-20,Complainant,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
 ITC direct,itc_id,337-1380:ID,337-1380,2024-12-20,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
-ITC GLEIF parent,itc_id,337-1414:ID,337-1414,2025-12-02,Complainant,Infineon Technologies Americas Corp.,B2,US45662N1037,US:IFNNY,1107457,,,,False
-ITC GLEIF parent,itc_id,337-1414:ID,337-1414,2025-12-02,Complainant,Infineon Technologies Austria AG,B2,US45662N1037,US:IFNNY,1107457,,,,False
-ITC GLEIF parent,itc_fd,337-1414:FD,337-1414,2026-05-07,Complainant,Infineon Technologies Americas Corp.,B2,US45662N1037,US:IFNNY,1107457,,,,False
-ITC GLEIF parent,itc_fd,337-1414:FD,337-1414,2026-05-07,Complainant,Infineon Technologies Austria AG,B2,US45662N1037,US:IFNNY,1107457,,,,False
-ITC GLEIF parent,itc_id,337-1378:ID,337-1378,2025-07-11,Complainant,"Samsung Display Co., Ltd.",B2,US00152K2006,US:AKA,1865107,,,,False
+ITC GLEIF parent,itc_id,337-1414:ID,337-1414,2025-12-02,Complainant,Infineon Technologies Americas Corp.,B2,US45662N1037,US:IFNNY,1107457,,,,True
+ITC GLEIF parent,itc_id,337-1414:ID,337-1414,2025-12-02,Complainant,Infineon Technologies Austria AG,B2,US45662N1037,US:IFNNY,1107457,,,,True
+ITC GLEIF parent,itc_fd,337-1414:FD,337-1414,2026-05-07,Complainant,Infineon Technologies Americas Corp.,B2,US45662N1037,US:IFNNY,1107457,,,,True
+ITC GLEIF parent,itc_fd,337-1414:FD,337-1414,2026-05-07,Complainant,Infineon Technologies Austria AG,B2,US45662N1037,US:IFNNY,1107457,,,,True
+ITC GLEIF parent,itc_id,337-1378:ID,337-1378,2025-07-11,Complainant,"Samsung Display Co., Ltd.",B2,US00152K2006,US:AKA,1865107,,,,True
 ITC direct,itc_id,337-1378:ID,337-1378,2025-07-11,Respondent,BOE Technology Group Co. Ltd.,direct,CNE0000016L5,SHE:000725,,,,,True
-ITC GLEIF parent,itc_id,337-1376:ID,337-1376,2024-11-15,Complainant,Ericsson AB,B2,US2948216088,LSE:0IID;US:ERIC,,,,,False
+ITC GLEIF parent,itc_id,337-1376:ID,337-1376,2024-11-15,Complainant,Ericsson AB,B2,US2948216088,LSE:0IID;US:ERIC,,,,,True
 ITC direct,itc_id,337-1376:ID,337-1376,2024-11-15,Complainant,Telefonaktiebolaget LM Ericsson,direct,US2948216088,LSE:0IID;US:ERIC,,,,,True
 ITC direct,itc_id,337-1376:ID,337-1376,2024-11-15,Respondent,Lenovo (United States) Inc.,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
-ITC GLEIF parent,itc_fd,337-1376:FD,337-1376,2025-01-16,Complainant,Ericsson AB,B2,US2948216088,LSE:0IID;US:ERIC,,,,,False
+ITC GLEIF parent,itc_fd,337-1376:FD,337-1376,2025-01-16,Complainant,Ericsson AB,B2,US2948216088,LSE:0IID;US:ERIC,,,,,True
 ITC direct,itc_fd,337-1376:FD,337-1376,2025-01-16,Complainant,Telefonaktiebolaget LM Ericsson,direct,US2948216088,LSE:0IID;US:ERIC,,,,,True
 ITC direct,itc_fd,337-1376:FD,337-1376,2025-01-16,Respondent,Lenovo (United States) Inc.,direct,HK0992009065,HK:0992;US:LNVGF,,,,,True
 ITC direct,itc_id,337-1314:ID,337-1314,2023-08-08,Respondent,"Keysight Technologies, Inc.",direct,US49338L1035,US:KEYS,1601046,,,,True
@@ -988,14 +988,14 @@ ITC direct,itc_id,337-587:ID,337-587,2010-08-05,Respondent,SMC Corporation,direc
 ITC direct,itc_fd,337-587:FD,337-587,2011-03-07,Respondent,SMC Corporation,direct,JP3162600005,US:SMECF,,,,,True
 ITC direct,itc_id,337-1350:ID,337-1350,2024-01-19,Complainant,Realtek Semiconductor Corp.,direct,TW0002379005,TW:2379,,,,,True
 ITC direct,itc_id,337-1350:ID,337-1350,2024-01-19,Respondent,"Advanced Micro Devices, Inc.",direct,US0079031078,US:AMD,2488,,,,True
-ITC GLEIF parent,itc_id,337-1167:ID,337-1167,2021-06-08,Complainant,Ethicon LLC,B2,US4781601046,US:JNJ,200406,,,,False
+ITC GLEIF parent,itc_id,337-1167:ID,337-1167,2021-06-08,Complainant,Ethicon LLC,B2,US4781601046,US:JNJ,200406,,,,True
 ITC direct,itc_id,337-1167:ID,337-1167,2021-06-08,Respondent,"Intuitive Surgical Holdings, LLC",direct,US46120E6023,US:ISRG,1035267,,,,True
 ITC direct,itc_id,337-1167:ID,337-1167,2021-06-08,Respondent,Intuitive Surgical Inc.,direct,US46120E6023,US:ISRG,1035267,,,,True
-ITC GLEIF parent,itc_id,337-1167:ID,337-1167,2021-06-08,Respondent,"Intuitive Surgical Operations, Inc.",B2,US46120E6023,US:ISRG,1035267,,,,False
-ITC GLEIF parent,itc_fd,337-1167:FD,337-1167,2021-10-14,Complainant,Ethicon LLC,B2,US4781601046,US:JNJ,200406,,,,False
+ITC GLEIF parent,itc_id,337-1167:ID,337-1167,2021-06-08,Respondent,"Intuitive Surgical Operations, Inc.",B2,US46120E6023,US:ISRG,1035267,,,,True
+ITC GLEIF parent,itc_fd,337-1167:FD,337-1167,2021-10-14,Complainant,Ethicon LLC,B2,US4781601046,US:JNJ,200406,,,,True
 ITC direct,itc_fd,337-1167:FD,337-1167,2021-10-14,Respondent,"Intuitive Surgical Holdings, LLC",direct,US46120E6023,US:ISRG,1035267,,,,True
 ITC direct,itc_fd,337-1167:FD,337-1167,2021-10-14,Respondent,Intuitive Surgical Inc.,direct,US46120E6023,US:ISRG,1035267,,,,True
-ITC GLEIF parent,itc_fd,337-1167:FD,337-1167,2021-10-14,Respondent,"Intuitive Surgical Operations, Inc.",B2,US46120E6023,US:ISRG,1035267,,,,False
+ITC GLEIF parent,itc_fd,337-1167:FD,337-1167,2021-10-14,Respondent,"Intuitive Surgical Operations, Inc.",B2,US46120E6023,US:ISRG,1035267,,,,True
 ITC direct,itc_id,337-1343:ID,337-1343,2024-05-29,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
 ITC direct,itc_fd,337-1343:FD,337-1343,2024-08-30,Respondent,"Amazon.com, Inc.",direct,US0231351067,US:AMZN,1018724,,,,True
 ITC direct,itc_id,337-1076:ID,337-1076,2018-10-25,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
@@ -1005,8 +1005,8 @@ ITC direct,itc_fd,337-1076:FD,337-1076,2019-06-06,Complainant,FUJIFILM Corporati
 ITC direct,itc_fd,337-1298:FD,337-1298,2022-08-04,Respondent,"NetApp, Inc.",direct,US64110D1046,US:NTAP,1002047,,,,True
 ITC direct,itc_fd,337-522:FD,337-522,2005-10-25,Respondent,"Big Lots, Inc.",direct,US:BIGGQ,US:BIGGQ,,,,,True
 ITC direct,itc_fd,337-487:FD,337-487,2004-05-14,Complainant,Deere & Company,direct,US2441991054,US:DE,315189,,,,True
-ITC GLEIF parent,itc_id,337-1410:ID,337-1410,2025-08-29,Complainant,RAI Services Company,B2,US1104481072,US:BTI,1303523,,,,False
-ITC GLEIF parent,itc_fd,337-1410:FD,337-1410,2026-03-10,Complainant,RAI Services Company,B2,US1104481072,US:BTI,1303523,,,,False
+ITC GLEIF parent,itc_id,337-1410:ID,337-1410,2025-08-29,Complainant,RAI Services Company,B2,US1104481072,US:BTI,1303523,,,,True
+ITC GLEIF parent,itc_fd,337-1410:FD,337-1410,2026-03-10,Complainant,RAI Services Company,B2,US1104481072,US:BTI,1303523,,,,True
 ITC direct,itc_id,337-712:ID,337-712,2011-05-20,Respondent,Cablevision Systems Corp.,direct,US:CVC,US:CVC,,,,,True
 ITC direct,itc_id,337-712:ID,337-712,2011-05-20,Complainant,Verizon Communications Inc.,direct,US92343V1044,US:VZ,732712,,,,True
 ITC direct,itc_fd,337-712:FD,337-712,2011-09-20,Respondent,Cablevision Systems Corp.,direct,US:CVC,US:CVC,,,,,True
@@ -1026,9 +1026,9 @@ ITC direct,itc_id,337-1308:ID,337-1308,2023-05-18,Respondent,Apple Inc.,direct,U
 ITC direct,itc_id,337-1308:ID,337-1308,2023-05-18,Respondent,TCL Electronics Holdings Limited,direct,US:TCLHF,US:TCLHF,2073804,,,,True
 ITC direct,itc_fd,337-1308:FD,337-1308,2023-07-17,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
 ITC direct,itc_fd,337-588:FD,337-588,2008-05-14,Complainant,Fluke Corporation,direct,US:FLK,US:FLK,,,,,True
-ITC GLEIF parent,itc_id,337-1330:ID,337-1330,2023-09-15,Complainant,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+ITC GLEIF parent,itc_id,337-1330:ID,337-1330,2023-09-15,Complainant,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
 ITC direct,itc_id,337-1330:ID,337-1330,2023-09-15,Respondent,"Sonos, Inc.",direct,US83570H1086,US:SONO,1314727,,,,True
-ITC GLEIF parent,itc_fd,337-1330:FD,337-1330,2023-12-13,Complainant,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+ITC GLEIF parent,itc_fd,337-1330:FD,337-1330,2023-12-13,Complainant,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
 ITC direct,itc_fd,337-1330:FD,337-1330,2023-12-13,Respondent,"Sonos, Inc.",direct,US83570H1086,US:SONO,1314727,,,,True
 ITC direct,itc_id,337-1001:ID,337-1001,2017-05-26,Respondent,Technicolor SA,direct,US8785202040,US:TCLRY,,,,,True
 ITC direct,itc_id,337-1001:ID,337-1001,2017-05-26,Respondent,Arris International plc,direct,GB00BZ04Y379,US:ARRS,,,,,True
@@ -1040,7 +1040,7 @@ ITC direct,itc_fd,337-1001:FD,337-1001,2017-11-21,Respondent,Arris International
 ITC GLEIF parent,itc_fd,337-1001:FD,337-1001,2017-11-21,Respondent,Arris Group Inc.,B2,GB00BZ04Y379,US:ARRS,,,,,False
 ITC direct,itc_fd,337-1001:FD,337-1001,2017-11-21,Respondent,Comcast Holdings Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
 ITC direct,itc_fd,337-1001:FD,337-1001,2017-11-21,Respondent,Comcast Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
-ITC GLEIF parent,itc_fd,337-1001:FD,337-1001,2017-11-21,Complainant,Rovi Corporation,B2,US88870P1066,US:TIVO,,,,,False
+ITC GLEIF parent,itc_fd,337-1001:FD,337-1001,2017-11-21,Complainant,Rovi Corporation,B2,US88870P1066,US:TIVO,,,,,True
 ITC direct,itc_id,337-1278:ID,337-1278,2022-09-16,Complainant,Zebra Technologies Corporation,direct,US9892071054,US:ZBRA,877212,,,,True
 ITC direct,itc_fd,337-1278:FD,337-1278,2023-02-13,Complainant,Zebra Technologies Corporation,direct,US9892071054,US:ZBRA,877212,,,,True
 ITC direct,itc_id,337-1016:ID,337-1016,2017-10-23,Respondent,Techtronic Industries Co. Ltd.,direct,US:TTNDF,US:TTNDF,,,,,True
@@ -1048,11 +1048,11 @@ ITC direct,itc_fd,337-1016:FD,337-1016,2018-03-23,Respondent,Techtronic Industri
 ITC direct,itc_id,337-1012:ID,337-1012,2019-07-03,Complainant,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
 ITC direct,itc_id,337-1012:ID,337-1012,2019-07-03,Respondent,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
 ITC direct,itc_id,337-1277:ID,337-1277,2022-11-16,Respondent,Alarm.com Incorporated,direct,US0116421050,US:ALRM,1459200,,,,True
-ITC GLEIF parent,itc_id,337-1277:ID,337-1277,2022-11-16,Respondent,Ademco Inc.,B2,US76118Y1047,US:REZI,1740332,,,,False
+ITC GLEIF parent,itc_id,337-1277:ID,337-1277,2022-11-16,Respondent,Ademco Inc.,B2,US76118Y1047,US:REZI,1740332,,,,True
 ITC direct,itc_id,337-1277:ID,337-1277,2022-11-16,Respondent,"Alarm.com Holdings, Inc. ",direct,US0116421050,US:ALRM,1459200,,,,True
 ITC direct,itc_id,337-1277:ID,337-1277,2022-11-16,Respondent,"Itron, Inc.",direct,US4657411066,US:ITRI,780571,,,,True
 ITC direct,itc_fd,337-1277:FD,337-1277,2023-02-16,Respondent,Alarm.com Incorporated,direct,US0116421050,US:ALRM,1459200,,,,True
-ITC GLEIF parent,itc_fd,337-1277:FD,337-1277,2023-02-16,Respondent,Ademco Inc.,B2,US76118Y1047,US:REZI,1740332,,,,False
+ITC GLEIF parent,itc_fd,337-1277:FD,337-1277,2023-02-16,Respondent,Ademco Inc.,B2,US76118Y1047,US:REZI,1740332,,,,True
 ITC direct,itc_fd,337-1277:FD,337-1277,2023-02-16,Respondent,"Alarm.com Holdings, Inc. ",direct,US0116421050,US:ALRM,1459200,,,,True
 ITC direct,itc_fd,337-1277:FD,337-1277,2023-02-16,Respondent,"Itron, Inc.",direct,US4657411066,US:ITRI,780571,,,,True
 ITC direct,itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,Broadcom Limited,direct,US11135F1012,US:AVGO,1730168,,,,True
@@ -1066,7 +1066,7 @@ ITC direct,itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,Technicolor SA,dire
 ITC direct,itc_id,337-1010:ID,337-1010,2017-06-30,Respondent,"Arista Networks, Inc.",direct,US0404132054,US:ANET,1596532,,,,True
 ITC direct,itc_id,337-1281:ID,337-1281,2022-10-24,Complainant,"Motorola Solutions, Inc. ",direct,US6200763075,US:MSI,68505,,,,True
 ITC direct,itc_fd,337-1281:FD,337-1281,2023-03-31,Complainant,"Motorola Solutions, Inc. ",direct,US6200763075,US:MSI,68505,,,,True
-ITC GLEIF parent,itc_fd,337-1329:FD,337-1329,2025-04-08,Complainant,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+ITC GLEIF parent,itc_fd,337-1329:FD,337-1329,2025-04-08,Complainant,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
 ITC direct,itc_fd,337-1329:FD,337-1329,2025-04-08,Respondent,"Sonos, Inc.",direct,US83570H1086,US:SONO,1314727,,,,True
 ITC direct,itc_id,337-1032:ID,337-1032,2017-07-19,Complainant,"Pacific Biosciences of California, Inc.",direct,US69404D1081,US:PACB,1299130,,,,True
 ITC direct,itc_fd,337-1032:FD,337-1032,2018-02-07,Complainant,"Pacific Biosciences of California, Inc.",direct,US69404D1081,US:PACB,1299130,,,,True
@@ -1110,7 +1110,7 @@ ITC direct,itc_id,337-1063:ID,337-1063,2018-07-26,Complainant,"Hologic, Inc.",di
 ITC direct,itc_id,337-1063:ID,337-1063,2018-07-26,Respondent,FUJIFILM Corporation,direct,US:FUJIF,US:FUJIF,,,,,True
 ITC direct,itc_id,337-1438:ID,337-1438,2026-02-06,Complainant,"Shoals Technologies Group, LLC",direct,US82489W1071,US:SHLS,1831651,,,,True
 ITC direct,itc_fd,337-1438:FD,337-1438,2026-06-25,Complainant,"Shoals Technologies Group, LLC",direct,US82489W1071,US:SHLS,1831651,,,,True
-ITC GLEIF parent,itc_id,337-1059:ID,337-1059,2018-08-17,Complainant,ASML Netherlands B.V.,B2,NL0010273215,AS:ASML;US:ASMLF,,,,,False
+ITC GLEIF parent,itc_id,337-1059:ID,337-1059,2018-08-17,Complainant,ASML Netherlands B.V.,B2,NL0010273215,AS:ASML;US:ASMLF,,,,,True
 ITC direct,itc_id,337-1059:ID,337-1059,2018-08-17,Respondent,Nikon Corporation,direct,US6541112024,US:NINOY,,,,,True
 ITC direct,itc_id,337-1059:ID,337-1059,2018-08-17,Respondent,Nikon Inc.,direct,US6541112024,US:NINOY,,,,,True
 ITC direct,itc_id,337-1059:ID,337-1059,2018-08-17,Respondent,"Nikon (Thailand) Co., Ltd.",direct,US6541112024,US:NINOY,,,,,True
@@ -1187,17 +1187,17 @@ ITC direct,itc_fd,337-1119:FD,337-1119,2020-04-30,Respondent,u-blox AG ,direct,U
 ITC direct,itc_fd,337-1119:FD,337-1119,2020-04-30,Respondent,Toyota Motor Corporation,direct,US8923313071,US:TM,1094517,,,,True
 ITC direct,itc_fd,337-1119:FD,337-1119,2020-04-30,Respondent,Panasonic Corporation,direct,JP3866800000,US:PCRFF,,,,,True
 ITC direct,itc_fd,337-1119:FD,337-1119,2020-04-30,Respondent,Renesas Electronics Corporation,direct,US:RNECF,US:RNECF,,,,,True
-ITC GLEIF parent,itc_id,337-1103:ID,337-1103,2019-06-04,Complainant,Rovi Corporation,B2,US88870P1066,US:TIVO,,,,,False
+ITC GLEIF parent,itc_id,337-1103:ID,337-1103,2019-06-04,Complainant,Rovi Corporation,B2,US88870P1066,US:TIVO,,,,,True
 ITC direct,itc_id,337-1103:ID,337-1103,2019-06-04,Respondent,Comcast Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
 ITC direct,itc_id,337-1103:ID,337-1103,2019-06-04,Respondent,Comcast Holdings Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
-ITC GLEIF parent,itc_fd,337-1103:FD,337-1103,2020-04-23,Complainant,Rovi Corporation,B2,US88870P1066,US:TIVO,,,,,False
+ITC GLEIF parent,itc_fd,337-1103:FD,337-1103,2020-04-23,Complainant,Rovi Corporation,B2,US88870P1066,US:TIVO,,,,,True
 ITC direct,itc_fd,337-1103:FD,337-1103,2020-04-23,Respondent,Comcast Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
 ITC direct,itc_fd,337-1103:FD,337-1103,2020-04-23,Respondent,Comcast Holdings Corporation,direct,US20030N1019,US:CMCSA,1166691,,,,True
-ITC GLEIF parent,itc_id,337-1130:ID,337-1130,2019-09-05,Complainant,Heineken International B.V.,B2,US4230081014,US:HKHHY,1142231,,,,False
-ITC GLEIF parent,itc_fd,337-1130:FD,337-1130,2020-03-11,Complainant,Heineken International B.V.,B2,US4230081014,US:HKHHY,1142231,,,,False
-ITC GLEIF parent,itc_id,337-1132:ID,337-1132,2019-11-08,Complainant,FCA US LLC,B2,NL00150001Q9,US:STLA,1605484,,,,False
+ITC GLEIF parent,itc_id,337-1130:ID,337-1130,2019-09-05,Complainant,Heineken International B.V.,B2,US4230081014,US:HKHHY,1142231,,,,True
+ITC GLEIF parent,itc_fd,337-1130:FD,337-1130,2020-03-11,Complainant,Heineken International B.V.,B2,US4230081014,US:HKHHY,1142231,,,,True
+ITC GLEIF parent,itc_id,337-1132:ID,337-1132,2019-11-08,Complainant,FCA US LLC,B2,NL00150001Q9,US:STLA,1605484,,,,True
 ITC direct,itc_id,337-1132:ID,337-1132,2019-11-08,Respondent,Mahindra & Mahindra Ltd.,direct,US:MAHMF,US:MAHMF,,,,,True
-ITC GLEIF parent,itc_fd,337-1132:FD,337-1132,2020-06-11,Complainant,FCA US LLC,B2,NL00150001Q9,US:STLA,1605484,,,,False
+ITC GLEIF parent,itc_fd,337-1132:FD,337-1132,2020-06-11,Complainant,FCA US LLC,B2,NL00150001Q9,US:STLA,1605484,,,,True
 ITC direct,itc_fd,337-1132:FD,337-1132,2020-06-11,Respondent,Mahindra & Mahindra Ltd.,direct,US:MAHMF,US:MAHMF,,,,,True
 ITC direct,itc_id,337-1144:ID,337-1144,2020-04-30,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
 ITC direct,itc_fd,337-1144:FD,337-1144,2020-11-17,Complainant,"Align Technology, Inc.",direct,US0162551016,US:ALGN,1097149,,,,True
@@ -1269,19 +1269,19 @@ ITC direct,itc_fd,337-1168:FD,337-1168,2020-10-01,Respondent,Signify N.V. f/k/a 
 ITC direct,itc_id,337-1166:ID,337-1166,2020-07-09,Complainant,Illinois Tool Works Inc.,direct,US4523081093,US:ITW,49826,,,,True
 ITC direct,itc_fd,337-1166:FD,337-1166,2021-10-14,Complainant,Illinois Tool Works Inc.,direct,US4523081093,US:ITW,49826,,,,True
 ITC direct,itc_id,337-1191:ID,337-1191,2021-08-13,Complainant,"Sonos, Inc.",direct,US83570H1086,US:SONO,1314727,,,,True
-ITC GLEIF parent,itc_id,337-1191:ID,337-1191,2021-08-13,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+ITC GLEIF parent,itc_id,337-1191:ID,337-1191,2021-08-13,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
 ITC direct,itc_fd,337-1191:FD,337-1191,2022-01-06,Complainant,"Sonos, Inc.",direct,US83570H1086,US:SONO,1314727,,,,True
-ITC GLEIF parent,itc_fd,337-1191:FD,337-1191,2022-01-06,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+ITC GLEIF parent,itc_fd,337-1191:FD,337-1191,2022-01-06,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
 ITC direct,itc_id,337-1185:ID,337-1185,2021-04-20,Respondent,"Alarm.com Holdings, Inc. ",direct,US0116421050,US:ALRM,1459200,,,,True
-ITC GLEIF parent,itc_id,337-1185:ID,337-1185,2021-04-20,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+ITC GLEIF parent,itc_id,337-1185:ID,337-1185,2021-04-20,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
 ITC direct,itc_id,337-1185:ID,337-1185,2021-04-20,Respondent,Alarm.com Incorporated,direct,US0116421050,US:ALRM,1459200,,,,True
 ITC direct,itc_fd,337-1185:FD,337-1185,2021-07-20,Respondent,"Alarm.com Holdings, Inc. ",direct,US0116421050,US:ALRM,1459200,,,,True
-ITC GLEIF parent,itc_fd,337-1185:FD,337-1185,2021-07-20,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+ITC GLEIF parent,itc_fd,337-1185:FD,337-1185,2021-07-20,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
 ITC direct,itc_fd,337-1185:FD,337-1185,2021-07-20,Respondent,Alarm.com Incorporated,direct,US0116421050,US:ALRM,1459200,,,,True
 ITC direct,itc_id,337-1186:ID,337-1186,2021-06-01,Complainant,Knowles Corporation,direct,US49926D1090,US:KN,1587523,,,,True
-ITC GLEIF parent,itc_id,337-1186:ID,337-1186,2021-06-01,Complainant,"Knowles Electronics (Suzhou) Co., Ltd. ",B2,US49926D1090,US:KN,1587523,,,,False
+ITC GLEIF parent,itc_id,337-1186:ID,337-1186,2021-06-01,Complainant,"Knowles Electronics (Suzhou) Co., Ltd. ",B2,US49926D1090,US:KN,1587523,,,,True
 ITC direct,itc_fd,337-1186:FD,337-1186,2021-10-04,Complainant,Knowles Corporation,direct,US49926D1090,US:KN,1587523,,,,True
-ITC GLEIF parent,itc_fd,337-1186:FD,337-1186,2021-10-04,Complainant,"Knowles Electronics (Suzhou) Co., Ltd. ",B2,US49926D1090,US:KN,1587523,,,,False
+ITC GLEIF parent,itc_fd,337-1186:FD,337-1186,2021-10-04,Complainant,"Knowles Electronics (Suzhou) Co., Ltd. ",B2,US49926D1090,US:KN,1587523,,,,True
 ITC direct,itc_id,337-1197:ID,337-1197,2021-07-02,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
 ITC direct,itc_fd,337-1197:FD,337-1197,2021-09-03,Respondent,"Nintendo Co., Ltd.",direct,JP3756600007,US:NTDOF,,,,,True
 ITC direct,itc_id,337-1204:ID,337-1204,2021-07-08,Complainant,"CMC Materials, Inc.",direct,US12571T1007,US:CCMP,,,,,True
@@ -1318,9 +1318,9 @@ ITC direct,itc_fd,337-1218:FD,337-1218,2022-01-18,Respondent,Siemens Gamesa Rene
 ITC direct,itc_fd,337-1218:FD,337-1218,2022-01-18,Complainant,General Electric Company,direct,US3696043013,US:GE,40545,,,,True
 ITC direct,itc_id,337-1228:ID,337-1228,2021-12-13,Respondent,Ocado Group Plc,direct,US:OCDDY,US:OCDDY,,,,,True
 ITC direct,itc_fd,337-1228:FD,337-1228,2022-03-10,Respondent,Ocado Group Plc,direct,US:OCDDY,US:OCDDY,,,,,True
-ITC GLEIF parent,itc_id,337-1226:ID,337-1226,2021-10-28,Respondent,"CVS Pharmacy, Inc.",B2,US1266501006,US:CVS,64803,,,,False
+ITC GLEIF parent,itc_id,337-1226:ID,337-1226,2021-10-28,Respondent,"CVS Pharmacy, Inc.",B2,US1266501006,US:CVS,64803,,,,True
 ITC direct,itc_id,337-1226:ID,337-1226,2021-10-28,Respondent,"Walmart, Inc.",direct,US9311421039,US:WMT,104169,,,,True
-ITC GLEIF parent,itc_fd,337-1226:FD,337-1226,2022-10-06,Respondent,"CVS Pharmacy, Inc.",B2,US1266501006,US:CVS,64803,,,,False
+ITC GLEIF parent,itc_fd,337-1226:FD,337-1226,2022-10-06,Respondent,"CVS Pharmacy, Inc.",B2,US1266501006,US:CVS,64803,,,,True
 ITC direct,itc_fd,337-1226:FD,337-1226,2022-10-06,Respondent,"Walmart, Inc.",direct,US9311421039,US:WMT,104169,,,,True
 ITC direct,itc_id,337-1252:ID,337-1252,2022-10-07,Complainant,iRobot Corporation,direct,US4627261005,US:IRBT;US:IRBTQ,,,,,True
 ITC direct,itc_fd,337-1252:FD,337-1252,2023-03-21,Complainant,iRobot Corporation,direct,US4627261005,US:IRBT;US:IRBTQ,,,,,True
@@ -1329,31 +1329,31 @@ ITC direct,itc_id,337-1242:ID,337-1242,2021-09-15,Respondent,Arlo Technologies I
 ITC direct,itc_fd,337-1242:FD,337-1242,2021-11-10,Respondent,"Vivint Smart Home, Inc.",direct,US9285421098,US:VVNT,,,,,True
 ITC direct,itc_fd,337-1242:FD,337-1242,2021-11-10,Respondent,Arlo Technologies Inc.,direct,US04206A1016,US:ARLO,1736946,,,,True
 ITC direct,itc_id,337-1241:ID,337-1241,2022-03-11,Complainant,Amphenol Corp.,direct,US0320951017,US:APH,820313,,,,True
-ITC GLEIF parent,itc_id,337-1241:ID,337-1241,2022-03-11,Respondent,Luxshare Precision Limited (HK),B2,US00152K2006,US:AKA,1865107,,,,False
+ITC GLEIF parent,itc_id,337-1241:ID,337-1241,2022-03-11,Respondent,Luxshare Precision Limited (HK),B2,US00152K2006,US:AKA,1865107,,,,True
 ITC direct,itc_id,337-1241:ID,337-1241,2022-03-11,Respondent,"Luxshare Precision Industry Co., Ltd.",direct,CNE100000TP3,SHE:002475,,,,,True
 ITC direct,itc_fd,337-1241:FD,337-1241,2022-09-08,Complainant,Amphenol Corp.,direct,US0320951017,US:APH,820313,,,,True
-ITC GLEIF parent,itc_fd,337-1241:FD,337-1241,2022-09-08,Respondent,Luxshare Precision Limited (HK),B2,US00152K2006,US:AKA,1865107,,,,False
+ITC GLEIF parent,itc_fd,337-1241:FD,337-1241,2022-09-08,Respondent,Luxshare Precision Limited (HK),B2,US00152K2006,US:AKA,1865107,,,,True
 ITC direct,itc_fd,337-1241:FD,337-1241,2022-09-08,Respondent,"Luxshare Precision Industry Co., Ltd.",direct,CNE100000TP3,SHE:002475,,,,,True
 ITC direct,itc_id,337-1240:ID,337-1240,2022-04-01,Complainant,Koninklijke Philips N.V.,direct,US:RYLPF,US:RYLPF,313216,,,,True
-ITC GLEIF parent,itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,"Thales USA, Inc.",B2,FR0000121329,LSE:0IW5;PA:HO,,,,,False
+ITC GLEIF parent,itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,"Thales USA, Inc.",B2,FR0000121329,LSE:0IW5;PA:HO,,,,,True
 ITC direct,itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,CalAmp Corp.,direct,US1281261099,US:CAMP_old,,,,,True
 ITC direct,itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,"Quectel Wireless Solutions Co., Ltd.",direct,CNE100003N01,SHG:603236,,,,,True
 ITC direct,itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,Telit Communications PLC,direct,US:TTCNF,US:TTCNF,,,,,True
-ITC GLEIF parent,itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,"Telit Wireless Solutions, Inc.",B2,US:TTCNF,US:TTCNF,,,,,False
+ITC GLEIF parent,itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,"Telit Wireless Solutions, Inc.",B2,US:TTCNF,US:TTCNF,,,,,True
 ITC direct,itc_id,337-1240:ID,337-1240,2022-04-01,Respondent,Thales S.A.,direct,US:THLEF,US:THLEF,,,,,True
 ITC direct,itc_fd,337-1240:FD,337-1240,2022-07-06,Complainant,Koninklijke Philips N.V.,direct,US:RYLPF,US:RYLPF,313216,,,,True
-ITC GLEIF parent,itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,"Thales USA, Inc.",B2,FR0000121329,LSE:0IW5;PA:HO,,,,,False
+ITC GLEIF parent,itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,"Thales USA, Inc.",B2,FR0000121329,LSE:0IW5;PA:HO,,,,,True
 ITC direct,itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,CalAmp Corp.,direct,US1281261099,US:CAMP_old,,,,,True
 ITC direct,itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,"Quectel Wireless Solutions Co., Ltd.",direct,CNE100003N01,SHG:603236,,,,,True
 ITC direct,itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,Telit Communications PLC,direct,US:TTCNF,US:TTCNF,,,,,True
-ITC GLEIF parent,itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,"Telit Wireless Solutions, Inc.",B2,US:TTCNF,US:TTCNF,,,,,False
+ITC GLEIF parent,itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,"Telit Wireless Solutions, Inc.",B2,US:TTCNF,US:TTCNF,,,,,True
 ITC direct,itc_fd,337-1240:FD,337-1240,2022-07-06,Respondent,Thales S.A.,direct,US:THLEF,US:THLEF,,,,,True
 ITC direct,itc_id,337-1223:ID,337-1223,2021-10-22,Respondent,Canadian Solar Inc.,direct,CA1366351098,US:CSIQ,1375877,,,,True
 ITC direct,itc_id,337-1223:ID,337-1223,2021-10-22,Respondent,Canadian Solar (USA) Inc.,direct,CA1366351098,US:CSIQ,1375877,,,,True
 ITC direct,itc_id,337-1260:ID,337-1260,2022-02-11,Complainant,"Canon, Inc.",direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
 ITC direct,itc_fd,337-1260:FD,337-1260,2022-07-20,Complainant,"Canon, Inc.",direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
-ITC GLEIF parent,itc_id,337-1258:ID,337-1258,2022-04-04,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
-ITC GLEIF parent,itc_fd,337-1258:FD,337-1258,2022-06-22,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,False
+ITC GLEIF parent,itc_id,337-1258:ID,337-1258,2022-04-04,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+ITC GLEIF parent,itc_fd,337-1258:FD,337-1258,2022-06-22,Respondent,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
 ITC direct,itc_id,337-1256:ID,337-1256,2022-04-29,Respondent,"Best Buy Co., Inc.",direct,US0865161014,US:BBY,764478,,,,True
 ITC direct,itc_id,337-1256:ID,337-1256,2022-04-29,Respondent,"O’Reilly Automotive, Inc.",direct,US67103H1077,US:ORLY,898173,,,,True
 ITC direct,itc_fd,337-1256:FD,337-1256,2022-08-29,Respondent,"O’Reilly Automotive, Inc.",direct,US67103H1077,US:ORLY,898173,,,,True
@@ -1581,9 +1581,9 @@ ITC direct,itc_id,337-1431:ID,337-1431,2026-04-30,Respondent,"Zhejiang Unifull I
 ITC direct,itc_fd,337-1431:FD,337-1431,2026-07-16,Respondent,Parker Hannifin Corporation,direct,US7010941042,US:PH,76334,,,,True
 ITC direct,itc_fd,337-1431:FD,337-1431,2026-07-16,Respondent,"Zhejiang Unifull Industrial Fibre Co., Ltd.",direct,CNE100000Q19,SHE:002427,,,,,True
 ITC direct,itc_id,337-1264:ID,337-1264,2022-01-11,Respondent,"Anhui Jinhe Industrial Co., Ltd.",direct,CNE1000015C4,SHE:002597,,,,,True
-ITC GLEIF parent,itc_id,337-1264:ID,337-1264,2022-01-11,Complainant,Celanese International Corporation,B2,US1508701034,US:CE,1306830,,,,False
+ITC GLEIF parent,itc_id,337-1264:ID,337-1264,2022-01-11,Complainant,Celanese International Corporation,B2,US1508701034,US:CE,1306830,,,,True
 ITC direct,itc_fd,337-1264:FD,337-1264,2022-04-01,Respondent,"Anhui Jinhe Industrial Co., Ltd.",direct,CNE1000015C4,SHE:002597,,,,,True
-ITC GLEIF parent,itc_fd,337-1264:FD,337-1264,2022-04-01,Complainant,Celanese International Corporation,B2,US1508701034,US:CE,1306830,,,,False
+ITC GLEIF parent,itc_fd,337-1264:FD,337-1264,2022-04-01,Complainant,Celanese International Corporation,B2,US1508701034,US:CE,1306830,,,,True
 ITC direct,itc_id,337-1236:ID,337-1236,2022-03-03,Respondent,"Iljin Diamond Co., Ltd.",direct,KR7081000002,KO:081000,,,,,True
 ITC direct,itc_id,337-1236:ID,337-1236,2022-03-03,Respondent,"Iljin Holdings Co., Ltd.",direct,KR7015860000,KO:015860,,,,,True
 ITC direct,itc_id,337-1236:ID,337-1236,2022-03-03,Respondent,"SF Diamond Co., Ltd.",direct,CNE100001021,SHE:300179,,,,,True

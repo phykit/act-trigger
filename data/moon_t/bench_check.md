@@ -5,7 +5,7 @@
 | US | fund | `SPY.US` | yes (active) | State Street® SPDR® S&P 500® ETF Trust | ETF |
 | US | index | `GSPC.INDX` | yes (active) | S&P 500 Index | INDEX |
 | LSE | fund | `ISF.LSE` | yes (active) | iShares Core FTSE 100 UCITS ETF GBP (Dist) | ETF |
-| LSE | index | `FTSE.INDX` | **no** | | |
+| LSE | index | `BUK100P.INDX` | yes (active) | Cboe UK 100 | INDEX |
 | XETRA | fund | `EXS1.XETRA` | yes (active) | iShares Core DAX® UCITS ETF (DE) EUR (Acc) | ETF |
 | XETRA | index | `GDAXI.INDX` | yes (active) | DAX Index | INDEX |
 | PA | fund | `CAC.PA` | yes (active) | Amundi CAC 40 UCITS ETF Dist | ETF |

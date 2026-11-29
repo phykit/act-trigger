@@ -1,6 +1,6 @@
 {
-  "spec_sha256": "e0de87aa9333d577ed1bd0904caf82332d4f4e0c642979c74fcfec4fd8deecd4",
-  "computed_utc": "2026-11-29T02:19:33+00:00",
+  "spec_sha256": "19ed059cd1e5d853919991c1a269d716955f651f5976c47bc04949571de148f1",
+  "computed_utc": "2026-11-29T08:42:02+00:00",
   "delta": 0.25,
   "control_days": 14946,
   "D": 30647.150845833006,
@@ -62,9 +62,9 @@
       "fund": "ISF.LSE",
       "fund_rows": 6040,
       "fund_first": "2003-01-02",
-      "index": "FTSE.INDX",
-      "index_rows": 0,
-      "index_first": ""
+      "index": "BUK100P.INDX",
+      "index_rows": 4121,
+      "index_first": "2010-09-17"
     },
     "PA": {
       "fund": "CAC.PA",

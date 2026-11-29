@@ -44,7 +44,7 @@ Rows: 1597; distinct issuers: 496; distinct (issuer, decision date): 1387.
 | XETRA | 2 |
 | AS | 1 |
 
-US lines given a home-market line by ISIN: 109. Rows with a GLEIF link but no start date (excluded from the confirmatory sample): 70.
+US lines given a home-market line by ISIN: 109. Rows with a GLEIF link but no start date (excluded from the confirmatory sample): 3.
 
 Not added: delisted line: not trading on the ruling date (238).
 
