@@ -1,32 +1,33 @@
 """Project Moon-T: the parent channel, tested as a trade net of costs (draft docs/drafts/moon_t_prereg_DRAFT.md;
-prereg/moon_t_prereg.md once frozen).
+prereg/moon_t_prereg.md once frozen). Implements the draft as amended on 29 November 2026 (home-market lines with
+local benchmarks and day-0 alignment across time zones; the Databento quoted-spread variant).
 
 Two stages, run as separate invocations so that n* is recorded before any event return is read (rule 16):
 
-  python scripts/moon_t.py nstar   reference dispersion D (rule 13) and n* (rule 16) -> data/moon_t/nstar.json
+  python scripts/moon_t.py nstar   benchmark coverage, reference dispersion D (rule 13), n* -> data/moon_t/nstar.json
   python scripts/moon_t.py run     events, costs, statistics and variants -> results/moon_t_result_<date>.md
 
-Both stages refuse to run on real data unless prereg/moon_t_prereg.md exists; `run` also refuses unless
-data/moon_t/nstar.json was written against the same specification hash.
+Both refuse real data unless prereg/moon_t_prereg.md and data/moon_t/sides.csv exist; `run` also refuses unless
+nstar.json was written against the same specification hash.
 
-Input contract, data/moon_t/sides.csv (built from the resolver outputs once the eligible count is settled;
-nothing in this script resolves parties):
-  forum            scotus | cafc | itc_id | itc_fd | ptab
-  ruling           ruling identifier, unique within forum (ITC: "<inv>:<ID|FD>")
-  inv              ITC investigation number (blank for other forums); used for bootstrap clusters (rule 14)
-  date             decision date (YYYY-MM-DD); day 0 is the first trading day on or after it
-  side             party side
-  name             party name as in the source
-  tier             direct | A | B1 | B2 | C (rule 4; direct = the party is itself a listed issuer)
-  ticker           EODHD US code of the line traded
-  cik              SEC CIK of the issuer of that line, for the earnings screen (blank if none)
-  fallback_ticker  parent line (B1 or B2) used under rule 16a when `ticker` is a delisted line without history
-  fallback_cik     CIK of the fallback line
-  link_dated       True unless the link is a GLEIF link without a relationship start date (rule 4, B2)
+Input contract, data/moon_t/sides.csv (built from the resolver outputs once the eligible count is settled; nothing
+in this script resolves parties):
+  forum           scotus | cafc | itc_id | itc_fd | ptab | eu
+  ruling          identifier, unique within forum (ITC: "<inv>:<ID|FD>")
+  inv             ITC investigation number, blank otherwise (bootstrap clusters, rule 14)
+  date            decision date, YYYY-MM-DD
+  side, name      party side and name as in the source
+  tier            direct | A | B1 | B2 | C (rule 4; direct = the party is itself a listed issuer)
+  issuer          stable issuer identifier (LEI, CIK or EODHD code); one event per (issuer, day 0), rule 8
+  lines           the issuer's lines in rule 7 order, "EXCH:CODE" separated by ";": home-market primary first,
+                  then the US line (OTC and ADR included), e.g. "LSE:VOD;US:VOD"
+  cik             SEC CIK if the issuer files 8-Ks (earnings screen, rule 9); blank otherwise
+  fallback_lines  the parent link's lines (B1 or B2), used under rule 16a when no line in `lines` qualifies
+  fallback_issuer, fallback_cik
+  link_dated      False only for a GLEIF link without a relationship start date (rule 4, B2)
 
-Environment: EODHD_API_KEY (prices), DATABENTO_API_KEY (quoted-spread variant), SEC_CONTACT (EDGAR),
-DATABENTO_MAX_USD (variant spend cap, default 20). RULINGS_SELFTEST=1 runs on synthetic sides and prices,
-asserts the pipeline's checks and writes nothing under data/ or results/.
+Environment: EODHD_API_KEY, DATABENTO_API_KEY, SEC_CONTACT, DATABENTO_MAX_USD (default 20).
+RULINGS_SELFTEST=1 runs on synthetic data, asserts the pipeline's checks and writes nothing under data/ or results/.
 """
 from __future__ import annotations
 
@@ -54,29 +55,47 @@ import cost_gate  # noqa: E402
 SPEC = ROOT / "prereg" / "moon_t_prereg.md"
 DRAFT = ROOT / "docs" / "drafts" / "moon_t_prereg_DRAFT.md"
 SCRATCH = Path(os.environ.get("RULINGS_SCRATCH", tempfile.gettempdir())) / "moon_t_selftest"
-DATA = (SCRATCH if SELFTEST else ROOT / "data" / "moon_t")
-SIDES = DATA / "sides.csv"
-NSTAR = DATA / "nstar.json"
-EOD_CACHE = DATA / "eod"
-QUOTE_CACHE = DATA / "quotes.json"
+DATA = SCRATCH if SELFTEST else ROOT / "data" / "moon_t"
+SIDES, NSTAR = DATA / "sides.csv", DATA / "nstar.json"
+EOD_CACHE, QUOTE_CACHE, EARN_CACHE = DATA / "eod", DATA / "quotes.json", DATA / "eodhd_earnings.json"
 
 MOON_CAL = ROOT / "results" / "moon_result_2026-10-30_4.events.csv"
 EARTH_CAL = [ROOT / "results" / "earth_v2_result_2026-10-31.events.csv",
              ROOT / "results" / "earth_v2_result_2026-10-31.parent_events.csv"]
 
-HOLDOUT_START = dt.date(2023, 1, 1)          # rule 3
-REACT_Z, CALM, OVERLAP, HOLD = 2.0, 0.02, 6, 5   # rule 9 and 8, as Tide
-HISTORY = 260                                 # rule 16a
-CTRL_SPAN, CTRL_GAP = 252, 10                 # rule 13, as Tide item 6
-DELTA = 0.25                                  # operator input 1
-Z_A, Z_B = 1.645, 0.842                       # rule 16
-DRAWS, SEED = 10_000, 20261128                # rule 14
-ALPHA_FIRST = 0.025                           # rule 15: Moon-T run before Tide
+HOLDOUT_START = dt.date(2023, 1, 1)               # rule 3
+REACT_Z, CALM, OVERLAP, HOLD = 2.0, 0.02, 6, 5    # rules 8 and 9, as Tide
+HISTORY, EST_WIN = 260, 250                       # rule 16a; market-model window for the 8a substitution test
+CTRL_SPAN, CTRL_GAP = 252, 10                     # rule 13, as Tide item 6
+DELTA = 0.25                                      # operator input 1
+Z_A, Z_B = 1.645, 0.842                           # rule 16
+DRAWS, SEED = 10_000, 20261128                    # rule 14
+ALPHA_FIRST = 0.025                               # rule 15: Moon-T run before Tide
 TIER_RANK = {"direct": 0, "A": 1, "B1": 2, "B2": 3, "C": 4}
-ITC_REVIEW_DAYS = 60                          # rule 20 variant
+ITC_REVIEW_DAYS = 60
 DATABENTO_FROM = dt.date(2018, 5, 1)
 DATABENTO_CAP = float(os.environ.get("DATABENTO_MAX_USD", "20"))
 NY = ZoneInfo("America/New_York")
+
+# Rule 8a. Fund first; the market's headline index (.INDX) is used for an event whose estimation window the fund
+# does not cover. Codes marked "confirm" are not named in the draft or are unverified EODHD codes: the nstar stage
+# reports what each code returns, and stops if a market with events has neither series.
+BENCH = {
+    "US": ("SPY.US", "GSPC.INDX"),
+    "LSE": ("ISF.LSE", "FTSE.INDX"),
+    "XETRA": ("EXS1.XETRA", "GDAXI.INDX"),
+    "PA": ("CAC.PA", "FCHI.INDX"),            # confirm: the draft names "CAC 40 ETF" without a code
+    "AS": ("IAEX.AS", "AEX.INDX"),
+    "SW": ("CSSMI.SW", "SSMI.INDX"),
+    "KO": ("069500.KO", "KS200.INDX"),        # confirm index code
+    "KQ": ("229200.KO", "KQ11.INDX"),         # confirm: the draft names "KOSDAQ 150 ETF" without a code
+    "TSE": ("1306.TSE", "TOPX.INDX"),         # confirm index code
+    "HK": ("2800.HK", "HSI.INDX"),
+    "TW": ("0050.TW", "TWII.INDX"),
+    "SHG": ("510300.SHG", "000300.SHG"),      # confirm index code
+    "SHE": ("159919.SHE", "000300.SHG"),      # confirm index code
+}
+EUROPE = {"LSE", "XETRA", "PA", "AS", "SW"}
 
 
 def fmt(x) -> str:
@@ -88,8 +107,7 @@ def pct(x) -> str:
 
 
 def spec_sha() -> str:
-    p = SPEC if SPEC.exists() else DRAFT
-    return hashlib.sha256(p.read_bytes()).hexdigest()
+    return hashlib.sha256((SPEC if SPEC.exists() else DRAFT).read_bytes()).hexdigest()
 
 
 def require_frozen() -> None:
@@ -101,7 +119,13 @@ def require_frozen() -> None:
         sys.exit("data/moon_t/sides.csv does not exist: build the eligible sides before running")
 
 
-# ----------------------------------------------------------------------------- sides and rule 4 to 8
+def sym(line: str) -> tuple[str, str]:
+    """"LSE:VOD" -> ("VOD.LSE", "LSE")."""
+    ex, code = line.split(":", 1)
+    return f"{code}.{ex}", ex
+
+
+# ----------------------------------------------------------------------------- sides, rules 4 to 6
 
 def load_sides() -> pd.DataFrame:
     s = pd.read_csv(SIDES, dtype=str, keep_default_na=False)
@@ -110,95 +134,198 @@ def load_sides() -> pd.DataFrame:
     bad = set(s["tier"]) - set(TIER_RANK)
     if bad:
         sys.exit(f"unknown tiers in sides.csv: {sorted(bad)}")
+    exch = {sym(x)[1] for col in ("lines", "fallback_lines") for v in s[col] for x in v.split(";") if x}
+    if exch - set(BENCH):
+        sys.exit(f"exchanges without a rule 8a benchmark: {sorted(exch - set(BENCH))}")
     return s
 
 
 def resolve_tiers(s: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
-    """Rule 5: per named party, the highest tier wins; disagreements (different lines) are counted."""
+    """Rule 5: per named party the highest tier wins; disagreements (different issuers) are counted."""
     s = s.assign(rank=s["tier"].map(TIER_RANK))
     key = ["forum", "ruling", "side", "name"]
-    dis = int((s.groupby(key)["ticker"].nunique() > 1).sum())
-    out = s.sort_values("rank").drop_duplicates(key, keep="first").drop(columns="rank")
-    return out.reset_index(drop=True), {"named parties with tiers naming different lines (highest tier kept)": dis}
+    dis = int((s.groupby(key)["issuer"].nunique() > 1).sum())
+    out = s.sort_values("rank", kind="stable").drop_duplicates(key, keep="first").drop(columns="rank")
+    return out.reset_index(drop=True), {"named parties with tiers naming different issuers (highest tier kept)": dis}
 
 
 def calibration_set() -> set[tuple[str, dt.date]]:
-    """Rule 6: Moon run 4's 37 events and Earth v2's reacting events, both arms."""
+    """Rule 6: Moon run 4's 37 events and Earth v2's reacting events (both arms); US lines, keyed "CODE.US"."""
     if SELFTEST:
         return set()
     cal = set()
     m = pd.read_csv(MOON_CAL)
     m = m[m["status"] == "ok"]
-    cal |= {(str(t), pd.Timestamp(d).date()) for t, d in zip(m["ticker"], m["date"])}
+    cal |= {(f"{t}.US", pd.Timestamp(d).date()) for t, d in zip(m["ticker"], m["date"])}
     for f in EARTH_CAL:
         e = pd.read_csv(f)
         e = e[e["reacting"].astype(str) == "True"]
-        cal |= {(str(t), pd.Timestamp(d).date()) for t, d in zip(e["ticker"], e["date"])}
+        cal |= {(f"{t}.US", pd.Timestamp(d).date()) for t, d in zip(e["ticker"], e["date"])}
     return cal
 
 
-# ----------------------------------------------------------------------------- prices (EODHD, rule 7)
+# ----------------------------------------------------------------------------- EODHD prices and earnings (rules 7, 9)
 
-def eod_history(ticker: str) -> pd.DataFrame:
+SYN: dict[str, pd.DataFrame] = {}
+SYN_EARN: dict[str, set] = {}
+EMPTY = pd.DataFrame(columns=["close", "high", "low"])
+
+
+def eod_history(s: str) -> pd.DataFrame:
+    if SELFTEST:
+        return SYN.get(s, EMPTY)
     EOD_CACHE.mkdir(parents=True, exist_ok=True)
-    f = EOD_CACHE / f"{ticker}.csv.gz"
+    f = EOD_CACHE / f"{s}.csv.gz"
     if f.exists():
         return pd.read_csv(f, index_col=0, parse_dates=True)
     key = os.environ.get("EODHD_API_KEY", "")
     if not key:
         sys.exit("EODHD_API_KEY is not set")
+    df = EMPTY
     for attempt in range(4):
         try:
-            r = requests.get(f"https://eodhd.com/api/eod/{ticker}.US",
+            r = requests.get(f"https://eodhd.com/api/eod/{s}",
                              params={"api_token": key, "fmt": "json", "period": "d", "from": "2003-01-01"}, timeout=60)
             if r.status_code == 404:
-                df = pd.DataFrame(columns=["close", "high", "low"])
                 break
             r.raise_for_status()
-            j = r.json()
-            df = pd.DataFrame(j)
-            if df.empty:
-                df = pd.DataFrame(columns=["close", "high", "low"])
-                break
-            df.index = pd.to_datetime(df["date"])
-            f_adj = (df["adjusted_close"] / df["close"]).replace([np.inf, -np.inf], np.nan)
-            df = pd.DataFrame({"close": df["adjusted_close"], "high": df["high"] * f_adj, "low": df["low"] * f_adj})
+            j = pd.DataFrame(r.json())
+            if not j.empty:
+                j.index = pd.to_datetime(j["date"])
+                adj = (j["adjusted_close"] / j["close"]).replace([np.inf, -np.inf], np.nan)
+                df = pd.DataFrame({"close": j["adjusted_close"], "high": j["high"] * adj, "low": j["low"] * adj}).dropna()
             break
         except Exception as exc:  # noqa: BLE001
-            log(f"EODHD {ticker} attempt {attempt}: {str(exc)[:80]}")
+            log(f"EODHD {s} attempt {attempt}: {str(exc)[:80]}")
             time.sleep(3 * (attempt + 1))
-    else:
-        df = pd.DataFrame(columns=["close", "high", "low"])
-    df = df.dropna()
     df.to_csv(f, compression="gzip")
     return df
 
 
-SYN: dict[str, pd.DataFrame] = {}
+_earn_store: dict | None = None
 
 
-def price_panel(tickers: list[str]) -> tuple[pd.DataFrame, dict[str, pd.DataFrame]]:
-    """Adjusted closes (date x ticker, SPY included) and high/low frames for the cost gate."""
-    hist = {}
-    for t in sorted(set(tickers) | {"SPY"}):
-        hist[t] = SYN[t] if SELFTEST else eod_history(t)
-    px = pd.DataFrame({t: h["close"] for t, h in hist.items() if len(h)}).sort_index()
-    hl = {t: h.rename(columns={"high": "High", "low": "Low"})[["High", "Low"]] for t, h in hist.items() if len(h)}
-    return px, hl
+def eodhd_earnings(s: str) -> set[dt.date]:
+    """Results announcements on EODHD's earnings calendar (rule 9, non-US filers)."""
+    global _earn_store
+    if SELFTEST:
+        return SYN_EARN.get(s, set())
+    if _earn_store is None:
+        _earn_store = json.loads(EARN_CACHE.read_text()) if EARN_CACHE.exists() else {}
+    if s not in _earn_store:
+        out = []
+        try:
+            r = requests.get("https://eodhd.com/api/calendar/earnings",
+                             params={"api_token": os.environ.get("EODHD_API_KEY", ""), "fmt": "json", "symbols": s,
+                                     "from": "2003-01-01", "to": dt.date.today().isoformat()}, timeout=60)
+            r.raise_for_status()
+            out = sorted({e["report_date"] for e in r.json().get("earnings", []) if e.get("report_date")})
+        except Exception as exc:  # noqa: BLE001
+            log(f"EODHD earnings {s}: {str(exc)[:80]}")
+        _earn_store[s] = out
+        EARN_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        EARN_CACHE.write_text(json.dumps(_earn_store))
+    return {dt.date.fromisoformat(d) for d in _earn_store[s]}
 
 
-def lagged_beta(px: pd.DataFrame, win: int = 250) -> pd.DataFrame:
-    r = np.log(px).diff()
-    rm = r["SPY"]
-    var = rm.rolling(win, min_periods=200).var()
-    return pd.DataFrame({t: (r[t].rolling(win, min_periods=200).cov(rm) / var).shift(1)
-                         for t in r.columns if t != "SPY"})
+_edgar: dict[str, set] = {}
 
 
-# ----------------------------------------------------------------------------- event positions (no returns)
+def us_filer_earnings(cik: str) -> set[dt.date]:
+    if cik not in _edgar:
+        if SELFTEST:
+            rng = np.random.default_rng(int(cik))
+            _edgar[cik] = {dt.date(2005, 1, 20) + dt.timedelta(days=int(x)) for x in np.arange(0, 7800, 91) + rng.integers(0, 5)}
+        else:
+            try:
+                _edgar[cik] = earnings_dates(cik)
+            except Exception as exc:  # noqa: BLE001
+                log(f"earnings dates failed for {cik}: {str(exc)[:80]}")
+                _edgar[cik] = set()
+    return _edgar[cik]
 
-def place_events(s: pd.DataFrame, px: pd.DataFrame, shift_days: dict[str, int] | None = None) -> tuple[pd.DataFrame, dict]:
-    """Rules 16a and 8: choose the line, set day 0, one event per (ticker, day 0), overlap rule. Reads no return."""
+
+def near_local(day: pd.Timestamp, dates: set[dt.date], idx: pd.DatetimeIndex, n: int = 2) -> bool:
+    p = idx.searchsorted(day)
+    for d in dates:
+        if abs((day.date() - d).days) <= 10 and abs(int(idx.searchsorted(pd.Timestamp(d))) - p) <= n:
+            return True
+    return False
+
+
+# ----------------------------------------------------------------------------- per-line market model (rules 8a, 9)
+
+class Line:
+    """A traded line with abnormal returns against its market's benchmark: the fund model by default, the index model
+    for an event whose estimation window the fund does not cover (rule 8a)."""
+
+    def __init__(self, s: str, ex: str, hist: dict):
+        self.s, self.ex = s, ex
+        self.px = hist[s]["close"]
+        self.idx = self.px.index
+        self.models = {}
+        for kind, b in zip(("fund", "index"), BENCH[ex]):
+            h = hist.get(b, EMPTY)
+            if not len(h):
+                continue
+            j = pd.concat([self.px.rename("x"), h["close"].rename("m")], axis=1, join="inner").dropna()
+            if len(j) < 400:
+                continue
+            ar = rolling_ar(j[["x"]], j["m"]).get("x")
+            if ar is None:
+                continue
+            mret = np.log(j["m"]).diff()
+            r = np.log(j["x"]).diff()
+            beta = (r.rolling(250, min_periods=200).cov(mret) / mret.rolling(250, min_periods=200).var()).shift(1)
+            self.models[kind] = dict(ar=ar, mret=mret, beta=beta, bench=b)
+
+    def model_for(self, day0: pd.Timestamp):
+        for kind in ("fund", "index"):
+            m = self.models.get(kind)
+            if m is not None and int(m["ar"].index.searchsorted(day0)) >= EST_WIN:
+                return kind, m
+        return None, None
+
+
+def first_session(line_idx: pd.DatetimeIndex, ex: str, forum: str, decided: dt.date) -> int:
+    """Rule 8b: the first session of the line's own market that opens after publication. Same day for US lines and
+    for European lines on EU judgments; otherwise the next local session."""
+    same_day = ex == "US" or (ex in EUROPE and forum == "eu")
+    return int(line_idx.searchsorted(pd.Timestamp(decided if same_day else decided + dt.timedelta(days=1))))
+
+
+def reaction(line: Line, day0: pd.Timestamp, cik: str) -> dict | None:
+    kind, m = line.model_for(day0)
+    if m is None:
+        return None
+    ar = m["ar"]
+    idx = ar.index
+    pos = int(idx.searchsorted(day0))
+    if pos < 1 or pos >= len(idx) or idx[pos] != day0 or pos + 2 + HOLD >= len(idx):
+        return None
+    a, sg = ar["ar"].values, ar["sigma"].values
+    if not np.isfinite(sg[pos]) or sg[pos] <= 0:
+        return None
+    R = a[pos] + a[pos + 1]
+    z = R / (sg[pos] * math.sqrt(2))
+    s0, s1 = float(m["mret"].get(idx[pos], np.nan)), float(m["mret"].get(idx[pos + 1], np.nan))
+    calm = np.isfinite(s0) and np.isfinite(s1) and abs(s0) <= CALM and abs(s1) <= CALM
+    if cik:
+        ed = us_filer_earnings(cik)
+        earn = near_earnings(idx[pos].date(), ed) or near_earnings(idx[pos + 1].date(), ed)
+    else:
+        ed = eodhd_earnings(line.s)
+        earn = near_local(idx[pos], ed, idx) or near_local(idx[pos + 1], ed, idx)
+    return dict(model=kind, bench=m["bench"], pos=pos, R=R, z=z, sigma=float(sg[pos]), calm=calm, earn=earn,
+                reacting=bool(abs(z) >= REACT_Z and calm and not earn), a=a, idx=idx,
+                beta=float(m["beta"].get(idx[pos], np.nan)))
+
+
+# ----------------------------------------------------------------------------- event placement (rules 7, 8, 8b, 16a)
+
+def place_events(s: pd.DataFrame, lines: dict[str, Line], us_only: bool = False,
+                 shift_days: dict[str, int] | None = None) -> tuple[pd.DataFrame, dict]:
+    """Chooses the line, sets day 0 and keeps one event per (issuer, day 0). Reads no return."""
     notes: dict[str, int] = {}
 
     def bump(k: str, n: int = 1) -> None:
@@ -206,175 +333,148 @@ def place_events(s: pd.DataFrame, px: pd.DataFrame, shift_days: dict[str, int] |
 
     rows = []
     for r in s.itertuples(index=False):
-        d = r.date + dt.timedelta(days=(shift_days or {}).get(r.forum, 0))
-        line, cik, tier = r.ticker, r.cik, r.tier
-        ok = False
-        for cand, ccik, ctier in ((r.ticker, r.cik, r.tier), (r.fallback_ticker, r.fallback_cik, "fallback")):
-            if not cand or cand not in px.columns:
-                continue
-            col = px[cand].dropna()
-            pos = int(col.index.searchsorted(pd.Timestamp(d)))
-            if pos < len(col) and pos >= HISTORY and (col.index[pos] - pd.Timestamp(d)).days <= 5:
-                line, cik, tier, ok = cand, ccik, (r.tier if ctier != "fallback" else f"{r.tier}>fallback"), True
+        decided = r.date + dt.timedelta(days=(shift_days or {}).get(r.forum, 0))
+        chosen = None
+        for group, issuer, cik, label in ((r.lines, r.issuer, r.cik, r.tier),
+                                          (r.fallback_lines, r.fallback_issuer, r.fallback_cik, f"{r.tier}>fallback")):
+            for ln in [x for x in group.split(";") if x]:
+                s_, ex = sym(ln)
+                if us_only and ex != "US":
+                    continue
+                L = lines.get(s_)
+                if L is None:
+                    continue
+                pos = first_session(L.idx, ex, r.forum, decided)
+                if HISTORY <= pos < len(L.idx) and (L.idx[pos] - pd.Timestamp(decided)).days <= 7:
+                    chosen = (s_, ex, issuer, cik, label, L.idx[pos])
+                    break
+            if chosen:
                 break
-        if not ok:
-            bump("no line with a close on day 0 and 260 prior trading days (rule 16a)")
+        if not chosen:
+            bump("no line with a session on day 0 and 260 prior sessions (rules 7 and 16a)")
             continue
-        if line != r.ticker:
-            bump("delisted line replaced by parent link (rule 16a)")
-        idx = px.index
-        pos = int(idx.searchsorted(pd.Timestamp(d)))
+        s_, ex, issuer, cik, label, d0 = chosen
+        if label.endswith(">fallback"):
+            bump("party's own lines unusable; parent link used (rule 16a)")
+        if ex != "US":
+            bump(f"home-market line used: {ex}")
         rows.append(dict(forum=r.forum, ruling=r.ruling, inv=r.inv, decision_date=r.date, side=r.side, name=r.name,
-                         tier=tier, ticker=line, cik=cik, link_dated=bool(r.link_dated), pos=pos,
-                         day0=idx[pos].date() if pos < len(idx) else None))
+                         tier=label, issuer=issuer, line=s_, exchange=ex, cik=cik, link_dated=bool(r.link_dated), day0=d0))
     ev = pd.DataFrame(rows)
     if ev.empty:
         return ev, notes
-    ev = ev[ev["day0"].notna()]
     out = []
-    for t, g in ev.groupby("ticker"):
-        last = None
-        for pos, gg in g.sort_values("pos").groupby("pos", sort=True):
-            if gg["side"].nunique() > 1 and gg["ruling"].nunique() == 1:
-                bump("same line on both sides of one decision")
-                continue
-            if last is not None and pos - last <= OVERLAP:
-                bump("overlapping event (rule 8)")
-                continue
-            last = pos
-            keep = gg.assign(rank=gg["tier"].str.split(">").str[0].map(TIER_RANK)).sort_values("rank").iloc[0]
-            row = keep.drop(labels="rank").to_dict()
-            row["n_rulings"] = int(gg["ruling"].nunique())
-            row["inv_all"] = ";".join(sorted({x for x in gg["inv"] if x}))
-            if len(gg) > 1:
-                bump("rows merged into one event per (ticker, day 0)", len(gg) - 1)
-            out.append(row)
-    return pd.DataFrame(out), notes
+    for _, g in ev.groupby("issuer"):
+        for ln, gl in g.groupby("line"):       # an issuer's line can change over time (rule 7); overlap per line
+            idx = lines[ln].idx
+            gl = gl.assign(pos=[int(idx.searchsorted(d)) for d in gl["day0"]])
+            last = None
+            for pos, gg in gl.sort_values("pos").groupby("pos", sort=True):
+                if gg["side"].nunique() > 1 and gg["ruling"].nunique() == 1:
+                    bump("same issuer on both sides of one decision")
+                    continue
+                if last is not None and pos - last <= OVERLAP:
+                    bump("overlapping event (rule 8)")
+                    continue
+                last = pos
+                keep = gg.assign(rank=gg["tier"].str.split(">").str[0].map(TIER_RANK)).sort_values("rank").iloc[0]
+                row = keep.drop(labels=["rank", "pos"]).to_dict()
+                row["inv_all"] = ";".join(sorted({x for x in gg["inv"] if x}))
+                if len(gg) > 1:
+                    bump("rows merged into one event per (issuer, day 0)", len(gg) - 1)
+                out.append(row)
+    out = pd.DataFrame(out)
+    out["day0"] = pd.to_datetime(out["day0"])
+    return out, notes
 
 
-# ----------------------------------------------------------------------------- earnings and screen
-
-_edates: dict[str, set] = {}
-
-
-def edates_for(cik: str) -> set | None:
-    if not cik:
-        return None
-    if cik not in _edates:
-        if SELFTEST:
-            rng = np.random.default_rng(int(cik))
-            _edates[cik] = {dt.date(2005, 1, 20) + dt.timedelta(days=int(x)) for x in np.arange(0, 7800, 91) + rng.integers(0, 5)}
-        else:
-            try:
-                _edates[cik] = earnings_dates(cik)
-            except Exception as exc:  # noqa: BLE001
-                log(f"earnings dates failed for {cik}: {str(exc)[:80]}")
-                _edates[cik] = set()
-    return _edates[cik]
+def load_lines(s: pd.DataFrame) -> tuple[dict[str, Line], dict, dict]:
+    syms = {sym(x) for col in ("lines", "fallback_lines") for v in s[col] for x in v.split(";") if x}
+    bench_syms = {b for ex in {e for _, e in syms} for b in BENCH[ex]}
+    hist = {x: eod_history(x) for x in sorted({a for a, _ in syms} | bench_syms)}
+    lines = {a: Line(a, ex, hist) for a, ex in syms if len(hist.get(a, EMPTY))}
+    cover = {}
+    for ex in sorted({e for _, e in syms}):
+        f, i = BENCH[ex]
+        hf, hi = hist.get(f, EMPTY), hist.get(i, EMPTY)
+        cover[ex] = dict(fund=f, fund_rows=len(hf), fund_first=str(hf.index.min().date()) if len(hf) else "",
+                         index=i, index_rows=len(hi), index_first=str(hi.index.min().date()) if len(hi) else "")
+    hl = {x: h.rename(columns={"high": "High", "low": "Low"})[["High", "Low"]] for x, h in hist.items() if len(h)}
+    return lines, cover, hl
 
 
-def reaction(ar: pd.DataFrame, spy: pd.Series, pos: int, cik: str) -> dict | None:
-    """Rule 9 screen at a position. Returns None if the window is incomplete."""
-    idx = ar.index
-    if pos < 1 or pos + 2 + HOLD >= len(idx):
-        return None
-    a, sg = ar["ar"].values, ar["sigma"].values
-    if not np.isfinite(sg[pos]) or sg[pos] <= 0:
-        return None
-    R = a[pos] + a[pos + 1]
-    z = R / (sg[pos] * math.sqrt(2))
-    s0, s1 = float(spy.get(idx[pos], np.nan)), float(spy.get(idx[pos + 1], np.nan))
-    calm = np.isfinite(s0) and np.isfinite(s1) and abs(s0) <= CALM and abs(s1) <= CALM
-    ed = edates_for(cik)
-    earn = None if ed is None else (near_earnings(idx[pos].date(), ed) or near_earnings(idx[pos + 1].date(), ed))
-    return dict(R=R, z=z, sigma=float(sg[pos]), calm=calm, earn=earn,
-                reacting=bool(abs(z) >= REACT_Z and calm and not earn))
-
-
-# ----------------------------------------------------------------------------- stage 1: D and n*
-
-def ar_panel(px: pd.DataFrame) -> tuple[dict, pd.Series]:
-    ars = rolling_ar(px[[c for c in px.columns if c != "SPY"]], px["SPY"])
-    return ars, np.log(px["SPY"]).diff()
-
+# ----------------------------------------------------------------------------- stage 1: coverage, D and n*
 
 def stage_nstar() -> None:
     require_frozen()
     s, _ = resolve_tiers(load_sides())
-    px, _ = price_panel(sorted({t for t in s["ticker"] if t} | {t for t in s["fallback_ticker"] if t}))
-    ev, notes = place_events(s, px)
-    ars, spy = ar_panel(px)
+    lines, cover, _ = load_lines(s)
+    ev, notes = place_events(s, lines)
+    NSTAR.parent.mkdir(parents=True, exist_ok=True)
+    missing = sorted(ex for ex in set(ev["exchange"]) if not cover[ex]["fund_rows"] and not cover[ex]["index_rows"])
+    if missing:
+        NSTAR.with_name("benchmark_coverage.json").write_text(json.dumps(cover, indent=2))
+        sys.exit(f"no rule 8a benchmark series for markets with events: {missing}; see benchmark_coverage.json")
     vals, seen = [], set()
-    for t, g in ev.groupby("ticker"):
-        if t not in ars:
-            continue
-        ar = ars[t]
-        idx = ar.index
-        cik = str(g["cik"].iloc[0])
-        rpos = [int(idx.searchsorted(pd.Timestamp(d))) for d in g["decision_date"]]
+    for (ln, cik), g in ev.groupby(["line", "cik"]):
+        L = lines[ln]
+        rpos = [int(L.idx.searchsorted(d)) for d in g["day0"]]
         for p0 in rpos:
-            for q in range(max(1, p0 - CTRL_SPAN), min(len(idx) - HOLD - 3, p0 + CTRL_SPAN)):
-                if (t, q) in seen or any(abs(q - rp) <= CTRL_GAP for rp in rpos):
+            for q in range(max(1, p0 - CTRL_SPAN), min(len(L.idx) - HOLD - 3, p0 + CTRL_SPAN)):
+                if (ln, q) in seen or any(abs(q - rp) <= CTRL_GAP for rp in rpos):
                     continue
-                seen.add((t, q))
-                x = reaction(ar, spy, q, cik)
+                seen.add((ln, q))
+                x = reaction(L, L.idx[q], cik)
                 if x is None or not x["reacting"]:
                     continue
-                a = ar["ar"].values
-                vals.append(float(np.sign(x["R"]) * a[q + 2: q + 2 + HOLD].sum()) / (x["sigma"] * math.sqrt(HOLD)))
+                a, p = x["a"], x["pos"]
+                vals.append(float(np.sign(x["R"]) * a[p + 2: p + 2 + HOLD].sum()) / (x["sigma"] * math.sqrt(HOLD)))
     v = np.asarray(vals)
     D = float(np.std(v, ddof=1)) if len(v) > 1 else float("nan")
     nstar = int(math.ceil(((Z_A + Z_B) * D / DELTA) ** 2)) if np.isfinite(D) else None
     rec = dict(spec_sha256=spec_sha(), computed_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-               delta=DELTA, control_days=int(len(v)), D=D, nstar=nstar, events_placed=int(len(ev)), notes=notes)
-    NSTAR.parent.mkdir(parents=True, exist_ok=True)
-    NSTAR.write_text(json.dumps(rec, indent=2))
+               delta=DELTA, control_days=int(len(v)), D=D, nstar=nstar, events_placed=int(len(ev)),
+               events_by_exchange=ev["exchange"].value_counts().to_dict(), benchmark_coverage=cover, notes=notes)
+    NSTAR.write_text(json.dumps(rec, indent=2, default=str))
     log(f"n* record: D {D:.4f} on {len(v)} control days, n* {nstar} -> {NSTAR}")
 
 
-# ----------------------------------------------------------------------------- stage 2: returns
+# ----------------------------------------------------------------------------- stage 2: returns (rules 9 to 12)
 
-def event_returns(ev: pd.DataFrame, px: pd.DataFrame, hl: dict, ars: dict, spy: pd.Series) -> pd.DataFrame:
-    beta = lagged_beta(px)
-    for t, f in hl.items():
-        cost_gate._cache[t] = f          # the cost gate reads EODHD high and low, not yfinance
+def event_returns(ev: pd.DataFrame, lines: dict[str, Line], hl: dict) -> pd.DataFrame:
+    for x, f in hl.items():
+        cost_gate._cache[x] = f            # the cost gate reads EODHD high and low
     rows = []
     for r in ev.to_dict("records"):
-        t = r["ticker"]
-        if t not in ars:
-            r["status"] = "no abnormal-return history"
-            rows.append(r)
-            continue
-        ar = ars[t]
-        pos = int(ar.index.searchsorted(pd.Timestamp(r["day0"])))
-        if pos >= len(ar.index) or ar.index[pos].date() != r["day0"]:
-            r["status"] = "day 0 outside the abnormal-return history"
-            rows.append(r)
-            continue
-        x = reaction(ar, spy, pos, str(r["cik"]))
+        x = reaction(lines[r["line"]], r["day0"], r["cik"])
         if x is None:
-            r["status"] = "window incomplete"
+            r["status"] = "window incomplete or no benchmark model"
             rows.append(r)
             continue
-        r.update(status="ok", z=x["z"], sigma=x["sigma"], calm=x["calm"],
-                 earnings_unknown=x["earn"] is None, reacting=x["reacting"])
+        r.update(status="ok", model=x["model"], benchmark=x["bench"], z=x["z"], sigma=x["sigma"], calm=x["calm"],
+                 reacting=x["reacting"])
         if x["reacting"]:
-            a = ar["ar"].values
-            G = float(np.sign(x["R"]) * a[pos + 2: pos + 2 + HOLD].sum())
-            b = float(beta[t].iloc[beta.index.searchsorted(pd.Timestamp(r["day0"]))]) if t in beta else float("nan")
-            c = cost_gate.round_trip([(t, 1.0), ("SPY", b)], r["day0"]) if np.isfinite(b) else float("nan")
+            a, p, idx = x["a"], x["pos"], x["idx"]
+            G = float(np.sign(x["R"]) * a[p + 2: p + 2 + HOLD].sum())
+            b = x["beta"]
+            c = cost_gate.round_trip([(r["line"], 1.0), (x["bench"], b)], r["day0"].date()) if np.isfinite(b) else float("nan")
             scale = x["sigma"] * math.sqrt(HOLD)
             N = G - c if np.isfinite(c) else float("nan")
             r.update(direction="long" if x["R"] > 0 else "short", G=G, beta=b, cost=c, N=N, SG=G / scale, SN=N / scale,
-                     entry=ar.index[pos + 1].date(), exit=ar.index[pos + 1 + HOLD].date())
+                     entry=idx[p + 1].date(), exit=idx[p + 1 + HOLD].date())
         rows.append(r)
-    return pd.DataFrame(rows)
+    out = pd.DataFrame(rows)
+    out["day0"] = pd.to_datetime(out["day0"]).dt.date
+    if "reacting" not in out:
+        out["reacting"] = False
+    out["reacting"] = out["reacting"].fillna(False).astype(bool)
+    return out
 
 
 # ----------------------------------------------------------------------------- inference (rules 14 to 18)
 
 def clusters(df: pd.DataFrame, by: str = "date") -> np.ndarray:
-    """Union-find: events sharing a day 0 or (for ITC) an investigation are one cluster; `by="ticker"` for the
+    """Union-find: events sharing a day 0 or (ITC) an investigation are one cluster; by="issuer" for the
     parent-firm variant."""
     n = len(df)
     parent = list(range(n))
@@ -385,21 +485,17 @@ def clusters(df: pd.DataFrame, by: str = "date") -> np.ndarray:
             i = parent[i]
         return i
 
-    def union(i: int, j: int) -> None:
-        ri, rj = find(i), find(j)
-        if ri != rj:
-            parent[rj] = ri
-
     keys: dict[str, int] = {}
     for i, r in enumerate(df.itertuples(index=False)):
-        ks = [f"t:{r.ticker}"] if by == "ticker" else [f"d:{r.day0}"] + [f"i:{x}" for x in str(r.inv_all).split(";") if x]
+        ks = [f"t:{r.issuer}"] if by == "issuer" else [f"d:{r.day0}"] + [f"i:{x}" for x in str(r.inv_all).split(";") if x]
         for k in ks:
             if k in keys:
-                union(i, keys[k])
+                a, b = find(i), find(keys[k])
+                if a != b:
+                    parent[b] = a
             else:
                 keys[k] = i
-    roots = [find(i) for i in range(n)]
-    _, lab = np.unique(roots, return_inverse=True)
+    _, lab = np.unique([find(i) for i in range(n)], return_inverse=True)
     return lab
 
 
@@ -423,15 +519,18 @@ def cluster_bootstrap_p(v: np.ndarray, lab: np.ndarray, draws: int = DRAWS, seed
 def kolari_pynnonen(v: np.ndarray, rbar: float) -> tuple[float, float]:
     v = v[np.isfinite(v)]
     n = len(v)
-    if n < 3 or not np.isfinite(rbar):
+    if n < 3 or not np.isfinite(rbar) or 1 + (n - 1) * rbar <= 0:
         return float("nan"), float("nan")
-    t = v.mean() / (v.std(ddof=1) / math.sqrt(n))
-    t_adj = t * math.sqrt(max(1 - rbar, 0) / (1 + (n - 1) * rbar)) if 1 + (n - 1) * rbar > 0 else float("nan")
-    return t_adj, 0.5 * math.erfc(t_adj / math.sqrt(2))
+    t = v.mean() / (v.std(ddof=1) / math.sqrt(n)) * math.sqrt(max(1 - rbar, 0) / (1 + (n - 1) * rbar))
+    return t, 0.5 * math.erfc(t / math.sqrt(2))
 
 
-def mean_cross_corr(ars: dict, tickers: list[str]) -> float:
-    cols = {t: ars[t]["ar"] for t in tickers if t in ars}
+def mean_cross_corr(lines: dict[str, Line], syms: list[str]) -> float:
+    cols = {}
+    for x in syms:
+        m = lines[x].models.get("fund") or lines[x].models.get("index")
+        if m is not None:
+            cols[x] = m["ar"]["ar"]
     if len(cols) < 2:
         return float("nan")
     c = pd.DataFrame(cols).corr(min_periods=250).values
@@ -441,7 +540,9 @@ def mean_cross_corr(ars: dict, tickers: list[str]) -> float:
 
 
 def stats(df: pd.DataFrame, by: str = "date", col: str = "SN") -> dict:
-    ok = df[np.isfinite(df[col].astype(float))] if col in df else df.iloc[0:0]
+    if df is None or df.empty or col not in df:
+        return dict(n=0)
+    ok = df[np.isfinite(df[col].astype(float))]
     n = len(ok)
     if n == 0:
         return dict(n=0)
@@ -454,7 +555,7 @@ def stats(df: pd.DataFrame, by: str = "date", col: str = "SN") -> dict:
 
 
 def verdict(sn: dict, sg: dict, nstar: int) -> str:
-    """Rules 17 and 18, at the Holm level for Moon-T run before Tide (rule 15)."""
+    """Rules 17 and 18 at the Holm level for Moon-T run before Tide (rule 15)."""
     if sn.get("n", 0) < nstar:
         return "UNSCORABLE"
     if sn["mean"] > 0 and sn["p"] < ALPHA_FIRST and sn["median"] > 0 and sn["trimmed"] > 0:
@@ -468,10 +569,6 @@ def verdict(sn: dict, sg: dict, nstar: int) -> str:
 
 # ----------------------------------------------------------------------------- Databento quoted-spread variant
 
-def _db_symbol(t: str) -> str:
-    return t.replace("-", ".")
-
-
 def _close_window(d: dt.date) -> tuple[str, str]:
     a = dt.datetime.combine(d, dt.time(15, 30), NY).astimezone(dt.timezone.utc)
     b = dt.datetime.combine(d, dt.time(16, 0), NY).astimezone(dt.timezone.utc)
@@ -479,10 +576,10 @@ def _close_window(d: dt.date) -> tuple[str, str]:
 
 
 def quoted_spreads(reqs: list[tuple[str, dt.date]]) -> tuple[dict, str]:
-    """Median (ask - bid) / mid over 15:30 to 16:00 New York time, per (ticker, day), from XNAS.ITCH bbo-1m."""
+    """Median (ask - bid) / mid over 15:30 to 16:00 New York time, per (code, day), from XNAS.ITCH bbo-1m."""
     if SELFTEST:
         rng = np.random.default_rng(3)
-        return {k: float(rng.uniform(0.0005, 0.004)) for k in reqs}, "synthetic quotes"
+        return {k: float(rng.uniform(0.0005, 0.004)) for k in reqs}, "run on synthetic quotes"
     key = os.environ.get("DATABENTO_API_KEY", "")
     if not key:
         return {}, "not run: DATABENTO_API_KEY is not set"
@@ -491,45 +588,49 @@ def quoted_spreads(reqs: list[tuple[str, dt.date]]) -> tuple[dict, str]:
     cache = json.loads(QUOTE_CACHE.read_text()) if QUOTE_CACHE.exists() else {}
     todo = [k for k in reqs if f"{k[0]}|{k[1]}" not in cache]
     est = 0.0
-    for t, d in todo:
+    for c, d in todo:
         a, b = _close_window(d)
         try:
-            est += float(client.metadata.get_cost(dataset="XNAS.ITCH", schema="bbo-1m", symbols=[_db_symbol(t)], start=a, end=b))
+            est += float(client.metadata.get_cost(dataset="XNAS.ITCH", schema="bbo-1m", symbols=[c.replace("-", ".")], start=a, end=b))
         except Exception as exc:  # noqa: BLE001
-            log(f"Databento cost estimate failed for {t} {d}: {str(exc)[:80]}")
+            log(f"Databento cost estimate failed for {c} {d}: {str(exc)[:80]}")
     if est > DATABENTO_CAP:
         return {}, f"not run: estimated Databento cost US${est:.2f} is above the cap of US${DATABENTO_CAP:.2f}"
-    for t, d in todo:
+    for c, d in todo:
         a, b = _close_window(d)
         val = float("nan")
         try:
-            q = client.timeseries.get_range(dataset="XNAS.ITCH", schema="bbo-1m", symbols=[_db_symbol(t)], start=a, end=b).to_df()
+            q = client.timeseries.get_range(dataset="XNAS.ITCH", schema="bbo-1m", symbols=[c.replace("-", ".")], start=a, end=b).to_df()
             if len(q):
                 bid, ask = q["bid_px_00"].astype(float), q["ask_px_00"].astype(float)
                 ok = (bid > 0) & (ask >= bid)
                 if ok.any():
                     val = float((((ask - bid) / ((ask + bid) / 2))[ok]).median())
         except Exception as exc:  # noqa: BLE001
-            log(f"Databento quotes failed for {t} {d}: {str(exc)[:80]}")
-        cache[f"{t}|{d}"] = val
+            log(f"Databento quotes failed for {c} {d}: {str(exc)[:80]}")
+        cache[f"{c}|{d}"] = val
     QUOTE_CACHE.parent.mkdir(parents=True, exist_ok=True)
     QUOTE_CACHE.write_text(json.dumps(cache))
-    out = {k: cache.get(f"{k[0]}|{k[1]}", float("nan")) for k in reqs}
-    return out, f"run; estimated cost of new requests US${est:.2f} (cap US${DATABENTO_CAP:.2f})"
+    return ({k: cache.get(f"{k[0]}|{k[1]}", float("nan")) for k in reqs},
+            f"run; estimated cost of new requests US${est:.2f} (cap US${DATABENTO_CAP:.2f})")
 
 
 def quoted_variant(conf: pd.DataFrame) -> tuple[pd.DataFrame, str]:
-    e = conf[(conf["entry"] >= DATABENTO_FROM) & np.isfinite(conf["SN"].astype(float))].copy()
+    if conf.empty or "SN" not in conf:
+        return conf.iloc[0:0], "no events"
+    e = conf[(conf["exchange"] == "US") & (conf["benchmark"] == "SPY.US") & (conf["entry"] >= DATABENTO_FROM)
+             & np.isfinite(conf["SN"].astype(float))].copy()
     if e.empty:
-        return e, "no events with entry on or after 1 May 2018"
-    reqs = sorted({(t, d) for t, d in zip(e["ticker"], e["entry"])} | {(t, d) for t, d in zip(e["ticker"], e["exit"])}
+        return e, "no US-line events with entry on or after 1 May 2018"
+    e["code"] = e["line"].str.rsplit(".", n=1).str[0]
+    reqs = sorted({(c, d) for c, d in zip(e["code"], e["entry"])} | {(c, d) for c, d in zip(e["code"], e["exit"])}
                   | {("SPY", d) for d in e["entry"]} | {("SPY", d) for d in e["exit"]})
     q, note = quoted_spreads(reqs)
     if not q:
         return e.iloc[0:0], note
     qc = []
     for r in e.itertuples(index=False):
-        s = [q.get((r.ticker, r.entry)), q.get((r.ticker, r.exit)), q.get(("SPY", r.entry)), q.get(("SPY", r.exit))]
+        s = [q.get((r.code, r.entry)), q.get((r.code, r.exit)), q.get(("SPY", r.entry)), q.get(("SPY", r.exit))]
         qc.append(s[0] + s[1] + abs(r.beta) * (s[2] + s[3]) if all(x is not None and np.isfinite(x) for x in s) else float("nan"))
     e["cost_quoted"] = qc
     e["SNq"] = (e["G"] - e["cost_quoted"]) / (e["sigma"] * math.sqrt(HOLD))
@@ -538,14 +639,24 @@ def quoted_variant(conf: pd.DataFrame) -> tuple[pd.DataFrame, str]:
 
 # ----------------------------------------------------------------------------- report
 
+HEAD = "| Sample | Events (clusters) | Mean | Median | Mean without largest 5% | Bootstrap p |\n|---|---|---|---|---|---|\n"
+
+
 def srow(label: str, s: dict) -> str:
     if not s.get("n"):
         return f"| {label} | 0 | | | | |\n"
-    return (f"| {label} | {s['n']} ({s['clusters']}) | {fmt(s['mean'])} | {fmt(s['median'])} | "
-            f"{fmt(s['trimmed'])} | {s['p']:.3f} |\n")
+    return f"| {label} | {s['n']} ({s['clusters']}) | {fmt(s['mean'])} | {fmt(s['median'])} | {fmt(s['trimmed'])} | {s['p']:.3f} |\n"
 
 
-HEAD = "| Sample | Events (clusters) | Mean | Median | Mean without largest 5% | Bootstrap p |\n|---|---|---|---|---|---|\n"
+def counts(d: dict) -> str:
+    return "; ".join(f"{k} ({n})" for k, n in d.items()) or "none"
+
+
+def confirmatory(ev: pd.DataFrame, cal: set) -> tuple[pd.DataFrame, pd.DataFrame]:
+    ev["calibration"] = [(x, d) in cal for x, d in zip(ev["line"], ev["day0"])]
+    ev["sample"] = np.where(ev["day0"] >= HOLDOUT_START, "holdout", "primary")
+    react = ev[ev["reacting"]].copy()
+    return react, react[~react["calibration"] & react["link_dated"]]
 
 
 def stage_run() -> tuple[str, pd.DataFrame]:
@@ -558,33 +669,30 @@ def stage_run() -> tuple[str, pd.DataFrame]:
     nstar = int(rec["nstar"])
     raw = load_sides()
     s, tnotes = resolve_tiers(raw)
-    px, hl = price_panel(sorted({t for t in s["ticker"] if t} | {t for t in s["fallback_ticker"] if t}))
-    ev, notes = place_events(s, px)
-    ars, spy = ar_panel(px)
+    lines, cover, hl = load_lines(s)
     cal = calibration_set()
-    ev["calibration"] = [(t, d) in cal for t, d in zip(ev["ticker"], ev["day0"])]
-    ev["sample"] = np.where(ev["day0"] >= HOLDOUT_START, "holdout", "primary")
-    ev = event_returns(ev, px, hl, ars, spy)
-    react = ev[(ev.get("reacting", False) == True)].copy()  # noqa: E712
-    conf = react[~react["calibration"] & react["link_dated"]]
+    ev, notes = place_events(s, lines)
+    ev = event_returns(ev, lines, hl)
+    react, conf = confirmatory(ev, cal)
     prim, hold = conf[conf["sample"] == "primary"], conf[conf["sample"] == "holdout"]
     sn, sg = stats(prim), stats(prim, col="SG")
     v = verdict(sn, sg, nstar)
-    rbar = mean_cross_corr(ars, sorted(set(prim["ticker"])))
-    kp_t, kp_p = kolari_pynnonen(prim["SN"].values.astype(float), rbar)
-
+    rbar = mean_cross_corr(lines, sorted(set(prim["line"])))
+    kp_t, kp_p = kolari_pynnonen(prim["SN"].values.astype(float) if len(prim) else np.array([]), rbar)
     L = ["# Result: Project Moon-T (the parent channel, tested as a trade net of costs)\n\n",
          f"Run {dt.date.today().isoformat()} against {'prereg/moon_t_prereg.md' if SPEC.exists() else 'the DRAFT (self-test)'}, "
          f"SHA-256 {spec_sha()}. n* recorded {rec['computed_utc']} before any event return: D = {rec['D']:.4f} on "
          f"{rec['control_days']} control days, delta {rec['delta']}, n* = {nstar}.\n\n",
          "## Counts\n\n",
-         f"- Input rows {len(raw)}; named parties after rule 5: {len(s)}; events placed: {len(ev)}; "
-         f"with a usable window: {int((ev['status'] == 'ok').sum())}; reacting: {len(react)}.\n",
-         "- Exclusions and merges: " + "; ".join(f"{k} ({n})" for k, n in {**tnotes, **notes}.items()) + ".\n",
-         "- Window status: " + "; ".join(f"{k} ({n})" for k, n in ev["status"].value_counts().items()) + ".\n",
-         f"- Reacting events that are calibration events (rule 6): {int(react['calibration'].sum())}; GLEIF links without "
-         f"start dates: {int((~react['link_dated']).sum())}; earnings dates unknown (no CIK): {int(react.get('earnings_unknown', pd.Series(dtype=bool)).fillna(False).sum())}.\n",
-         f"- Confirmatory reacting events: primary {len(prim)} (with costs {sn.get('n', 0)}), holdout {len(hold)}.\n\n",
+         f"- Input rows {len(raw)}; named parties after rule 5: {len(s)}; events placed: {len(ev)}; with a usable "
+         f"window: {int((ev['status'] == 'ok').sum())}; reacting: {len(react)}.\n",
+         f"- Exclusions, merges and line choices: {counts({**tnotes, **notes})}.\n",
+         f"- Window status: {counts(ev['status'].value_counts().to_dict())}.\n",
+         f"- Benchmark model used (rule 8a): {counts(ev['model'].value_counts().to_dict()) if 'model' in ev else 'none'}.\n",
+         f"- Reacting calibration events (rule 6): {int(react['calibration'].sum())}; GLEIF links without start dates: "
+         f"{int((~react['link_dated']).sum())}.\n",
+         f"- Confirmatory reacting events: primary {len(prim)} (with costs {sn.get('n', 0)}), holdout {len(hold)}; "
+         f"by exchange: {counts(prim['exchange'].value_counts().to_dict())}.\n\n",
          "## Decision (rules 14 to 18)\n\n", HEAD, srow("Primary, SN (decides)", sn), srow("Primary, SG (gross)", sg),
          srow("Holdout, SN", stats(hold)),
          f"\nHolm (rule 15): Moon-T is run before Tide, so it is tested at {ALPHA_FIRST}; Holm-adjusted p = "
@@ -596,38 +704,46 @@ def stage_run() -> tuple[str, pd.DataFrame]:
         ok = hs.get("n") and hs["mean"] > 0
         L.append(f"Holdout check (rule 19): {'mean SN above zero; carried forward to the paper log' if ok else 'Support not confirmed in the holdout; no paper trading'}.\n\n")
 
-    # variants (rule 20), primary confirmatory sample unless stated
     L += ["## Variants (rule 20; reported, never deciding)\n\n", HEAD]
+    ev_us, _ = place_events(s, lines, us_only=True)
+    if len(ev_us):
+        ev_us = event_returns(ev_us, lines, hl)
+        _, conf_us = confirmatory(ev_us, cal)
+        L.append(srow("US lines only (rule 7 before the 29 November amendment)", stats(conf_us[conf_us["sample"] == "primary"])))
+    for key, g in prim.groupby("exchange"):
+        L.append(srow(f"Exchange: {key}", stats(g)))
     for key, g in prim.groupby("forum"):
         L.append(srow(f"Forum: {key}", stats(g)))
-    for key, g in prim.groupby(prim["tier"].str.split(">").str[0]):
-        L.append(srow(f"Tier: {key}", stats(g)))
+    if len(prim):
+        for key, g in prim.groupby(prim["tier"].str.split(">").str[0]):
+            L.append(srow(f"Tier: {key}", stats(g)))
+        L.append(srow("Long only", stats(prim[prim["direction"] == "long"])))
     L.append(srow("Directly listed parties", stats(prim[prim["tier"] == "direct"])))
     L.append(srow("Parent-resolved parties", stats(prim[prim["tier"] != "direct"])))
-    L.append(srow("Long only", stats(prim[prim["direction"] == "long"])))
     L.append(srow("Raw (unscaled) N", stats(prim, col="N")))
     L.append(srow("Calibration events alone", stats(react[react["calibration"]])))
     L.append(srow("GLEIF links without start dates", stats(react[~react["link_dated"] & ~react["calibration"]])))
-    L.append(srow("Bootstrap clustered by parent firm", stats(prim, by="ticker")))
-    capped = prim.sort_values("day0").groupby("ticker").head(5)
-    L.append(srow("At most five events per parent", stats(capped)))
-    # ITC Presidential-review end: day 0 moved 60 calendar days after the final determination
+    L.append(srow("Bootstrap clustered by parent firm", stats(prim, by="issuer")))
+    L.append(srow("At most five events per parent", stats(prim.sort_values("day0").groupby("issuer").head(5))))
     itc = s[s["forum"] == "itc_fd"]
     if len(itc):
-        ev2, _ = place_events(itc, px, shift_days={"itc_fd": ITC_REVIEW_DAYS})
+        ev2, _ = place_events(itc, lines, shift_days={"itc_fd": ITC_REVIEW_DAYS})
         if len(ev2):
-            ev2["calibration"] = [(t, d) in cal for t, d in zip(ev2["ticker"], ev2["day0"])]
-            ev2 = event_returns(ev2, px, hl, ars, spy)
-            r2 = ev2[(ev2.get("reacting", False) == True) & ~ev2["calibration"] & ev2["link_dated"]]  # noqa: E712
-            L.append(srow("ITC final determinations at the end of Presidential review", stats(r2[r2["day0"] < HOLDOUT_START])))
+            ev2 = event_returns(ev2, lines, hl)
+            _, c2 = confirmatory(ev2, cal)
+            L.append(srow("ITC final determinations at the end of Presidential review", stats(c2[c2["sample"] == "primary"])))
     qv, qnote = quoted_variant(prim)
-    L.append(f"\nQuoted-spread cost (Databento, entries from 1 May 2018): {qnote}.\n\n")
+    L.append(f"\nQuoted-spread cost (Databento, US exchange lines, entries from 1 May 2018): {qnote}.\n\n")
     if len(qv):
         L += [HEAD, srow("Same events, Corwin and Schultz cost", stats(qv)), srow("Same events, quoted cost", stats(qv, col="SNq")),
               f"\nMedian round-trip cost: Corwin and Schultz {pct(float(qv['cost'].median()))}; quoted {pct(float(qv['cost_quoted'].median()))}.\n\n"]
-    L.append("## Limitations\n\nAs the specification's pre-mortem: survivorship in EODHD's delisted coverage; GLEIF relationship "
+    L.append("## Benchmark coverage (rule 8a)\n\n| Market | Fund (rows, first) | Index (rows, first) |\n|---|---|---|\n"
+             + "".join(f"| {ex} | {c['fund']} ({c['fund_rows']}, {c['fund_first']}) | {c['index']} ({c['index_rows']}, {c['index_first']}) |\n"
+                       for ex, c in cover.items()))
+    L.append("\n## Limitations\n\nAs the specification's pre-mortem: survivorship in EODHD's delisted coverage; GLEIF relationship "
              "periods; entry at the close of day +1; no borrow cost; common industry shocks across dates not modelled; Tier C "
-             "ownership recall; acquirer completion dates; thin ADR and OTC lines; parent concentration.\n")
+             "ownership recall; acquirer completion dates; thin ADR and OTC lines; parent concentration; home-market lines "
+             "unhedged for currency, with benchmark funds of differing tracking quality and a session's lag on US decisions.\n")
     out = result_path("moon_t")
     out.write_text("".join(L))
     ev.to_csv(out.with_suffix(".events.csv"), index=False)
@@ -638,44 +754,64 @@ def stage_run() -> tuple[str, pd.DataFrame]:
 # ----------------------------------------------------------------------------- self-test
 
 def synthetic(drift: float, seed: int = 11) -> None:
-    """Synthetic sides and prices. Reacting events get a planted two-day jump and a continuation of `drift`
-    (in units of sigma x sqrt 5) over days +2 to +6."""
+    """Synthetic sides and prices on two calendars (US and Tokyo). Reacting events get a planted two-day jump on the
+    line's own day 0 (rule 8b) and a continuation of `drift` (units of sigma x sqrt 5) over days +2 to +6. The Tokyo
+    fund starts late, so the index substitution of rule 8a is exercised."""
     rng = np.random.default_rng(seed)
-    idx = pd.bdate_range("2004-01-01", "2026-10-30")
-    tick = [f"SYN{i:03d}" for i in range(220)]
+    us_idx = pd.bdate_range("2004-01-01", "2026-10-30")
+    tk_idx = us_idx[rng.random(len(us_idx)) > 0.03]
+    SYN.clear()
+    SYN_EARN.clear()
+    mret = {}
+    for ex, idx in (("US", us_idx), ("TSE", tk_idx)):
+        r = rng.normal(0.0003, 0.010, len(idx))
+        mret[ex] = r
+        c = 100 * np.exp(np.cumsum(r))
+        fund = pd.DataFrame({"close": c, "high": c * 1.004, "low": c * 0.996}, index=idx)
+        SYN[BENCH[ex][0]] = fund.iloc[1500:] if ex == "TSE" else fund
+        SYN[BENCH[ex][1]] = fund
+    issuers = []
+    for i in range(220):
+        tokyo = i % 5 == 0
+        issuers.append(dict(issuer=f"I{i:03d}", lines=f"TSE:{1000 + i};US:J{i:03d}" if tokyo else f"US:SYN{i:03d}",
+                            cik="" if tokyo else str(100000 + i)))
     rows = []
     forums = ["scotus", "cafc", "itc_id", "itc_fd"]
     for i in range(2600):
         f = forums[i % 4]
-        d = idx[int(rng.integers(400, len(idx) - 30))].date() - dt.timedelta(days=int(rng.integers(0, 2)))
-        inv = f"337-{int(rng.integers(1000, 1300))}" if f.startswith("itc") else ""
-        t = tick[int(rng.integers(0, len(tick)))]
+        d = us_idx[int(rng.integers(400, len(us_idx) - 30))].date() - dt.timedelta(days=int(rng.integers(0, 2)))
+        iss = issuers[int(rng.integers(0, len(issuers)))]
         tier = str(rng.choice(["direct", "A", "B1", "B2", "C"], p=[0.4, 0.1, 0.25, 0.15, 0.1]))
-        rows.append(dict(forum=f, ruling=f"{f}{i}", inv=inv, date=d.isoformat(), side=str(rng.choice(["p", "r"])),
-                         name=f"N{i}", tier=tier, ticker=t, cik=str(100000 + tick.index(t)),
-                         fallback_ticker="", fallback_cik="", link_dated=str(bool(rng.random() > 0.05))))
-        if rng.random() < 0.03:   # a second, lower tier naming another line: rule 5
-            rows.append({**rows[-1], "tier": "C", "ticker": tick[int(rng.integers(0, len(tick)))]})
+        rows.append(dict(forum=f, ruling=f"{f}{i}", inv=f"337-{int(rng.integers(1000, 1300))}" if f.startswith("itc") else "",
+                         date=d.isoformat(), side=str(rng.choice(["p", "r"])), name=f"N{i}", tier=tier, issuer=iss["issuer"],
+                         lines=iss["lines"], cik=iss["cik"], fallback_lines="", fallback_issuer="", fallback_cik="",
+                         link_dated=str(bool(rng.random() > 0.05))))
+        if rng.random() < 0.03:   # a second, lower tier naming another issuer: rule 5
+            other = issuers[int(rng.integers(0, len(issuers)))]
+            rows.append({**rows[-1], "tier": "C", "issuer": other["issuer"], "lines": other["lines"], "cik": other["cik"]})
     s = pd.DataFrame(rows)
     DATA.mkdir(parents=True, exist_ok=True)
     s.to_csv(SIDES, index=False)
-    spy_r = rng.normal(0.0003, 0.010, len(idx))
-    SYN.clear()
-    SYN["SPY"] = pd.DataFrame({"close": 100 * np.exp(np.cumsum(spy_r))}, index=idx)
-    SYN["SPY"]["high"], SYN["SPY"]["low"] = SYN["SPY"]["close"] * 1.004, SYN["SPY"]["close"] * 0.996
-    for t in tick:
-        sig = float(rng.uniform(0.010, 0.025))
-        e = rng.normal(0, sig, len(idx))
-        for d in s.loc[s["ticker"] == t, "date"]:
-            p = int(idx.searchsorted(pd.Timestamp(d)))
-            if p + 8 < len(idx) and rng.random() < 0.3:
-                sgn = 1 if rng.random() < 0.5 else -1
-                e[p] += sgn * 3.5 * sig
-                e[p + 1] += sgn * 1.0 * sig
-                e[p + 2: p + 7] += sgn * drift * sig * math.sqrt(HOLD) / HOLD
-        c = 100 * np.exp(np.cumsum(float(rng.uniform(0.6, 1.4)) * spy_r + e))
-        w = np.abs(rng.normal(0.008, 0.003, len(idx)))
-        SYN[t] = pd.DataFrame({"close": c, "high": c * (1 + w), "low": c * (1 - w)}, index=idx)
+    for iss in issuers:
+        mine = s[s["issuer"] == iss["issuer"]]
+        for k, ln in enumerate(iss["lines"].split(";")):
+            code, ex = sym(ln)
+            idx = tk_idx if ex == "TSE" else us_idx
+            sig = float(rng.uniform(0.010, 0.025))
+            e = rng.normal(0, sig, len(idx))
+            if k == 0:                                   # plant on the line rule 7 selects
+                for f, d in zip(mine["forum"], mine["date"]):
+                    p = first_session(idx, ex, f, dt.date.fromisoformat(d))
+                    if p + 8 < len(idx) and rng.random() < 0.3:
+                        sgn = 1 if rng.random() < 0.5 else -1
+                        e[p] += sgn * 3.5 * sig
+                        e[p + 1] += sgn * 1.0 * sig
+                        e[p + 2: p + 7] += sgn * drift * sig * math.sqrt(HOLD) / HOLD
+            c = 100 * np.exp(np.cumsum(float(rng.uniform(0.6, 1.4)) * mret[ex] + e))
+            w = np.abs(rng.normal(0.008, 0.003, len(idx)))
+            SYN[code] = pd.DataFrame({"close": c, "high": c * (1 + w), "low": c * (1 - w)}, index=idx)
+            if ex == "TSE":
+                SYN_EARN[code] = {idx[j].date() for j in range(30, len(idx), 63)}
     for f in (NSTAR, QUOTE_CACHE):
         if f.exists():
             f.unlink()
@@ -683,16 +819,21 @@ def synthetic(drift: float, seed: int = 11) -> None:
 
 def selftest() -> None:
     os.environ.setdefault("RULINGS_SCRATCH", str(SCRATCH / "results"))
-    # unit checks
-    df = pd.DataFrame(dict(ticker=["A", "B", "C", "D"], day0=[dt.date(2020, 1, 2)] * 2 + [dt.date(2020, 1, 3), dt.date(2020, 1, 6)],
+    df = pd.DataFrame(dict(issuer=list("ABCD"), day0=[dt.date(2020, 1, 2)] * 2 + [dt.date(2020, 1, 3), dt.date(2020, 1, 6)],
                            inv_all=["", "", "337-1", "337-1"]))
     lab = clusters(df)
     assert lab[0] == lab[1] and lab[2] == lab[3] and lab[0] != lab[2], "clusters: shared date or investigation"
     assert cluster_bootstrap_p(np.array([1.0, 1.0, 1.0]), np.array([0, 0, 0])) == 0.0
-    t = pd.DataFrame(dict(forum=["x", "x"], ruling=["1", "1"], side=["p", "p"], name=["n", "n"], tier=["C", "B1"], ticker=["Q", "R"]))
+    t = pd.DataFrame(dict(forum=["x", "x"], ruling=["1", "1"], side=["p", "p"], name=["n", "n"], tier=["C", "B1"], issuer=["Q", "R"]))
     r, n = resolve_tiers(t)
-    assert len(r) == 1 and r["ticker"].iloc[0] == "R" and list(n.values()) == [1], "rule 5: highest tier wins"
+    assert len(r) == 1 and r["issuer"].iloc[0] == "R" and list(n.values()) == [1], "rule 5: highest tier wins"
     assert math.ceil(((Z_A + Z_B) * 1.0 / DELTA) ** 2) == 99, "rule 16 formula"
+    cal = pd.bdate_range("2020-01-01", "2020-01-31")
+    wed = dt.date(2020, 1, 8)
+    assert cal[first_session(cal, "US", "scotus", wed)].date() == wed, "rule 8b: US line, same day"
+    assert cal[first_session(cal, "TSE", "scotus", wed)].date() == dt.date(2020, 1, 9), "rule 8b: Asian line, next session"
+    assert cal[first_session(cal, "LSE", "eu", wed)].date() == wed, "rule 8b: European line on an EU judgment, same day"
+    assert cal[first_session(cal, "LSE", "cafc", wed)].date() == dt.date(2020, 1, 9), "rule 8b: European line on a US decision"
     results = {}
     for drift in (0.0, 1.0):
         synthetic(drift)
@@ -700,14 +841,19 @@ def selftest() -> None:
         rec = json.loads(NSTAR.read_text())
         assert rec["nstar"] and rec["control_days"] > 100, "n* recorded on control days"
         v, ev = stage_run()
-        prim = ev[(ev.get("reacting") == True) & (ev["sample"] == "primary") & ev["link_dated"]]  # noqa: E712
-        results[drift] = (v, float(np.nanmean(prim["SG"].astype(float))), float(np.nanmean(prim["SN"].astype(float))))
+        assert (ev["exchange"] == "TSE").sum() > 0, "home-market lines selected (rule 7)"
+        assert (ev["model"] == "index").sum() > 0, "index substitution exercised (rule 8a)"
+        prim = ev[ev["reacting"] & (ev["sample"] == "primary") & ev["link_dated"]]
+        tse = prim[prim["exchange"] == "TSE"]
+        results[drift] = (v, float(np.nanmean(prim["SG"])), float(np.nanmean(prim["SN"])), float(np.nanmean(tse["SG"])))
         log(f"self-test drift {drift}: verdict {v}; mean SG {results[drift][1]:+.3f}, mean SN {results[drift][2]:+.3f} "
-            f"on {len(prim)} events; n* {rec['nstar']}")
+            f"on {len(prim)} events ({len(tse)} Tokyo, mean SG {results[drift][3]:+.3f}); n* {rec['nstar']}")
     assert abs(results[0.0][1]) < 0.15, "no planted drift: mean gross SG near zero"
     assert results[0.0][2] < results[0.0][1], "costs lower the net return"
-    assert results[1.0][1] > 0.7, "planted drift recovered in gross SG"
     assert results[0.0][0] in ("KILL", "INCONCLUSIVE", "UNSCORABLE"), "null does not support"
+    # same seed, same events: the planted drift (1.0) is recovered as the difference from the null run
+    assert results[1.0][1] - results[0.0][1] > 0.7, "planted drift recovered in gross SG"
+    assert results[1.0][3] - results[0.0][3] > 0.7, "planted drift recovered on next-session (Tokyo) lines"
     log("self-test passed; nothing written under data/ or results/")
 
 
