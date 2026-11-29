@@ -85,14 +85,14 @@ NY = ZoneInfo("America/New_York")
 # neither series.
 BENCH = {
     "US": ("SPY.US", "GSPC.INDX"),
-    "LSE": ("ISF.LSE", "FTSE.INDX"),
+    "LSE": ("ISF.LSE", "BUK100P.INDX"),       # EODHD carries no FTSE 100 index; Cboe UK 100 (price) instead
     "XETRA": ("EXS1.XETRA", "GDAXI.INDX"),
     "PA": ("CAC.PA", "FCHI.INDX"),            # Amundi CAC 40 UCITS ETF (draft of 29 November 2026)
     "AS": ("IAEX.AS", "AEX.INDX"),
     "SW": ("CSSMI.SW", "SSMI.INDX"),
     "KO": ("069500.KO", "KS200.INDX"),        # confirm index code
     "KQ": ("229200.KO", "KQ11.INDX"),         # KODEX KOSDAQ150, listed 2015 (draft of 29 November 2026); confirm index code
-    "TSE": ("1306.TSE", "TOPX.INDX"),         # confirm index code
+    "TSE": ("1306.TSE", "TOPX.INDX"),         # EODHD has no Tokyo exchange list or 1306 line; TOPIX index exists
     "HK": ("2800.HK", "HSI.INDX"),
     "TW": ("0050.TW", "TWII.INDX"),
     "SHG": ("510300.SHG", "000300.SHG"),      # confirm index code
