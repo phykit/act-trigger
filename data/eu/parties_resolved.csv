@@ -1270,7 +1270,7 @@ CJ,62011CJ0465,2012-12-13,Poczta Polska SA,,,,,False,Reference for a preliminary
 CJ,62011CJ0361,2013-01-17,Hewlett-Packard Europe BV,,,,,False,Request for a preliminary ruling from the Rechtbank te Haarlem.
 CJ,62011CJ0239,2013-12-19,Siemens AG,N,SIA,AS,,False,"Appeals — Competition — Agreements, decisions and concerted practices — Market i"
 CJ,62011CJ0182,2012-11-29,Econord SpA,,,,,False,Reference for a preliminary ruling from the Consiglio di Stato.
-CJ,62011CJ0088,2011-11-10,"LG Electronics, Inc",N,LGLD,LSE,,True,Appeal - Community trade mark - Word sign 'KOMPRESSOR PLUS' - Refusal to registe
+CJ,62011CJ0088,2011-11-10,"LG Electronics, Inc",N,066570,KO,,True,Appeal - Community trade mark - Word sign 'KOMPRESSOR PLUS' - Refusal to registe
 CJ,62011CJ0264,2012-07-19,Kaimer GmbH & Co. Holding KG,,,,,False,"Appeal — Competition — Agreements, decisions and concerted practices — Penalty —"
 CJ,62011CJ0501,2013-07-18,Schindler Holding Ltd,N,SHLAF,US,,False,"Appeal — Agreements, decisions and concerted practices — Market for the installa"
 CJ,62011CJ0616,2014-04-09,T-Mobile Austria GmbH,,,,,False,Request for a preliminary ruling from the Oberster Gerichtshof.
@@ -2090,7 +2090,7 @@ CJ,62015CJ0553,2016-12-08,Undis Servizi Srl,,,,,False,Request for a preliminary 
 CJ,62015CJ0435,2017-03-22,GROFA GmbH,,,,,False,References for a preliminary ruling from the Finanzgericht Hamburg and the Recht
 CJ,62015CJ0185,2016-10-12,"F&S Leasing, GmbH",,,,,False,Request for a preliminary ruling from the Vrhovno sodišče.
 CJ,62015CJ0423,2016-07-28,R+V Allgemeine Versicherung AG,,,,,False,Request for a preliminary ruling from the Bundesarbeitsgericht.
-CJ,62015CJ0588,2017-09-14,"LG Electronics, Inc",N,LGLD,LSE,,False,"Appeal — Agreements, decisions and concerted practices — Global market for catho"
+CJ,62015CJ0588,2017-09-14,"LG Electronics, Inc",N,066570,KO,,False,"Appeal — Agreements, decisions and concerted practices — Global market for catho"
 CJ,62015CJ0588,2017-09-14,Koninklijke Philips Electronics NV,,,,,False,"Appeal — Agreements, decisions and concerted practices — Global market for catho"
 CJ,62015CJ0572,2016-10-05,F. Hoffmann-La Roche AG,,,,,False,Request for a preliminary ruling from the Riigikohus.
 CJ,62015CJ0516,2017-04-27,Akzo Nobel NV,N,AKZOY,US,,False,"Appeal — Agreements, decisions and concerted practices — European markets in tin"
@@ -6547,7 +6547,7 @@ GC,62009TJ0132,2010-12-15,Epcos AG,,,,,True,Community trade mark - Opposition pr
 GC,62009TJ0202,2011-04-13,Deichmann SE,,,,,True,Community trade mark - International registration designating the European Commu
 GC,62009TJ0419,2011-03-24,Cybergun SA,N,ALCYB,PA,,True,Community trade mark - Invalidity proceedings - Community word mark AK 47 - Abso
 GC,62009TJ0123,2012-03-28,Ryanair Ltd,N,RYAAY,US,,False,State aid — Loan granted to an airline company and capable of being counted as o
-GC,62009TJ0458,2012-03-22,Slovak Telekom a.s,,,,,False,Competition — Administrative procedure — Decision requesting information — Neces
+GC,62009TJ0458,2012-03-22,Slovak Telekom a.s,G,DTEGY,US,DEUTSCHE TELEKOM AG,False,Competition — Administrative procedure — Decision requesting information — Neces
 GC,62009TJ0169,2010-11-25,Vidieffe Srl,,,,,True,Community trade mark - Opposition proceedings - Application for Community word m
 GC,62009TJ0013,2010-12-17,August Storck KG,,,,,True,Community trade mark - Application for a three-dimensional Community trade mark 
 GC,62009TJ0376,2011-05-18,"Glenton España, SA",,,,,True,Community trade mark - Opposition proceedings - Application for Community figura
@@ -6556,7 +6556,7 @@ GC,62009TJ0221,2011-07-15,Ergo Versicherungsgruppe AG,,,,,True,Community trade m
 GC,62009TJ0226,2013-09-16,British Telecommunications plc,,,,,False,State aid — Partial exemption from the obligation to contribute to the Pension P
 GC,62009TJ0226,2013-09-16,BT Pension Scheme Trustees Ltd,,,,,False,State aid — Partial exemption from the obligation to contribute to the Pension P
 GC,62009TJ0517,2014-11-27,Alstom,N,AOMFF,US,,False,"Competition — Agreements, decisions and concerted practices — Market in power tr"
-GC,62009TJ0497,2010-12-16,"LG Electronics, Inc",N,LGLD,LSE,,True,Community trade mark - Application for Community word mark KOMPRESSOR PLUS - Abs
+GC,62009TJ0497,2010-12-16,"LG Electronics, Inc",N,066570,KO,,True,Community trade mark - Application for Community word mark KOMPRESSOR PLUS - Abs
 GC,62009TJ0258,2011-07-06,i-content Ltd Zweigniederlassung Deutschland,,,,,True,Community trade mark - Application for Community word mark BETWIN - Absolute gro
 GC,62009TJ0471,2011-06-28,Dr. August Oetker Nahrungsmittel KG,,,,,True,Community trade mark - Opposition proceedings - Application for Community word m
 GC,62009TJ0427,2011-09-15,centrotherm Clean Solutions GmbH & Co. KG,,,,,True,Community trade mark - Revocation proceedings - Community word mark CENTROTHERM 
@@ -6751,7 +6751,7 @@ GC,62010TJ0565,2012-03-06,ThyssenKrupp Steel Europe AG,,,,,True,Community trade 
 GC,62010TJ0014,2011-03-24,CheckMobile GmbH - The Process Solution Company,,,,,True,Community trade mark - Invalidity proceedings - Community word mark AK 47 - Abso
 GC,62010TJ0389,2015-07-15,Siderurgica Latina Martin SpA,,,,,False,"Competition — Agreements, decisions and concerted practices — European prestress"
 GC,62010TJ0389,2015-07-15,Ori Martin SA,,,,,False,"Competition — Agreements, decisions and concerted practices — European prestress"
-GC,62010TJ0561,2011-11-22,"LG Electronics, Inc",N,LGLD,LSE,,True,Community trade mark - Application for Community word mark DIRECT DRIVE - Absolu
+GC,62010TJ0561,2011-11-22,"LG Electronics, Inc",N,066570,KO,,True,Community trade mark - Application for Community word mark DIRECT DRIVE - Absolu
 GC,62010TJ0177,2014-10-16,Alcoa Trasformazioni Srl,,,,,False,State aid — Electricity — Preferential tariff — Decision declaring aid incompati
 GC,62010TJ0514,2012-06-21,"Fruit of the Loom, Inc",,,,,True,Community trade mark — Revocation proceedings — Community word mark FRUIT — Non‑
 GC,62010TJ0533,2014-07-11,"DTS Distribuidora de Televisión Digital, SA",,,,,False,State aid — Public service broadcasting — Aid planned by Spain for RTVE — Altera
@@ -7076,7 +7076,7 @@ GC,62011TJ0520,2014-02-28,"Genebre, SA",,,,,True,Community trade mark — Opposi
 GC,62011TJ0553,2014-05-23,European Dynamics Luxembourg SA,,,,,False,Public service contracts — Tender procedure — Provision of services relating to 
 GC,62011TJ0599,2014-05-21,Eni SpA,N,E,US,,True,Community trade mark — Opposition proceedings — Application for the Community wo
 GC,62011TJ0608,2013-06-27,Beifa Group Co. Ltd,,,,,True,Community design — Invalidity proceedings — Registered Community design represen
-GC,62011TJ0385,2014-01-16,BP Products North America Inc,,,,,False,Dumping — Subsidies — Imports of biodiesel originating in the United States — Ci
+GC,62011TJ0385,2014-01-16,BP Products North America Inc,G,BPAQF,US,BP P.L.C.,False,Dumping — Subsidies — Imports of biodiesel originating in the United States — Ci
 GC,62011TJ0048,2015-12-16,British Airways plc,,,,,False,"Competition — Agreements, decisions and concerted practices — European airfreigh"
 GC,62011TJ0492,2013-09-12,"""Rauscher"" Consumer Products GmbH",,,,,True,Community trade mark — Application for a figurative Community trade mark represe
 GC,62011TJ0450,2014-09-11,Galileo International Technology LLC,,,,,True,Community trade mark — Opposition proceedings — Application for the Community fi
@@ -7453,7 +7453,7 @@ GC,62013TJ0664,2015-10-21,"Petco Animal Supplies Stores, Inc",,,,,True,Community
 GC,62013TJ0381,2015-12-16,Perfetti Van Melle SpA,,,,,True,Community trade mark — Application for Community word marks DAISY and MARGARITAS
 GC,62013TJ0634,2014-09-26,Arctic Paper Mochenwangen GmbH,,,,,False,Environment — Directive 2003/87/EC — Scheme for greenhouse gas emission allowanc
 GC,62013TJ0157,2014-07-03,Sorinet Commercial Trust Bankers Ltd,,,,,False,Common foreign and security policy — Restrictive measures adopted against Iran w
-GC,62013TJ0091,2015-09-09,"LG Electronics, Inc",N,LGLD,LSE,,False,"Competition — Agreements, decisions and concerted practices — Global market for "
+GC,62013TJ0091,2015-09-09,"LG Electronics, Inc",N,066570,KO,,False,"Competition — Agreements, decisions and concerted practices — Global market for "
 GC,62013TJ0172,2015-01-22,Novomatic AG,,,,,True,Community trade mark — Opposition proceedings — Application for Community word m
 GC,62013TJ0105,2014-12-12,Ludwig Schokolade GmbH & Co. KG,,,,,True,Community trade mark — Opposition proceedings — Application for the Community wo
 GC,62013TJ0470,2016-09-08,Merck KGaA,N,MKGAY,US,,False,"Competition — Agreements, decisions and concerted practices — Market for antidep"
@@ -7571,7 +7571,7 @@ GC,62013TJ0263,2014-10-01,Lausitzer Früchteverarbeitung GmbH,,,,,True,Community
 GC,62013TJ0720,2015-09-30,Gat Microencapsulation GmbH,,,,,True,Community trade mark — Opposition proceedings — Application for the Community wo
 GC,62013TJ0617,2015-01-20,Aic S.A,,,,,True,Community design — Invalidity proceedings — Registered Community design represen
 GC,62013TJ0714,2015-09-08,Gold Crest LLC,,,,,True,Community trade mark — Application for the Community word mark MIGHTY BRIGHT — A
-GC,62013TJ0429,2018-05-17,Bayer CropScience AG,,,,,False,"Plant protection products — Active substances clothianidin, thiamethoxam and imi"
+GC,62013TJ0429,2018-05-17,Bayer CropScience AG,G,BAYA,XETRA,Bayer Aktiengesellschaft,False,"Plant protection products — Active substances clothianidin, thiamethoxam and imi"
 GC,62013TJ0584,2018-05-17,BASF Agro BV,,,,,False,Plant protection products — Active substance fipronil — Review of approval — Art
 GC,62013TJ0544(01),2018-11-08,Dyson Ltd,,,,,False,Directive 2010/30/EU — Indication by labelling and standard product information 
 GC,62013TJ0680,2018-07-13,Dr. K. Chrysostomides & Co. LLC,,,,,False,Non-contractual liability — Economic and monetary policy — Stability support pro
@@ -7604,7 +7604,7 @@ GC,62014TJ0267,2016-04-28,Zehnder Group International AG,,,,,True,EU trade mark 
 GC,62014TJ0321,2015-09-10,Volkswagen AG,N,VLKAF,US,,True,Community trade mark — Application for Community word mark STREET — Absolute gro
 GC,62014TJ0761,2016-02-23,Consolidated Artists BV,,,,,True,Community trade mark — Invalidity proceedings — Community figurative mark MANGO 
 GC,62014TJ0584,2015-09-09,"Industria de Diseño Textil, SA",,,,,True,Community trade mark — Proceedings for revocation — Community word mark ZARA — G
-GC,62014TJ0796,2016-09-15,Philip Morris Ltd,,,,,False,Access to documents — Regulation (EC) No 1049/2001 — Documents drawn up in the c
+GC,62014TJ0796,2016-09-15,Philip Morris Ltd,G,PM,US,Philip Morris International Inc.,False,Access to documents — Regulation (EC) No 1049/2001 — Documents drawn up in the c
 GC,62014TJ0369,2015-09-30,Sequoia Capital Operations LLC,,,,,True,Community trade mark — Invalidity proceedings — Community word mark SEQUOIA CAPI
 GC,62014TJ0550,2015-09-17,Volkswagen AG,N,VLKAF,US,,True,Community trade mark — Application for Community word mark COMPETITION — Absolut
 GC,62014TJ0847,2015-06-24,"GHC Gerling, Holz & Co. Handels GmbH",,,,,False,Environment — Protection of the ozone layer — Fluorinated greenhouse gases — Reg
@@ -7632,7 +7632,7 @@ GC,62014TJ0367,2016-10-18,August Storck KG,,,,,True,EU trade mark — Revocation
 GC,62014TJ0692,2016-02-25,Puma SE,N,PMMAF,US,,True,Community trade mark — Opposition proceedings — Application for figurative mark 
 GC,62014TJ0775,2016-05-12,Red Lemon Inc,,,,,True,EU trade mark — Opposition proceedings — Application for the EU figurative mark 
 GC,62014TJ0643,2016-05-12,Red Lemon Inc,,,,,True,EU trade mark — Opposition proceedings — Application for the EU word mark ABTRON
-GC,62014TJ0800,2016-09-15,Philip Morris Ltd,,,,,False,Access to documents — Regulation (EC) No 1049/2001 — Documents drawn up in the c
+GC,62014TJ0800,2016-09-15,Philip Morris Ltd,G,PM,US,Philip Morris International Inc.,False,Access to documents — Regulation (EC) No 1049/2001 — Documents drawn up in the c
 GC,62014TJ0570,2015-09-10,Laverana GmbH & Co.KG,,,,,True,Community trade mark — Application for Community figurative mark BIO MIT PFLANZE
 GC,62014TJ0160,2017-02-28,Yingli Energy  Co. Ltd,,,,,False,Dumping — Imports of crystalline silicon photovoltaic modules and key components
 GC,62014TJ0817,2016-03-17,Zoofachhandel Züpke GmbH,,,,,False,Non-contractual liability — Health policy — Combating avian influenza — Prohibit
@@ -7838,9 +7838,9 @@ GC,62014TJ0419,2018-07-12,"The Goldman Sachs Group, Inc",N,GS,US,,False,"Competi
 GC,62014TJ0682,2018-12-12,Mylan Laboratories Ltd,,,,,False,"Competition — Agreements, decisions and concerted practices — Market for perindo"
 GC,62014TJ0682,2018-12-12,"Mylan, Inc",,,,,False,"Competition — Agreements, decisions and concerted practices — Market for perindo"
 GC,62014TJ0705,2018-12-12,Unichem Laboratories Ltd,,,,,False,"Competition — Agreements, decisions and concerted practices — Market for perindo"
-GC,62014TJ0851,2018-12-13,"Slovak Telekom, a.s",,,,,False,Competition — Abuse of dominant position — Slovakian market for broadband teleco
+GC,62014TJ0851,2018-12-13,"Slovak Telekom, a.s",G,DTEGY,US,DEUTSCHE TELEKOM AG,False,Competition — Abuse of dominant position — Slovakian market for broadband teleco
 GC,62014TJ0827,2018-12-13,Deutsche Telekom AG,N,DTEGY,US,,False,Competition — Abuse of dominant position — Slovakian market for broadband teleco
-GC,62014TJ0439,2018-07-12,LS Cable & System Ltd,,,,,False,"Competition — Agreement, decisions and concerted practices — European market for"
+GC,62014TJ0439,2018-07-12,LS Cable & System Ltd,G,3335,HK,(주) 엘에스,False,"Competition — Agreement, decisions and concerted practices — European market for"
 GC,62014TJ0793,2018-11-15,Tempus Energy Ltd,,,,,False,State aid — United Kingdom capacity market — Aid scheme — Article 108(2) and (3)
 GC,62014TJ0793,2018-11-15,Tempus Energy Technology Ltd,,,,,False,State aid — United Kingdom capacity market — Aid scheme — Article 108(2) and (3)
 GC,62014TJ0222(01),2018-07-04,Deluxe Entertainment Services Group Inc,,,,,True,EU trade mark — Application for EU figurative mark deluxe — Absolute ground for 
@@ -8031,7 +8031,7 @@ GC,62015TJ0089,2016-04-27,Niagara Bottling LLC,,,,,True,EU trade mark — Intern
 GC,62015TJ0623,2017-07-11,Lidl Stiftung & Co. KG,,,,,True,EU trade mark — Application for EU figurative mark JEDE FLASCHE ZÄHLT! — Mark co
 GC,62015TJ0055,2017-07-14,Certified Angus Beef LLC,,,,,True,EU trade mark — Opposition proceedings — International registration designating 
 GC,62015TJ0744,2016-12-13,Puro Italian Style SpA,,,,,True,EU trade mark — Application for EU figurative mark smartline — Absolute ground f
-GC,62015TJ0018,2016-09-15,Philip Morris Ltd,,,,,False,Access to documents — Regulation (EC) No 1049/2001 — Documents drawn up in the c
+GC,62015TJ0018,2016-09-15,Philip Morris Ltd,G,PM,US,Philip Morris International Inc.,False,Access to documents — Regulation (EC) No 1049/2001 — Documents drawn up in the c
 GC,62015TJ0312,2016-05-13,"Market Watch Franchise & Consulting, Inc",,,,,True,EU trade mark — Opposition proceedings — Application for EU word mark MITOCHRON 
 GC,62015TJ0045,2016-03-16,Hydrex NV,,,,,False,Grant agreement relating to a project concerning a financial instrument for the 
 GC,62015TJ0612,2017-07-20,Basic Net SpA,,,,,True,European Union trade mark — Application for an EU figurative mark representing t
@@ -8185,7 +8185,7 @@ GC,62016TJ0389,2017-07-13,Agricola italiana alimentare SpA,,,,,True,EU trade mar
 GC,62016TJ0016,2017-02-09,Mast-Jägermeister SE,,,,,False,Community design — Application for Community designs representing beakers — ‘Rep
 GC,62016TJ0504,2017-09-14,European Investment Bank,,,,,False,Civil service — EIB staff — Remuneration — Annual adjustment of the scale of bas
 GC,62016TJ0024,2016-12-13,"Sovena Portugal - Consumer Goods, SA",,,,,True,EU trade mark — Opposition proceedings — International registration designating 
-GC,62016TJ0659,2017-06-14,"LG Electronics, Inc",N,LGLD,LSE,,True,EU trade mark — Application for the EU word mark Second Display — Absolute groun
+GC,62016TJ0659,2017-06-14,"LG Electronics, Inc",N,066570,KO,,True,EU trade mark — Application for the EU word mark Second Display — Absolute groun
 GC,62016TJ0337,2017-10-05,Versace 19.69 Abbigliamento Sportivo Srl,,,,,True,EU trade mark — Opposition proceedings — Application for EU figurative trade mar
 GC,62016TJ0154,2016-12-14,Grid applications GmbH,,,,,True,European Union trade mark — Application for EU word mark APlan — Absolute ground
 GC,62016TJ0036,2017-05-03,Enercon GmbH,,,,,True,EU trade mark — Invalidity proceedings — EU trade mark consisting of blended sha
@@ -8211,7 +8211,7 @@ GC,62016TJ0450,2017-09-15,sheepworld AG,,,,,True,EU trade mark — Application f
 GC,62016TJ0243,2017-07-18,Freddo SA,,,,,True,EU trade mark — Opposition proceedings — Application for registration of the fig
 GC,62016TJ0281,2017-10-10,Solelec SA,,,,,False,Public works contracts — Tendering procedure — Electrical work (high-voltage cur
 GC,62016TJ0506,2017-07-06,European Investment Bank,,,,,False,Civil service — EIB staff — Contractual nature of the employment relationship — 
-GC,62016TJ0650,2017-07-13,"LG Electronics, Inc",N,LGLD,LSE,,True,EU trade mark — Application for the EU word mark QD — Absolute grounds for refus
+GC,62016TJ0650,2017-07-13,"LG Electronics, Inc",N,066570,KO,,True,EU trade mark — Application for the EU word mark QD — Absolute grounds for refus
 GC,62016TJ0236,2017-06-22,Biogena Naturprodukte GmbH & Co KG,,,,,True,EU trade mark — Application for EU figurative mark ZUM wohl — Absolute grounds f
 GC,62016TJ0184,2017-10-06,NRJ Group,N,NRG,PA,,True,EU trade mark — Opposition proceedings — Application for the EU word mark SKY EN
 GC,62016TJ0235,2017-06-21,GP Joule PV GmbH & Co. KG,,,,,True,EU trade mark — Opposition proceedings — Application for the EU figurative trade
@@ -8257,7 +8257,7 @@ GC,62016TJ0304,2017-12-14,bet365 Group Limited,,,,,True,EU trade mark — Invali
 GC,62016TJ0798,2017-11-30,Hanso Holding AS,,,,,True,EU trade mark — Application for the EU figurative mark REAL — Absolute grounds f
 GC,62016TJ0068,2018-01-17,Deichmann SE,,,,,True,EU trade mark — Revocation proceedings — Figurative mark representing a cross on
 GC,62016TJ0204,2018-01-16,Sun Media Ltd,,,,,True,EU trade mark — Opposition proceedings — Application for EU word mark METABOX — 
-GC,62016TJ0804,2018-01-18,"LG Electronics, Inc",N,LGLD,LSE,,True,European Union trade mark — Application for EU word mark Dual Edge — Absolute gr
+GC,62016TJ0804,2018-01-18,"LG Electronics, Inc",N,066570,KO,,True,European Union trade mark — Application for EU word mark Dual Edge — Absolute gr
 GC,62016TJ0676,2018-05-15,Wirecard AG,N,WRCDF,US,,True,EU trade mark — Application for EU figurative mark mycard2go — Absolute ground f
 GC,62016TJ0312,2018-04-25,Walfood SA,,,,,True,EU trade mark — Opposition proceedings — International registration designating 
 GC,62016TJ0031,2017-11-28,adp Gauselmann GmbH,,,,,True,European Union trade mark — Application for EU word mark Juwel — Absolute ground
@@ -8458,13 +8458,13 @@ GC,62016TJ0842,2021-04-28,Repower AG,,,,,True,EU trade mark – Invalidity proce
 GC,62016TJ0303,2022-01-26,Mylan IRE Healthcare Ltd,,,,,False,Medicinal products for human use – Orphan medicinal products – Marketing authori
 GC,62016TJ0858,2023-09-20,"Dow Silicones Corp., anciennement Dow Corning Corp",,,,,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
 GC,62016TJ0466(01)_RES,2024-02-21,NRW. Bank,,,,,False,Economic and monetary union – Banking union – Single resolution mechanism for cr
-GC,62016TJ0467,2023-09-20,Flir Systems Trading Belgium,,,,,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
+GC,62016TJ0467,2023-09-20,Flir Systems Trading Belgium,G,TDY,US,TELEDYNE TECHNOLOGIES INCORPORATED,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
 GC,62016TJ0698,2022-11-30,Trasta Komercbanka AS,,,,,False,Economic and monetary policy – Prudential supervision of credit institutions – S
 GC,62016TJ0263(01)_RES,2023-09-20,Magnetrol International,,,,,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
 GC,62016TJ0858_INF,2023-09-20,"Dow Silicones Corp., anciennement Dow Corning Corp",,,,,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
 GC,62016TJ0698_INF,2022-11-30,Trasta Komercbanka AS,,,,,False,Economic and monetary policy – Prudential supervision of credit institutions – S
 GC,62016TJ0637_INF,2023-09-20,"ZF CV Systems Europe, anciennement Wabco Europe",,,,,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
-GC,62016TJ0467_INF,2023-09-20,Flir Systems Trading Belgium,,,,,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
+GC,62016TJ0467_INF,2023-09-20,Flir Systems Trading Belgium,G,TDY,US,TELEDYNE TECHNOLOGIES INCORPORATED,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
 GC,62016TJ0201,2023-09-20,Soudal NV,,,,,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
 GC,62016TJ0637,2023-09-20,"ZF CV Systems Europe, anciennement Wabco Europe",,,,,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
 GC,62016TJ0263(01),2023-09-20,Magnetrol International,,,,,False,State aid – Aid scheme put into effect by Belgium – Decision declaring the aid s
@@ -8625,7 +8625,7 @@ GC,62017TJ0297,2018-04-24,VSM . Vereinigte Schmirgel- und Maschinen-Fabriken AG,
 GC,62017TJ0791,2018-11-20,St. Andrews Links Ltd,,,,,True,EU trade mark — Application for the EU word mark ST ANDREWS — Absolute ground fo
 GC,62017TJ0370,2019-05-23,KPN BV,,,,,False,Competition — Concentrations — Netherlands market for television services and te
 GC,62017TJ0251,2019-03-28,Robert Bosch GmbH,,,,,True,EU trade mark — Applications for the EU figurative marks Simply.Connected. — Abs
-GC,62017TJ0125,2019-09-20,BASF Grenzach GmbH,,,,,False,REACH – Evaluation of substances – Triclosan – ECHA decision requesting further 
+GC,62017TJ0125,2019-09-20,BASF Grenzach GmbH,G,0BFA,LSE,BASF SE,False,REACH – Evaluation of substances – Triclosan – ECHA decision requesting further 
 GC,62017TJ0665,2018-12-06,China Construction Bank Corp,N,CICHF,US,,True,EU trade mark — Opposition proceedings — Application for EU figurative mark CCB 
 GC,62017TJ0034,2018-05-04,Skyleader a.s,,,,,True,EU trade mark — Revocation proceedings — EU figurative mark SKYLEADER — Failure 
 GC,62017TJ0471,2018-12-07,Edison SpA,,,,,True,EU trade mark — EU figurative mark EDISON — Partial surrender — Article 59 of Re
@@ -8695,7 +8695,7 @@ GC,62017TJ0601,2019-10-24,Rubik's Brand Ltd,,,,,True,EU trade mark — Invalidit
 GC,62017TJ0333,2019-10-24,Austrian Power Grid AG,,,,,False,Energy — Decision of the Board of Appeal of ACER — Determination of the capacity
 GC,62017TJ0333,2019-10-24,Vorarlberger Übertragungsnetz GmbH,,,,,False,Energy — Decision of the Board of Appeal of ACER — Determination of the capacity
 GC,62017TJ0601_INF,2019-10-24,Rubik's Brand Ltd,,,,,True,EU trade mark — Invalidity proceedings — Three-dimensional EU trade mark — Shape
-GC,62017TJ0125_RES,2019-09-20,BASF Grenzach GmbH,,,,,False,REACH – Evaluation of substances – Triclosan – ECHA decision requesting further 
+GC,62017TJ0125_RES,2019-09-20,BASF Grenzach GmbH,G,0BFA,LSE,BASF SE,False,REACH – Evaluation of substances – Triclosan – ECHA decision requesting further 
 GC,62017TJ0610_RES,2019-09-20,"ICL-IP Terneuzen, BV",,,,,False,REACH — Substances subject to authorisation — Inclusion of 1-bromopropane (nPB) 
 GC,62017TJ0610_RES,2019-09-20,ICL Europe Coöperatief UA,,,,,False,REACH — Substances subject to authorisation — Inclusion of 1-bromopropane (nPB) 
 GC,62017TJ0650_RES,2019-09-20,Jinan Meide Casting Co. Ltd,,,,,False,Dumping — Implementing Regulation (EU) No 2017/1146 — Imports of threaded tube o
@@ -9044,7 +9044,7 @@ GC,62018TJ0341,2021-09-29,Nec Corp,N,NIPNF,US,,False,"Competition – Agreements
 GC,62018TJ0344,2021-09-29,Rubycon Corp,,,,,False,"Competition – Agreements, decisions and concerted practices – Market for alumini"
 GC,62018TJ0344,2021-09-29,Rubycon Holdings Co. Ltd,,,,,False,"Competition – Agreements, decisions and concerted practices – Market for alumini"
 GC,62018TJ0425,2021-09-22,Altice Europe NV,,,,,False,Competition – Concentrations – Telecommunications sector – Decision imposing fin
-GC,62018TJ0619,2021-09-29,TUIfly GmbH,,,,,False,Access to documents – Regulation (EC) No 1049/2001 – Documents relating to a pro
+GC,62018TJ0619,2021-09-29,TUIfly GmbH,G,TUIFF,US,TUI AG,False,Access to documents – Regulation (EC) No 1049/2001 – Documents relating to a pro
 GC,62018TJ0729_INF,2019-12-19,"El Corte Inglés, SA",,,,,True,EU trade mark — Opposition proceedings — Application for the EU figurative mark 
 GC,62018TJ0576,2020-07-08,Crédit agricole SA,,,,,False,Economic and monetary policy – Prudential supervision of credit institutions – A
 GC,62018TJ0577,2020-07-08,Investment Bank,,,,,False,Economic and monetary policy – Prudential supervision of credit institutions – A
@@ -9092,7 +9092,7 @@ GC,62018TJ0443_RES,2020-05-13,Peek & Cloppenburg KG,,,,,True,EU trade mark – O
 GC,62018TJ0257_RES,2020-01-16,"Iberpotash, SA",,,,,False,State aid — Mining sector — Measure consisting (i) in the reduction of financial
 GC,62018TJ0240,2021-10-20,Polskie Linie Lotnicze 'LOT' SA,,,,,False,Competition – Concentrations – Air transport – Decision declaring a concentratio
 GC,62018TJ0654,2020-03-26,Giorgio Armani SpA,,,,,True,EU trade mark — Opposition proceedings — Application for the EU figurative mark 
-GC,62018TJ0604,2022-09-14,Google LLC,,,,,False,Competition – Abuse of dominant position – Smart mobile devices – Decision findi
+GC,62018TJ0604,2022-09-14,Google LLC,G,GOOGL,US,ALPHABET INC.,False,Competition – Abuse of dominant position – Smart mobile devices – Decision findi
 GC,62018TJ0604,2022-09-14,"Alphabet, Inc",N,GOOGL,US,,False,Competition – Abuse of dominant position – Smart mobile devices – Decision findi
 GC,62018TJ0565,2020-09-09,P. Krücken Organic GmbH,,,,,False,Institutional law – Action for damages – Conditions in which the European Union 
 GC,62018TJ0635,2020-12-16,"Industrial Química del Nalón, SA",,,,,False,"Non-contractual liability – Environment – Classification, labelling and packagin"
@@ -9116,7 +9116,7 @@ GC,62018TJ0328_INF,2021-09-08,"Naturgy Energy Group, SA, formerly Gas Natural SD
 GC,62018TJ0328,2021-09-08,"Naturgy Energy Group, SA, formerly Gas Natural SDG, SA",,,,,False,State aid – Environmental incentive adopted by Spain in favour of coal-fired pow
 GC,62018TJ0541,2020-12-16,Changmao Biochemical Engineering Co. Ltd,N,0954,HK,,False,Dumping – Imports of tartaric acid originating in China – Extension of a definit
 GC,62018TJ0616,2022-02-02,Polskie Górnictwo Naftowe i Gazownictwo S.A,N,POGWY,US,,False,Competition – Abuse of a dominant position – Gas markets of central and eastern 
-GC,62018TJ0447_INF,2021-09-29,TUIfly GmbH,,,,,False,State aid – Agreements concluded by Kärntner Flughafen Betriebsgesellschaft with
+GC,62018TJ0447_INF,2021-09-29,TUIfly GmbH,G,TUIFF,US,TUI AG,False,State aid – Agreements concluded by Kärntner Flughafen Betriebsgesellschaft with
 GC,62018TJ0541_INF,2020-12-16,Changmao Biochemical Engineering Co. Ltd,N,0954,HK,,False,Dumping – Imports of tartaric acid originating in China – Extension of a definit
 GC,62018TJ0740,2022-02-09,Arysta LifeScience Great Britain Ltd,,,,,False,Plant protection products – Active substance thiram – Non-renewal of approval – 
 GC,62018TJ0093_RES,2020-12-16,International Skating Union,,,,,False,Competition – Association of undertakings – Speed skating events – Decision find
@@ -9135,9 +9135,9 @@ GC,62018TJ0540_RES,2022-02-23,ASL Airlines  Ltd,,,,,False,Non-contractual liabil
 GC,62018TJ0740_RES,2022-02-09,Arysta LifeScience Great Britain Ltd,,,,,False,Plant protection products – Active substance thiram – Non-renewal of approval – 
 GC,62018TJ0343_RES,2021-09-29,Tokin Corp,,,,,False,"Competition – Agreements, decisions and concerted practices – Market for alumini"
 GC,62018TJ0218,2021-05-19,Deutsche Lufthansa AG,N,DLAKF,US,,False,State aid – Aviation sector – Operational aid granted by Germany to Frankfurt-Ha
-GC,62018TJ0619_INF,2021-09-29,TUIfly GmbH,,,,,False,Access to documents – Regulation (EC) No 1049/2001 – Documents relating to a pro
+GC,62018TJ0619_INF,2021-09-29,TUIfly GmbH,G,TUIFF,US,TUI AG,False,Access to documents – Regulation (EC) No 1049/2001 – Documents relating to a pro
 GC,62018TJ0691,2021-01-27,KPN BV,,,,,False,Competition – Concentrations – Netherlands market for television services and te
-GC,62018TJ0447,2021-09-29,TUIfly GmbH,,,,,False,State aid – Agreements concluded by Kärntner Flughafen Betriebsgesellschaft with
+GC,62018TJ0447,2021-09-29,TUIfly GmbH,G,TUIFF,US,TUI AG,False,State aid – Agreements concluded by Kärntner Flughafen Betriebsgesellschaft with
 GC,62018TJ0745,2021-10-06,Covestro Deutschland AG,,,,,False,State aid – State aid scheme implemented by Germany in favour of certain large e
 GC,62018TJ0351_RES,2021-10-06,Ukrselhosprom PCF LLC,,,,,False,Economic and monetary policy – Prudential supervision of credit institutions – S
 GC,62018TJ0351_RES,2021-10-06,Versobank AS,,,,,False,Economic and monetary policy – Prudential supervision of credit institutions – S
@@ -9146,7 +9146,7 @@ GC,62018TJ0616_RES,2022-02-02,Polskie Górnictwo Naftowe i Gazownictwo S.A,N,POG
 GC,62018TJ0069_RES,2021-04-14,CarePool Hannover GmbH,,,,,False,State aid – Independent social action – Subsidies granted to associations in a r
 GC,62018TJ0425_RES,2021-09-22,Altice Europe NV,,,,,False,Competition – Concentrations – Telecommunications sector – Decision imposing fin
 GC,62018TJ0235_RES,2022-06-15,"Qualcomm, Inc",N,QCOM,US,,False,Competition – Abuse of a dominant position – LTE chipsets market – Decision find
-GC,62018TJ0604_RES,2022-09-14,Google LLC,,,,,False,Competition – Abuse of dominant position – Smart mobile devices – Decision findi
+GC,62018TJ0604_RES,2022-09-14,Google LLC,G,GOOGL,US,ALPHABET INC.,False,Competition – Abuse of dominant position – Smart mobile devices – Decision findi
 GC,62018TJ0604_RES,2022-09-14,"Alphabet, Inc",N,GOOGL,US,,False,Competition – Abuse of dominant position – Smart mobile devices – Decision findi
 GC,62018TJ0296_RES,2021-10-20,"Polskie Linie Lotnicze ""LOT"" SA",,,,,False,Competition – Concentrations – Air transport – Decision declaring a concentratio
 GC,62018TJ0745_RES,2021-10-06,Covestro Deutschland AG,,,,,False,State aid – State aid scheme implemented by Germany in favour of certain large e
@@ -9417,7 +9417,7 @@ GC,62019TJ0378,2020-11-18,Topcart GmbH,,,,,True,EU trade mark – Opposition pro
 GC,62019TJ0583,2020-10-28,"Electrolux Home Products, Inc",,,,,True,EU trade mark – Revocation proceedings – EU word mark FRIGIDAIRE – Genuine use –
 GC,62019TJ0134_RES,2021-03-10,European Investment Bank,,,,,False,Civil service – EIB staff – Remuneration – Admissibility – Time limit for submit
 GC,62019TJ0134,2021-03-10,European Investment Bank,,,,,False,Civil service – EIB staff – Remuneration – Admissibility – Time limit for submit
-GC,62019TJ0233_INF,2021-10-06,Infineon Technologies Dresden GmbH & Co. KG,,,,,False,State aid – Aid scheme implemented by Germany for some large electricity consume
+GC,62019TJ0233_INF,2021-10-06,Infineon Technologies Dresden GmbH & Co. KG,G,IFNNY,US,Infineon Technologies AG,False,State aid – Aid scheme implemented by Germany for some large electricity consume
 GC,62019TJ0233_INF,2021-10-06,Infineon Technologies AG,N,IFNNY,US,,False,State aid – Aid scheme implemented by Germany for some large electricity consume
 GC,62019TJ0744,2022-09-14,Methanol Holdings  Ltd,,,,,False,Dumping – Imports of mixtures of urea and ammonium nitrate originating in Russia
 GC,62019TJ0603,2022-09-14,Helsingin Bussiliikenne Oy,,,,,False,State aid – Coach and bus transport – Equipment loan and capital loans granted b
@@ -9429,7 +9429,7 @@ GC,62019TJ0834,2021-09-01,e*Message Wireless Information Services GmbH,,,,,True,
 GC,62019TJ0520_INF,2022-02-09,Heitec AG,,,,,True,EU trade mark – Revocation proceedings – EU word mark HEITEC – No account taken 
 GC,62019TJ0661,2021-11-10,Sasol Germany GmbH,,,,,False,REACH – Substances of very high concern – Establishment of a list of identified 
 GC,62019TJ0238_INF,2021-10-06,Wepa Hygieneprodukte GmbH,,,,,False,State aid – Aid regime implemented by Germany for certain large electricity cons
-GC,62019TJ0233,2021-10-06,Infineon Technologies Dresden GmbH & Co. KG,,,,,False,State aid – Aid scheme implemented by Germany for some large electricity consume
+GC,62019TJ0233,2021-10-06,Infineon Technologies Dresden GmbH & Co. KG,G,IFNNY,US,Infineon Technologies AG,False,State aid – Aid scheme implemented by Germany for some large electricity consume
 GC,62019TJ0233,2021-10-06,Infineon Technologies AG,N,IFNNY,US,,False,State aid – Aid scheme implemented by Germany for some large electricity consume
 GC,62019TJ0834_INF,2021-09-01,e*Message Wireless Information Services GmbH,,,,,True,EU trade mark – Invalidity proceedings – EU figurative mark e*message – Absolute
 GC,62019TJ0757_INF,2021-12-15,European Investment Bank,,,,,False,Civil service – Staff of the EIB – Complaint alleging psychological harassment –
@@ -9557,10 +9557,10 @@ GC,62019TJ0868_RES,2023-03-29,Nouryon Industrial Chemicals BV,,,,,False,REACH �
 GC,62019TJ0275_RES,2022-12-07,PNB Banka AS,,,,,False,Economic and monetary policy – Prudential supervision of credit institutions – P
 GC,62019TJ0301_RES,2022-12-07,PNB Banka AS,,,,,False,Economic and monetary policy – Prudential supervision of credit institutions – A
 GC,62019TJ0007,2024-02-28,Scandlines Deutschland GmbH,,,,,False,State aid – Public financing of the Fehmarn Belt fixed rail-road link project – 
-GC,62019TJ0334_RES,2024-09-18,Google LLC,,,,,False,Competition – Abuse of dominant position – Market for online search advertising 
+GC,62019TJ0334_RES,2024-09-18,Google LLC,G,GOOGL,US,ALPHABET INC.,False,Competition – Abuse of dominant position – Market for online search advertising 
 GC,62019TJ0334_RES,2024-09-18,Alphabet Inc,N,GOOGL,US,,False,Competition – Abuse of dominant position – Market for online search advertising 
 GC,62019TJ0732_INF,2023-11-15,PNB Banka AS,,,,,False,Economic and monetary union – Banking union – Single resolution mechanism for cr
-GC,62019TJ0334,2024-09-18,Google LLC,,,,,False,Competition – Abuse of dominant position – Market for online search advertising 
+GC,62019TJ0334,2024-09-18,Google LLC,G,GOOGL,US,ALPHABET INC.,False,Competition – Abuse of dominant position – Market for online search advertising 
 GC,62019TJ0334,2024-09-18,Alphabet Inc,N,GOOGL,US,,False,Competition – Abuse of dominant position – Market for online search advertising 
 GC,62019TJ0526,2024-11-27,Nord Stream 2 AG,,,,,False,Energy – Internal market in natural gas – Directive (EU) 2019/692 – Amendments t
 GC,62019TJ0671_RES,2024-09-18,"Qualcomm, Inc",N,QCOM,US,,False,Competition – Abuse of dominant position – Market for UMTS baseband chipsets – D
@@ -9579,7 +9579,7 @@ GC,62019TJ0732,2023-11-15,PNB Banka AS,,,,,False,Economic and monetary union –
 GC,62019TJ0384(01),2025-09-10,Axa Assurances Luxembourg SA,,,,,False,Case T-384/19 OP.
 GC,62019TJ0384(01)_INF,2025-09-10,Axa Assurances Luxembourg SA,,,,,False,Arbitration clause – ‘Construction all-risk’ insurance policy – Extension and re
 GC,62020TJ0522(01),2026-05-13,Carpatair SA,,,,,False,State aid – Aviation sector – Measures implemented by Romania in favour of Timiș
-GC,62020TJ0021,2020-11-18,"LG Electronics, Inc",N,LGLD,LSE,,True,EU trade mark – Opposition proceedings – Application for EU word mark K7 – Earli
+GC,62020TJ0021,2020-11-18,"LG Electronics, Inc",N,066570,KO,,True,EU trade mark – Opposition proceedings – Application for EU word mark K7 – Earli
 GC,62020TJ0190,2020-12-09,Almea Ltd,,,,,True,EU trade mark – Opposition proceedings – Application for EU figurative mark Alme
 GC,62020TJ0522(01)_RES,2026-05-13,Carpatair SA,,,,,False,State aid – Aviation sector – Measures implemented by Romania in favour of Timiș
 GC,62020TJ0686_INF,2021-09-22,Asian Gear BV,,,,,False,Community design – Invalidity proceedings – Registered community design represen
@@ -9592,7 +9592,7 @@ GC,62020TJ0598,2021-12-21,"Skechers USA, Inc. II",,,,,True,EU trade mark – App
 GC,62020TJ0692,2024-11-13,Iliad Italia SpA,,,,,False,Competition – Concentrations – Italian market for mobile telecommunication servi
 GC,62020TJ0025_INF,2020-11-11,Deutsche Post AG,N,DHLGY,US,,True,EU trade mark – Opposition proceedings – Application for registration of an EU f
 GC,62020TJ0035_INF,2020-12-02,Monster Energy Co,,,,,True,EU trade mark – Opposition proceedings – Application for an EU figurative mark r
-GC,62020TJ0021_INF,2020-11-18,"LG Electronics, Inc",N,LGLD,LSE,,True,EU trade mark – Opposition proceedings – Application for EU word mark K7 – Earli
+GC,62020TJ0021_INF,2020-11-18,"LG Electronics, Inc",N,066570,KO,,True,EU trade mark – Opposition proceedings – Application for EU word mark K7 – Earli
 GC,62020TJ0067,2021-03-10,Hauz 1929 Ltd,,,,,True,EU trade mark – Opposition proceedings – Application for the EU figurative mark 
 GC,62020TJ0253,2021-01-20,Oatly AB,,,,,True,EU trade mark – Application for the EU word mark IT’S LIKE MILK BUT MADE FOR HUM
 GC,62020TJ0096,2021-09-01,Gruppe Nymphenburg Consult AG,,,,,True,EU trade mark – Application for the EU word mark Limbic® Types – Absolute ground
@@ -10024,13 +10024,13 @@ GC,62020TJ0200,2023-06-14,Stone Brewing Co. LLC,,,,,True,EU trade mark – Oppos
 GC,62020TJ0390,2024-02-28,Scandlines Deutschland GmbH,,,,,False,State aid – Public financing of the Fehmarn Belt fixed rail-road link – Aid gran
 GC,62020TJ0402,2023-10-18,Zippo Manufacturing Co,,,,,False,Commercial policy – Regulation (EU) 2020/502 – Measures adopted by the United St
 GC,62020TJ0590,2023-10-18,Clariant AG,N,CLZNF,US,,False,"Competition – Agreements, decisions and concerted practices – Ethylene market – "
-GC,62020TJ0590,2023-10-18,Clariant International AG,,,,,False,"Competition – Agreements, decisions and concerted practices – Ethylene market – "
+GC,62020TJ0590,2023-10-18,Clariant International AG,G,CLZNF,US,Clariant AG,False,"Competition – Agreements, decisions and concerted practices – Ethylene market – "
 GC,62020TJ0583_INF,2024-01-31,Italia Wanbao-ACC Srl,,,,,False,Competition – Concentrations – Market for hermetic variable speed household refr
 GC,62020TJ0312_RES,2023-05-17,EVH GmbH,,,,,False,Competition – Concentrations – German electricity market – Decision declaring th
 GC,62020TJ0626_RES,2022-12-21,Landwärme GmbH,,,,,False,State aid – Biogas market – Tax exemptions compensating for additional productio
 GC,62020TJ0656_INF,2023-11-22,Symrise AG,N,SYIEF,US,,False,REACH – Substance homosalate – Utilisation exclusive pour la fabrication de prod
 GC,62020TJ0590_RES,2023-10-18,Clariant AG,N,CLZNF,US,,False,"Competition – Agreements, decisions and concerted practices – Ethylene market – "
-GC,62020TJ0590_RES,2023-10-18,Clariant International AG,,,,,False,"Competition – Agreements, decisions and concerted practices – Ethylene market – "
+GC,62020TJ0590_RES,2023-10-18,Clariant International AG,G,CLZNF,US,Clariant AG,False,"Competition – Agreements, decisions and concerted practices – Ethylene market – "
 GC,62020TJ0402_RES,2023-10-18,Zippo Manufacturing Co,,,,,False,Commercial policy – Regulation (EU) 2020/502 – Measures adopted by the United St
 GC,62020TJ0390_RES,2024-02-28,Scandlines Deutschland GmbH,,,,,False,State aid – Public financing of the Fehmarn Belt fixed rail-road link – Aid gran
 GC,62020TJ0762_RES,2024-02-21,Sinopec Chongqing SVW Chemical Co. Ltd,,,,,False,Dumping – Imports of certain polyvinyl alcohols originating in China – Definitiv
@@ -10146,7 +10146,7 @@ GC,62021TJ0776,2022-10-26,Gameageventures LLP,,,,,True,EU trade mark – Applica
 GC,62021TJ0726_INF,2023-01-18,Rolex SA,,,,,True,EU trade mark – Opposition proceedings – International registration designating 
 GC,62021TJ0553_INF,2022-12-14,Agrarfrost GmbH & Co. KG,,,,,True,EU trade mark – Revocation proceedings – Three-dimensional EU trade mark – Shape
 GC,62021TJ0554_INF,2022-12-21,Betting Ltd,,,,,True,EU trade mark – Invalidity proceedings – EU word mark Cash4Life – Absolute groun
-GC,62021TJ0741_INF,2023-02-15,"LG Electronics, Inc",N,LGLD,LSE,,True,EU trade mark – Invalidity proceedings – EU word mark V10 – Absolute ground for 
+GC,62021TJ0741_INF,2023-02-15,"LG Electronics, Inc",N,066570,KO,,True,EU trade mark – Invalidity proceedings – EU word mark V10 – Absolute ground for 
 GC,62021TJ0678_INF,2022-11-30,Mendes SA,,,,,True,EU trade mark – Invalidity proceedings – EU word mark VSL3TOTAL – Earlier EU wor
 GC,62021TJ0548_INF,2023-04-26,Rochem Group AG,,,,,True,EU trade mark – Invalidity proceedings – International registration designating 
 GC,62021TJ0549_INF,2023-04-26,Rochem Group AG,,,,,True,EU trade mark – Invalidity proceedings – International registration designating 
@@ -10204,7 +10204,7 @@ GC,62021TJ0680_INF,2022-04-06,Funline International,,,,,True,EU trade mark – A
 GC,62021TJ0045_INF,2021-10-13,Ciano Trading & Services CT & S SpA,,,,,False,Public service contracts – Tendering procedure – Sustainable restoration for the
 GC,62021TJ0035,2022-03-30,SFD S.A,,,,,True,EU trade mark – Opposition proceedings – Application for EU figurative mark ALLN
 GC,62021TJ0035_INF,2022-03-30,SFD S.A,,,,,True,EU trade mark – Opposition proceedings – Application for EU figurative mark ALLN
-GC,62021TJ0181_INF,2022-04-27,"LG Electronics, Inc",N,LGLD,LSE,,True,EU trade mark – Invalidity proceedings – EU figurative mark SmartThinQ – Earlier
+GC,62021TJ0181_INF,2022-04-27,"LG Electronics, Inc",N,066570,KO,,True,EU trade mark – Invalidity proceedings – EU figurative mark SmartThinQ – Earlier
 GC,62021TJ0140_INF,2022-03-02,Apologistics GmbH,,,,,True,EU trade mark – Revocation proceedings – EU figurative mark apo-discounter.de – 
 GC,62021TJ0750,2023-03-22,Beauty Biosciences LLC,,,,,True,EU trade mark – Invalidity proceedings – EU word mark BIO-BEAUTÉ – Absolute grou
 GC,62021TJ0609,2022-09-14,Privatbrauerei Eichbaum GmbH & Co. KG,,,,,True,EU trade mark – Revocation proceedings – EU word mark STEAM – Genuine use of the
@@ -10245,7 +10245,7 @@ GC,62021TJ0437,2022-10-19,"Greenwich Polo Club, Inc",,,,,True,EU trade mark – 
 GC,62021TJ0562,2023-07-26,"Worldwide Brands, Inc. Zweigniederlassung Deutschland",,,,,True,EU trade mark – Opposition proceedings – Application for EU word mark CAMEL CROW
 GC,62021TJ0562,2023-07-26,Guangdong Camel Apparel Co. Ltd,,,,,True,EU trade mark – Opposition proceedings – Application for EU word mark CAMEL CROW
 GC,62021TJ0192_INF,2022-03-02,"Laboratorios Ern, SA",,,,,True,EU trade mark – Opposition proceedings – Application for the EU word mark META –
-GC,62021TJ0181,2022-04-27,"LG Electronics, Inc",N,LGLD,LSE,,True,EU trade mark – Invalidity proceedings – EU figurative mark SmartThinQ – Earlier
+GC,62021TJ0181,2022-04-27,"LG Electronics, Inc",N,066570,KO,,True,EU trade mark – Invalidity proceedings – EU figurative mark SmartThinQ – Earlier
 GC,62021TJ0149,2022-03-02,UGA Nutraceuticals Srl,,,,,True,EU trade mark – Opposition proceedings – International registration designating 
 GC,62021TJ0192,2022-03-02,"Laboratorios Ern, SA",,,,,True,EU trade mark – Opposition proceedings – Application for the EU word mark META –
 GC,62021TJ0278,2022-03-30,Daimler AG,N,MBGAF,US,,True,EU trade mark – Application for EU pattern mark – Representation of three-pointe
@@ -10315,7 +10315,7 @@ GC,62021TJ0156,2022-09-07,Völkl GmbH & Co. KG,,,,,True,EU trade mark – Invali
 GC,62021TJ0599_INF,2022-10-05,bett1.de GmbH,,,,,True,EU trade mark – Invalidity proceedings – EU word mark Body-Star – Earlier EU wor
 GC,62021TJ0346_RES,2023-01-11,Hecht Pharma GmbH,,,,,True,EU trade mark – Revocation proceedings – EU word mark Gufic – Genuine use of the
 GC,62021TJ0102_INF,2023-05-10,Bastion Holding BV,,,,,False,State aid – Measures to support small and medium-sized enterprises in the contex
-GC,62021TJ0054,2023-04-26,OHB System AG,,,,,False,Public supply contracts – Tendering procedure – Competitive dialogue – Procureme
+GC,62021TJ0054,2023-04-26,OHB System AG,G,0FH7,LSE,OHB SE,False,Public supply contracts – Tendering procedure – Competitive dialogue – Procureme
 GC,62021TJ0277,2022-03-30,Daimler AG,N,MBGAF,US,,True,EU trade mark – Application for EU pattern mark – Representation of three-pointe
 GC,62021TJ0026,2022-06-08,Apple Inc,N,AAPL,US,,True,EU trade mark – Revocation proceedings – Earlier EU word marks THINK DIFFERENT –
 GC,62021TJ0386,2024-11-06,Crédit agricole SA,,,,,False,"Competition – Agreements, decisions and concerted practices – Suprasovereign bon"
@@ -10326,7 +10326,7 @@ GC,62021TJ0280,2022-03-30,Daimler AG,N,MBGAF,US,,True,EU trade mark – Applicat
 GC,62021TJ0757_RES,2023-04-26,Activa - Grillküche GmbH,,,,,False,Community design – Invalidity proceedings – Registered Community design represen
 GC,62021TJ0034_RES,2023-05-10,Condor Flugdienst GmbH,,,,,False,State aid – German air transport market – Aid granted by Germany to an airline i
 GC,62021TJ0757,2023-04-26,Activa - Grillküche GmbH,,,,,False,Community design – Invalidity proceedings – Registered Community design represen
-GC,62021TJ0054_RES,2023-04-26,OHB System AG,,,,,False,Public supply contracts – Tendering procedure – Competitive dialogue – Procureme
+GC,62021TJ0054_RES,2023-04-26,OHB System AG,G,0FH7,LSE,OHB SE,False,Public supply contracts – Tendering procedure – Competitive dialogue – Procureme
 GC,62021TJ0494,2023-12-20,Malta Air ltd,,,,,False,State aid – Aid granted by France to Air France and Air France-KLM in the contex
 GC,62021TJ0281_RES,2022-03-16,Nowhere Co. Ltd,,,,,True,EU trade mark – Opposition proceedings – Application for the EU figurative mark 
 GC,62021TJ0621_INF,2022-10-26,Lemken GmbH & Co. KG,,,,,True,EU trade mark – Application for an EU trade mark consisting of a shade of sky bl
@@ -10396,7 +10396,7 @@ GC,62021TJ0222,2022-10-12,Shopify Inc,N,SHOP,US,,True,EU trade mark – Cancella
 GC,62021TJ0760_INF,2023-10-11,DCM Film Distribution GmbH,,,,,False,Culture – Creative Europe Programme (2014 to 2020) – MEDIA Sub-programme – Call 
 GC,62021TJ0056,2023-12-20,TEAG Thüringer Energie AG,,,,,False,Competition – Concentrations – German electricity and gas markets – Decision dec
 GC,62021TJ0140,2022-03-02,Apologistics GmbH,,,,,True,EU trade mark – Revocation proceedings – EU figurative mark apo-discounter.de – 
-GC,62021TJ0741,2023-02-15,"LG Electronics, Inc",N,LGLD,LSE,,True,EU trade mark – Invalidity proceedings – EU word mark V10 – Absolute ground for 
+GC,62021TJ0741,2023-02-15,"LG Electronics, Inc",N,066570,KO,,True,EU trade mark – Invalidity proceedings – EU word mark V10 – Absolute ground for 
 GC,62021TJ0650,2023-03-22,Casa International,,,,,True,EU trade mark – Invalidity proceedings – EU figurative mark casa – Absolute grou
 GC,62021TJ0576,2023-03-29,Tinnus Enterprises LLC,,,,,False,Community design – Invalidity proceedings – Registered Community design represen
 GC,62021TJ0588,2023-03-29,Tinnus Enterprises LLC,,,,,False,Community design – Invalidity proceedings – Registered Community design represen
@@ -10497,7 +10497,7 @@ GC,62021TJ0482_RES,2024-09-25,TenneT TSO GmbH,,,,,False,Energy – Internal mark
 GC,62021TJ0482_RES,2024-09-25,TenneT TSO BV,,,,,False,Energy – Internal market for electricity – Capacity calculation region – Core re
 GC,62021TJ0483_RES,2024-09-25,Polskie sieci elektroenergetyczne S.A,,,,,False,Energy – Internal market for electricity – Common methodology for regional coord
 GC,62021TJ0509_RES,2024-09-04,International Management Group,,,,,False,EU Financial Regulations – Implementation of the EU budget under indirect manage
-GC,62021TJ0476,2024-09-25,TransnetBW GmbH,,,,,False,Energy – Internal market for electricity – Capacity calculation region – Core re
+GC,62021TJ0476,2024-09-25,TransnetBW GmbH,G,0IHQ,LSE,EnBW Energie Baden-Württemberg AG,False,Energy – Internal market for electricity – Capacity calculation region – Core re
 GC,62021TJ0484,2024-09-25,Polskie sieci elektroenergetyczne S.A,,,,,False,Energy – Internal market for electricity – Capacity calculation region – Core re
 GC,62021TJ0402,2024-07-17,"UniCredit Bank GmbH, formerly UniCredit Bank AG",,,,,False,Economic and monetary union – Banking union – Single Resolution Mechanism for cr
 GC,62021TJ0561,2024-11-27,HSBC Holdings plc,N,HSBC,US,,False,"Competition – Agreements, decisions and concerted practices – Euro Interest Rate"
@@ -10508,7 +10508,7 @@ GC,62021TJ0388_INF,2023-12-20,Crédit agricole SA,,,,,False,Economic and monetar
 GC,62021TJ0561_RES,2024-11-27,HSBC Holdings plc,N,HSBC,US,,False,"Competition – Agreements, decisions and concerted practices – Euro Interest Rate"
 GC,62021TJ0348_INF,2024-01-24,Volkskreditbank AG,,,,,False,Economic and monetary union – Banking union – Single resolution mechanism for cr
 GC,62021TJ0390_INF,2024-03-20,"DZ Bank AG Deutsche Zentral-Genossenschaftsbank, Frankfurt am Main",,,,,False,Economic and monetary union – Banking union – Single Resolution Mechanism for cr
-GC,62021TJ0476_INF,2024-09-25,TransnetBW GmbH,,,,,False,Energy – Internal market for electricity – Capacity calculation region – Core re
+GC,62021TJ0476_INF,2024-09-25,TransnetBW GmbH,G,0IHQ,LSE,EnBW Energie Baden-Württemberg AG,False,Energy – Internal market for electricity – Capacity calculation region – Core re
 GC,62021TJ0059_INF,2023-12-20,eins energie in sachsen GmbH & Co. KG,,,,,False,Competition – Concentrations – German electricity and gas markets – Decision dec
 GC,62021TJ0484_INF,2024-09-25,Polskie sieci elektroenergetyczne S.A,,,,,False,Energy – Internal market for electricity – Capacity calculation region – Core re
 GC,62021TJ0441_RES,2025-03-26,UBS Group AG,N,UBS,US,,False,"Competition – Agreements, decisions and concerted practices – European Governmen"
@@ -10678,13 +10678,13 @@ GC,62022TJ0445,2024-04-10,Columbus Stainless  Ltd,,,,,False,Protective measures 
 GC,62022TJ0654_RES,2024-04-10,"M&T 1997, a.s",,,,,False,Community design – Invalidity proceedings – Registered Community design represen
 GC,62022TJ0506,2023-11-29,CrossFit LLC,,,,,True,EU trade mark – Opposition proceedings – Application for the EU figurative mark 
 GC,62022TJ0677_INF,2023-11-15,"Portal Golf Gestión, SA",,,,,True,EU trade mark – Opposition proceedings – Application for EU figurative mark imas
-GC,62022TJ0416_RES,2024-05-15,Fresenius Kabi Austria GmbH,,,,,False,Medicinal products for human use – Suspension of national marketing authorisatio
+GC,62022TJ0416_RES,2024-05-15,Fresenius Kabi Austria GmbH,G,FSNUY,US,Fresenius SE & Co. KGaA,False,Medicinal products for human use – Suspension of national marketing authorisatio
 GC,62022TJ0341_INF,2023-02-15,"Deutsche Bank, SA Española",,,,,True,EU trade mark – Opposition proceedings – Application for the EU figurative mark 
-GC,62022TJ0074_INF,2023-04-19,Siemens SAS,,,,,False,Public procurement – Public works contracts – Tendering procedure – Renewal of t
+GC,62022TJ0074_INF,2023-04-19,Siemens SAS,G,SIE,XETRA,Siemens Aktiengesellschaft,False,Public procurement – Public works contracts – Tendering procedure – Renewal of t
 GC,62022TJ0303,2023-05-03,Dicofarm SpA,,,,,True,EU trade mark – Invalidity proceedings – EU figurative mark Vitis pharma Dicofar
 GC,62022TJ0664_INF,2023-07-26,Mood Media Netherlands BV,,,,,True,EU trade mark – Opposition proceedings – Application for the EU figurative mark 
 GC,62022TJ0067,2023-07-26,Guma Holdings LTD,,,,,True,EU trade mark – Invalidity proceedings – Figurative mark XTRADE – Relative groun
-GC,62022TJ0074,2023-04-19,Siemens SAS,,,,,False,Public procurement – Public works contracts – Tendering procedure – Renewal of t
+GC,62022TJ0074,2023-04-19,Siemens SAS,G,SIE,XETRA,Siemens Aktiengesellschaft,False,Public procurement – Public works contracts – Tendering procedure – Renewal of t
 GC,62022TJ0005_INF,2023-03-22,Puma SE,N,PMMAF,US,,True,EU trade mark – Opposition proceedings – International registration designating 
 GC,62022TJ0457,2023-12-20,European Investment Bank,,,,,False,"Arbitration clause – Loan agreement concerning the design, construction, equippi"
 GC,62022TJ0267_INF,2023-05-17,Consulta GmbH,,,,,True,EU trade mark – Invalidity proceedings – EU word mark ACASA – Absolute ground fo
@@ -10707,7 +10707,7 @@ GC,62022TJ0554_INF,2024-12-11,Carmeuse Holding SRL,,,,,False,Environment – Dir
 GC,62022TJ0398_INF,2024-10-23,Deutsche Bank AG,N,DB,US,,False,Economic and monetary union – Banking union – Single Resolution Mechanism for cr
 GC,62022TJ0385,2024-12-11,Carmeuse Holding SRL,,,,,False,Environment – Directive 2003/87/EC – Scheme for greenhouse gas emission allowanc
 GC,62022TJ0505_INF,2024-01-10,"Levantur, SA",,,,,True,EU trade mark – Invalidity proceedings – EU figurative trade mark LUXURY BAHIA P
-GC,62022TJ0431_INF,2024-10-23,Nordea Kiinnitysluottopankki Oyj,,,,,False,Economic and monetary union – Banking union – Single Resolution Mechanism of cre
+GC,62022TJ0431_INF,2024-10-23,Nordea Kiinnitysluottopankki Oyj,G,NBNKF,US,Nordea Bank Abp,False,Economic and monetary union – Banking union – Single Resolution Mechanism of cre
 GC,62022TJ0385_INF,2024-12-11,Carmeuse Holding SRL,,,,,False,Environment – Directive 2003/87/EC – Scheme for greenhouse gas emission allowanc
 GC,62022TJ0453_INF,2024-11-27,BASF SE,N,0BFA,LSE,,False,Environment and protection of human health – Regulation (EC) No 1272/2008 – Clas
 GC,62022TJ0504_INF,2024-01-10,"Levantur, SA",,,,,True,EU trade mark – Invalidity proceedings – EU figurative trade mark Fantasia BAHIA
@@ -10745,7 +10745,7 @@ GC,62022TJ0496_INF,2023-06-28,UGA Nutraceuticals Srl,,,,,True,EU trade mark – 
 GC,62022TJ0276_INF,2023-09-06,Groz-Beckert KG,,,,,True,EU trade mark – Application for the EU trade mark consisting in the application 
 GC,62022TJ0452_INF,2023-06-28,Hofmeir Magnetics Ltd,,,,,True,EU trade mark – Opposition proceedings – Application for EU word mark Hofmag – E
 GC,62022TJ0549_INF,2023-09-13,Prolactal GmbH,,,,,True,EU trade mark – Opposition proceedings – International registration designating 
-GC,62022TJ0416,2024-05-15,Fresenius Kabi Austria GmbH,,,,,False,Medicinal products for human use – Suspension of national marketing authorisatio
+GC,62022TJ0416,2024-05-15,Fresenius Kabi Austria GmbH,G,FSNUY,US,Fresenius SE & Co. KGaA,False,Medicinal products for human use – Suspension of national marketing authorisatio
 GC,62022TJ0490,2023-10-11,Dr. Rudolf Liebe Nachfolger GmbH & Co. KG,,,,,True,EU trade mark – Opposition proceedings – International registration designating 
 GC,62022TJ0645_INF,2023-06-28,C. & S. Srl,,,,,True,EU trade mark – Revocation proceedings – EU figurative mark CS jeans your best f
 GC,62022TJ0679_RES,2023-11-22,Oy Shaman Spirits Ltd,,,,,True,EU trade mark – Proceedings for the revocation of decisions or for the cancellat
@@ -10865,7 +10865,7 @@ GC,62022TJ0782,2024-04-17,"Cogebi, a.s",,,,,False,Common foreign and security po
 GC,62022TJ0516,2023-10-11,Deutsche Glasfaser Wholesale GmbH,,,,,True,EU trade mark – Opposition proceedings – Application for the EU figurative mark 
 GC,62022TJ0661,2023-11-29,Claro SA,,,,,True,EU trade mark – Invalidity proceedings – EU figurative mark Claro – Earlier EU w
 GC,62022TJ0529_RES,2023-10-11,European Investment Bank,,,,,False,Civil service – EIB staff – Remuneration – Dependent child allowance – Education
-GC,62022TJ0449_RES,2024-11-27,Evonik Operations GmbH,,,,,False,Environment and protection of human health – Regulation (EC) No 1272/2008 – Clas
+GC,62022TJ0449_RES,2024-11-27,Evonik Operations GmbH,G,EVKIF,US,Evonik Industries AG,False,Environment and protection of human health – Regulation (EC) No 1272/2008 – Clas
 GC,62022TJ0334,2025-01-29,Danske Fragtmænd A/S,,,,,False,Action for annulment – State aid – Postal sector – Capital contribution in favou
 GC,62022TJ0334_RES,2025-01-29,Danske Fragtmænd A/S,,,,,False,Action for annulment – State aid – Postal sector – Capital contribution in favou
 GC,62022TJ0126_INF,2024-04-17,"Coinbase, Inc",,,,,True,EU trade mark – Opposition proceedings – Application for the EU word mark coinba
@@ -10884,16 +10884,16 @@ GC,62022TJ0724,2024-10-23,Register.com LP - Sucursal em Portugal,,,,,False,State
 GC,62022TJ0402_INF,2024-10-23,DZ Hyp AG,,,,,False,Economic and monetary union – Banking union – Single Resolution Mechanism for cr
 GC,62022TJ0192,2024-09-11,Polynt SpA,,,,,False,"REACH – Compliance check of registrations – Substance 1,3-dioxo-2-benzofuran-5-c"
 GC,62022TJ0406_INF,2024-07-03,Volkskreditbank AG,,,,,False,Economic and Monetary Union – Banking Union – Single Resolution Mechanism for cr
-GC,62022TJ0432_INF,2024-10-23,Nordea Rahoitus Suomi Oy,,,,,False,Economic and monetary union – Banking union – Single Resolution Mechanism of cre
+GC,62022TJ0432_INF,2024-10-23,Nordea Rahoitus Suomi Oy,G,NBNKF,US,Nordea Bank Abp,False,Economic and monetary union – Banking union – Single Resolution Mechanism of cre
 GC,62022TJ0746_INF,2024-02-28,BIW Invest AG,,,,,True,EU trade mark – Invalidity proceedings – Word mark COMPTON – Absolute grounds fo
 GC,62022TJ0790_INF,2024-11-06,"MeSoFa Vermögensverwaltungs AG, anciennement Sber Vermögensverwaltungs AG, anciennement Sberbank Europe AG",,,,,False,Access to documents – Decision 2004/258/EC – ‘Failing or likely to fail’ assessm
 GC,62022TJ0192_INF,2024-09-11,Polynt SpA,,,,,False,"REACH – Compliance check of registrations – Substance 1,3-dioxo-2-benzofuran-5-c"
 GC,62022TJ0724_INF,2024-10-23,Register.com LP - Sucursal em Portugal,,,,,False,State aid – Madeira Free Zone – Aid scheme implemented by Portugal – Decision fi
 GC,62022TJ0652_INF,2024-03-06,Lidl Stiftung & Co. KG,,,,,True,EU trade mark – Invalidity proceedings – EU trade mark consisting in a shade of 
 GC,62022TJ0402,2024-10-23,DZ Hyp AG,,,,,False,Economic and monetary union – Banking union – Single Resolution Mechanism for cr
-GC,62022TJ0432,2024-10-23,Nordea Rahoitus Suomi Oy,,,,,False,Economic and monetary union – Banking union – Single Resolution Mechanism of cre
+GC,62022TJ0432,2024-10-23,Nordea Rahoitus Suomi Oy,G,NBNKF,US,Nordea Bank Abp,False,Economic and monetary union – Banking union – Single Resolution Mechanism of cre
 GC,62022TJ0288,2024-06-12,"State Development Corporation ""VEB.RF""",,,,,False,Common foreign and security policy – Restrictive measures taken in respect of ac
-GC,62022TJ0449,2024-11-27,Evonik Operations GmbH,,,,,False,Environment and protection of human health – Regulation (EC) No 1272/2008 – Clas
+GC,62022TJ0449,2024-11-27,Evonik Operations GmbH,G,EVKIF,US,Evonik Industries AG,False,Environment and protection of human health – Regulation (EC) No 1272/2008 – Clas
 GC,62022TJ0562,2024-01-24,Noah Clothing LLC,,,,,True,EU trade mark – Revocation proceedings – EU figurative mark NOAH – Genuine use o
 GC,62022TJ0749,2024-04-10,Union Technique du Bâtiment SA,,,,,False,Arbitration clause – Contract for preservation and safety works on the Maison Je
 GC,62022TJ0749,2024-04-10,Argest SA,,,,,False,Arbitration clause – Contract for preservation and safety works on the Maison Je
@@ -10930,7 +10930,7 @@ GC,62022TJ0307,2025-03-26,A2B Connect BV,,,,,False,Common foreign and security p
 GC,62022TJ0400_INF,2024-10-23,Berlin Hyp AG,,,,,False,Economic and monetary union – Banking union – Single Resolution Mechanism for cr
 GC,62022TJ0400,2024-10-23,Berlin Hyp AG,,,,,False,Economic and monetary union – Banking union – Single Resolution Mechanism for cr
 GC,62022TJ0405,2025-01-22,"UniCredit Bank GmbH, anciennement UniCredit Bank AG",,,,,False,Economic and Monetary Union – Banking Union – Single Resolution Mechanism for cr
-GC,62022TJ0431,2024-10-23,Nordea Kiinnitysluottopankki Oyj,,,,,False,Economic and monetary union – Banking union – Single Resolution Mechanism of cre
+GC,62022TJ0431,2024-10-23,Nordea Kiinnitysluottopankki Oyj,G,NBNKF,US,Nordea Bank Abp,False,Economic and monetary union – Banking union – Single Resolution Mechanism of cre
 GC,62022TJ0632_INF,2024-11-06,"MeSoFa Vermögensverwaltungs AG, anciennement Sber Vermögensverwaltungs AG, anciennement Sberbank Europe AG",,,,,False,Access to documents – Decision 2004/258/EC – ECB’s assessment that Sberbank bank
 GC,62022TJ0084_RES,2025-07-23,"UBS Group AG, venant aux droits de Credit Suisse Group AG",,,,,False,"Competition – Agreements, decisions and concerted practices – Sector of Foreign "
 GC,62022TJ0483_RES,2025-09-24,"Sanofi BV, anciennement Genzyme Europe BV",,,,,False,Public health – Medicinal products for human use – Marketing authorisation for t
@@ -11075,8 +11075,8 @@ GC,62023TJ1032,2025-05-21,"Airbnb, Inc",N,ABNB,US,,True,EU trade mark – Revoca
 GC,62023TJ0595,2024-06-26,beckberg GmbH,,,,,False,Case T-595/23.
 GC,62023TJ1026,2025-10-01,Laudamotion GmbH,,,,,False,"Competition – Agreements, decisions and concerted practices – Aviation sector – "
 GC,62023TJ0573,2025-09-10,Positive Group PAO,,,,,False,Common foreign and security policy – Restrictive measures in respect of actions 
-GC,62023TJ0536_RES,2025-12-03,AlzChem Trostberg GmbH,,,,,False,Public health – Biocidal products – Decision not approving cyanamide as an exist
-GC,62023TJ0536,2025-12-03,AlzChem Trostberg GmbH,,,,,False,Public health – Biocidal products – Decision not approving cyanamide as an exist
+GC,62023TJ0536_RES,2025-12-03,AlzChem Trostberg GmbH,G,ALZCF,US,Alzchem Group AG,False,Public health – Biocidal products – Decision not approving cyanamide as an exist
+GC,62023TJ0536,2025-12-03,AlzChem Trostberg GmbH,G,ALZCF,US,Alzchem Group AG,False,Public health – Biocidal products – Decision not approving cyanamide as an exist
 GC,62023TJ0598_INF,2025-06-11,Nio Holding Co. Ltd,N,NIO,US,,True,EU trade mark – Invalidity proceedings – EU word mark ES6 – Earlier EU word mark
 GC,62023TJ1026_INF,2025-10-01,Laudamotion GmbH,,,,,False,"Competition – Agreements, decisions and concerted practices – Aviation sector – "
 GC,62023TJ1032_INF,2025-05-21,"Airbnb, Inc",N,ABNB,US,,True,EU trade mark – Revocation proceedings – EU word mark AIRBNB – Genuine use of th
@@ -11229,14 +11229,14 @@ GC,62023TJ0558,2025-10-08,Swissgrid AG,,,,,False,Energy – Internal market for 
 GC,62023TJ0501_INF,2024-05-08,Listan GmbH,,,,,True,EU trade mark – International registration designating the European Union – Word
 GC,62023TJ0054_INF,2024-07-17,W.B. Studio Sas di Wivian Bodini & C,,,,,True,EU trade mark – Revocation proceedings – EU figurative mark BF BELFE – Genuine u
 GC,62023TJ0036,2025-05-14,The New York Times Company,N,NYT,US,,False,Access to documents – Regulation (EC) No 1049/2001 – Documents relating to the t
-GC,62023TJ0096_RES,2025-06-25,Uniper Global Commodities SE,,,,,False,Energy – Internal market for electricity – Regulation (EU) 2017/2195 – ACER deci
+GC,62023TJ0096_RES,2025-06-25,Uniper Global Commodities SE,G,UNPRF,US,UNIPER SE,False,Energy – Internal market for electricity – Regulation (EU) 2017/2195 – ACER deci
 GC,62023TJ0501,2024-05-08,Listan GmbH,,,,,True,EU trade mark – International registration designating the European Union – Word
 GC,62023TJ0557_RES,2025-10-08,Swissgrid AG,,,,,False,Energy – Internal market for electricity – Guideline on electricity balancing – 
 GC,62023TJ0563,2025-07-23,Pernod Ricard,N,PDRDF,US,,True,EU trade mark – Opposition proceedings – Application for EU figurative mark The 
-GC,62023TJ0095,2025-06-25,RWE Supply & Trading GmbH,,,,,False,Energy – Internal market for electricity – Regulation (EU) 2017/2195 – ACER deci
+GC,62023TJ0095,2025-06-25,RWE Supply & Trading GmbH,G,RWNFF,US,RWE Aktiengesellschaft,False,Energy – Internal market for electricity – Regulation (EU) 2017/2195 – ACER deci
 GC,62023TJ0167_RES,2025-07-09,"LAT Nitrogen Piesteritz GmbH, anciennement Borealis Agrolinz Melamine Deutschland GmbH",,,,,False,REACH – Substances of very high concern – Establishment of a candidate list for 
 GC,62023TJ0167_RES,2025-07-09,Cornerstone Chemical Co,,,,,False,REACH – Substances of very high concern – Establishment of a candidate list for 
-GC,62023TJ0096,2025-06-25,Uniper Global Commodities SE,,,,,False,Energy – Internal market for electricity – Regulation (EU) 2017/2195 – ACER deci
+GC,62023TJ0096,2025-06-25,Uniper Global Commodities SE,G,UNPRF,US,UNIPER SE,False,Energy – Internal market for electricity – Regulation (EU) 2017/2195 – ACER deci
 GC,62023TJ0558_RES,2025-10-08,Swissgrid AG,,,,,False,Energy – Internal market for electricity – Guideline on electricity balancing – 
 GC,62023TJ0557,2025-10-08,Swissgrid AG,,,,,False,Energy – Internal market for electricity – Guideline on electricity balancing – 
 GC,62023TJ0207,2024-05-08,Sta Grupa AS,,,,,True,EU trade mark – Revocation proceedings – EU word mark VAPIX – Article 18(1) and 
@@ -11315,7 +11315,7 @@ GC,62023TJ0444_INF,2024-11-13,SC Certinvest SRL,,,,,True,EU trade mark – Oppos
 GC,62023TJ0348_RES,2025-09-03,Zalando SE,N,ZLDSF,US,,False,Digital Services – Regulation (EU) 2022/2065 – Designation of a very large onlin
 GC,62023TJ0271_INF,2025-06-04,Alfa-Bank JSC,,,,,False,Common foreign and security policy – Restrictive measures taken in respect of ac
 GC,62023TJ0105,2025-07-16,Iceland Foods Ltd,,,,,True,EU trade mark – Invalidity proceedings – EU word mark ICELAND – Absolute grounds
-GC,62023TJ0095_RES,2025-06-25,RWE Supply & Trading GmbH,,,,,False,Energy – Internal market for electricity – Regulation (EU) 2017/2195 – ACER deci
+GC,62023TJ0095_RES,2025-06-25,RWE Supply & Trading GmbH,G,RWNFF,US,RWE Aktiengesellschaft,False,Energy – Internal market for electricity – Regulation (EU) 2017/2195 – ACER deci
 GC,62023TJ0397,2025-04-09,"Ausnit, Olariu și Asociații SRL",,,,,False,Connecting Europe Facility (CEF) – Grant agreement – Project ‘Setup and ITS conn
 GC,62023TJ0167,2025-07-09,"LAT Nitrogen Piesteritz GmbH, formerly Borealis Agrolinz Melamine Deutschland GmbH",,,,,False,REACH – Substances of very high concern – Establishment of a candidate list for 
 GC,62023TJ0167,2025-07-09,Cornerstone Chemical Co,,,,,False,REACH – Substances of very high concern – Establishment of a candidate list for 
@@ -11577,12 +11577,12 @@ GC,62024TJ0274,2025-12-10,"V4 Holding, a.s",,,,,True,EU trade mark – Invalidit
 GC,62024TJ0251_INF,2025-04-30,Serana Europe GmbH,,,,,True,EU trade mark – Opposition proceedings – Application for EU word mark Marrowgrow
 GC,62024TJ0249_INF,2025-04-30,Serana Europe GmbH,,,,,True,EU trade mark – Opposition proceedings – Application for EU word mark Amniogrow 
 GC,62024TJ0250_INF,2025-04-30,Serana Europe GmbH,,,,,True,EU trade mark – Opposition proceedings – Application for EU word mark Lymphogrow
-GC,62024TJ0252,2025-11-12,"LG Electronics, Inc",N,LGLD,LSE,,True,EU trade mark – Invalidity proceedings – EU figurative mark WASHTOWER – Absolute
+GC,62024TJ0252,2025-11-12,"LG Electronics, Inc",N,066570,KO,,True,EU trade mark – Invalidity proceedings – EU figurative mark WASHTOWER – Absolute
 GC,62024TJ0220_INF,2025-04-02,SMT GmbH,,,,,False,Community design – Invalidity proceedings – Registered community design represen
 GC,62024TJ0215_INF,2025-07-16,Rigo Trading SA,,,,,True,EU trade mark – International registration designating the European Union – Figu
 GC,62024TJ0282_INF,2025-05-14,"Sumol + Compal Marcas, SA",,,,,True,EU trade mark – Opposition proceedings – Application for EU word mark IT’S B – E
 GC,62024TJ0275_INF,2025-12-10,"V4 Holding, a.s",,,,,True,EU trade mark – Invalidity proceedings – EU figurative mark V4 Financial Partner
-GC,62024TJ0252_INF,2025-11-12,"LG Electronics, Inc",N,LGLD,LSE,,True,EU trade mark – Invalidity proceedings – EU figurative mark WASHTOWER – Absolute
+GC,62024TJ0252_INF,2025-11-12,"LG Electronics, Inc",N,066570,KO,,True,EU trade mark – Invalidity proceedings – EU figurative mark WASHTOWER – Absolute
 GC,62024TJ0274_INF,2025-12-10,"V4 Holding, a.s",,,,,True,EU trade mark – Invalidity proceedings – EU figurative mark V4 Financial Partner
 GC,62024TJ0314,2025-03-26,Seon Technologies Kft,,,,,True,EU trade mark – International word registration designating the European Union F
 GC,62024TJ0472,2025-07-23,Summer Fridays LLC,,,,,True,EU trade mark – International registration designating the European Union – Word
@@ -11794,7 +11794,7 @@ GC,62025TJ0055_INF,2026-03-11,Weight Doctors GmbH,,,,,True,EU trade mark – App
 GC,62025TJ0410_INF,2026-04-15,Vitabalans Oy,,,,,True,EU trade mark – Opposition proceedings – Application for EU word mark Ibumax-Lys
 GC,62025TJ0040,2026-07-01,DecoTrend GmbH,,,,,False,EU design – Invalidity proceedings – Registered EU design representing a lampsha
 GC,62025TJ0485_INF,2026-02-25,Loco-Soft Vertriebs GmbH,,,,,True,EU trade mark – Application for the EU word mark Mein Autohaus – Absolute ground
-GC,62025TJ0361,2026-07-01,Brenntag GmbH,,,,,False,Request for a preliminary ruling from the Finanzgericht Düsseldorf.
+GC,62025TJ0361,2026-07-01,Brenntag GmbH,G,BNTGF,US,BRENNTAG SE,False,Request for a preliminary ruling from the Finanzgericht Düsseldorf.
 GC,62025TJ0615,2026-07-01,Veikkaus Oy,,,,,True,EU trade mark – Application for EU word mark FOR BETTER GAMING – VEIKKAUS – Abso
 GC,62025TJ0326_INF,2026-03-11,"Kiss Nail Products, Inc",,,,,True,EU trade mark – Application for the EU word mark IMPRESS – Absolute ground for r
 GC,62025TJ0056_INF,2026-04-22,Rose Bikes GmbH,,,,,True,EU trade mark – Application for EU word mark ROSE – Absolute ground for refusal 
