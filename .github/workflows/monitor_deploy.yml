@@ -51,9 +51,9 @@ jobs:
         if: inputs.action == 'deploy'
         working-directory: monitor
         env:
-          ALERT_EMAIL: ${{ vars.ALERT_EMAIL }}
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
         run: |
-          test -n "$ALERT_EMAIL" || { echo "Set the ALERT_EMAIL repository variable first"; exit 1; }
+          test -n "$ALERT_EMAIL" || { echo "Set the ALERT_EMAIL repository secret first"; exit 1; }
           sam build
           sam deploy --stack-name court-monitor --resolve-s3 --capabilities CAPABILITY_IAM \
             --parameter-overrides AlertEmail="$ALERT_EMAIL" \

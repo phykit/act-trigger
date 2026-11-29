@@ -40,7 +40,7 @@ US$0.20 a month.
    watchdog reads anonymously, which works for this public repository but can be rate-limited.
    When the token expires the watchdog sends a `github_unreachable` alert.
 4. **Repository settings** (Settings > Secrets and variables > Actions):
-   secret `AWS_DEPLOY_ROLE_ARN` = the role ARN; variable `ALERT_EMAIL` = the alert address.
+   secret `AWS_DEPLOY_ROLE_ARN` = the role ARN; secret `ALERT_EMAIL` = the alert address (a secret, so that GitHub masks it in the public logs).
 
 ## Deploy and test
 
