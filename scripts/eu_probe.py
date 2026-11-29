@@ -27,7 +27,7 @@ EP = "https://publications.europa.eu/webapi/rdf/sparql"
 UA = {"User-Agent": "act-trigger research", "Accept": "application/sparql-results+json"}
 YEARS = range(2003, 2027)
 T0 = time.time()
-GLEIF_SECONDS = float(__import__("os").environ.get("EU_GLEIF_SECONDS", 1.5 * 3600))  # after this, tier N only
+GLEIF_SECONDS = float(__import__("os").environ.get("EU_GLEIF_SECONDS", 2.3 * 3600))  # after this, tier N only
 INSTITUTIONS = r"(European (Union )?Intellectual Property Office|Office for Harmonisation|European Commission|Commission|Council|European Parliament|European Central Bank|Single Resolution Board|European Chemicals Agency|European Medicines Agency|Kingdom|Republic|Federal Republic|Ireland|Hungary|Romania|Luxembourg|Grand Duchy|EUIPO|OHIM)"
 
 
@@ -81,10 +81,13 @@ def parties(title):
 
 
 def main():
-    d, status = judgments()
-    d.to_csv(OUT / "judgments.csv", index=False)
+    if (OUT / "judgments.csv").exists():          # resume: reuse the committed judgment list, so the GLEIF budget goes further
+        d, status = pd.read_csv(OUT / "judgments.csv", dtype=str), {"reused": "judgments.csv"}
+    else:
+        d, status = judgments()
+        d.to_csv(OUT / "judgments.csv", index=False)
     idx = ip.listed_index()
-    g = Gleif(Path("data/resolver") / "gleif_cache.json")
+    g = Gleif(OUT / "gleif_cache_eu.json")   # committed, so each run resumes where the last stopped
     rows, done = [], {}
     for j in d.itertuples():
         for nm in parties(j.title):
