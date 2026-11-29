@@ -1,1 +1,1 @@
-Databento estimate: {'computed_utc': '2026-11-29T11:27:49+00:00', 'events_us_from_2018': 748, 'symbol_days': 2409, 'days': 913, 'cap_usd': 20.0, 'status': 'not estimated: DATABENTO_API_KEY is not set'}
+Databento estimate: {'computed_utc': '2026-11-29T12:34:25+00:00', 'events_us_from_2018': 748, 'symbol_days': 2409, 'days': 913, 'cap_usd': 20.0, 'status': 'not estimated: DATABENTO_API_KEY is not set'}

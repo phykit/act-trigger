@@ -256,4 +256,4 @@ earnings dates failed for 105770: 404 Client Error: Not Found for url: https://d
 earnings dates failed for 1041061: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1041061
 earnings dates failed for 1136869: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1136869
 earnings dates failed for 877212: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK877212.
-power: D 1.4723 on 23681 control days; n* {'0.25': 215, '0.3': 149}; events placed 1982 -> /home/runner/work/act-trigger/act-trigger/data/moon_t/power.json
+power: D 1.4687 on 23676 control days; n* {'0.25': 214, '0.3': 149}; events placed 1982 -> /home/runner/work/act-trigger/act-trigger/data/moon_t/power.json

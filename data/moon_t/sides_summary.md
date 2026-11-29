@@ -49,6 +49,6 @@ Rows: 2920; distinct issuers: 874; distinct (issuer, decision date): 2319.
 
 US lines given a home-market line by ISIN: 263. Rows with a GLEIF link but no start date (excluded from the confirmatory sample): 3.
 
-Not added: delisted line: not trading on the ruling date (238).
+Not added: delisted line: not trading on the ruling date (238); PTAB: data/moon_t/ptab_sides.csv absent (USPTO key pending) (1).
 
-PTAB parties are not yet included: they await the USPTO key.
+PTAB rows: 0.
