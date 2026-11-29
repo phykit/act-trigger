@@ -1,419 +1,259 @@
-EODHD earnings 000063.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 000100.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 000270.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 000725.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 000932.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 002075.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 002180.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 002427.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 002475.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 002583.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 002597.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 002626.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 005380.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 005930.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 009150.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 009830.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 011070.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 011790.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 015860.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 027050.KQ: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 035810.KQ: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 051915.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 081000.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 0903.HK: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 096770.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 097950.KO: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 0992.HK: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 0BFA.LSE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 0H4N.LSE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 0IID.LSE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 0INB.LSE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 0IW5.LSE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1681459: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1681459
-EODHD earnings 1079.HK: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 145020.KQ: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 1522.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2308.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2317.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2331.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2332.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2337.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2352.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2353.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2357.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2377.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2379.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2399.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2405.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2408.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2451.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2454.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2458.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2489.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 2499.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 300179.SHE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 3231.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 3481.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 600019.SHG: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 600022.SHG: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 600031.SHG: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 600160.SHG: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 600216.SHG: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 600707.SHG: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 601137.SHG: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 601138.SHG: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 603236.SHG: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings 6225.TW: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 6201: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK6201.js
 earnings dates failed for 320193: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK320193.
+earnings dates failed for 1091587: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1091587
 earnings dates failed for 1551152: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1551152
+earnings dates failed for 1559720: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1559720
 earnings dates failed for 1800: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1800.js
-EODHD earnings ACOR.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 6281: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK6281.js
+earnings dates failed for 7084: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK7084.js
 earnings dates failed for 1703056: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1703056
-EODHD earnings AEA.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings AGN.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1865107: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1865107
-EODHD earnings AKRX.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 3124: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK3124.js
 earnings dates failed for 1097149: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1097149
-EODHD earnings ALPMF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1062066: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1062066
 earnings dates failed for 1459200: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1459200
 earnings dates failed for 2488: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK2488.js
 earnings dates failed for 318154: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK318154.
 earnings dates failed for 1047127: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1047127
 earnings dates failed for 897448: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK897448.
-EODHD earnings AMTD_old.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1018724: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1018724
 earnings dates failed for 1596532: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1596532
-EODHD earnings AOL.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 820313: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK820313.
 earnings dates failed for 1736946: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1736946
-EODHD earnings ARRS.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings ASCLF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings ASEKY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings ASML.AS: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1145986: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1145986
-EODHD earnings ASRT.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings ATRS.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings ATVI.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings AUDVF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings AUOTY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 312070: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK312070.
 earnings dates failed for 1730168: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1730168
-EODHD earnings AVID.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings AVP.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 8858: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK8858.js
-EODHD earnings AYI.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 8818: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK8818.js
+earnings dates failed for 4962: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK4962.js
+earnings dates failed for 901832: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK901832.
 earnings dates failed for 1577552: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1577552
 earnings dates failed for 70858: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK70858.j
 earnings dates failed for 10456: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK10456.j
 earnings dates failed for 1070235: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1070235
 earnings dates failed for 764478: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK764478.
-EODHD earnings BCR.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 10795: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK10795.j
-EODHD earnings BEAV.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1858685: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1858685
-EODHD earnings BIGGQ.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 12208: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK12208.j
 earnings dates failed for 1075531: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1075531
-EODHD earnings BKS.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings BLGPY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings BMWKY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1459334: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1459334
+earnings dates failed for 2012383: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK2012383
+earnings dates failed for 1002788: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1002788
 earnings dates failed for 14272: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK14272.j
-EODHD earnings BONTQ.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 313807: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK313807.
-EODHD earnings BRCM.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 885725: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK885725.
 earnings dates failed for 1303523: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1303523
 earnings dates failed for 831001: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK831001.
 earnings dates failed for 16988: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK16988.j
-EODHD earnings CALD.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings CAMP_old.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 18230: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK18230.j
-EODHD earnings CCMP.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1219601: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1219601
 earnings dates failed for 1306830: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1306830
 earnings dates failed for 851205: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK851205.
-EODHD earnings CHEOF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1091667: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1091667
 earnings dates failed for 1049606: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1049606
+earnings dates failed for 21665: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK21665.j
+earnings dates failed for 21076: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK21076.j
 earnings dates failed for 1166691: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1166691
 earnings dates failed for 927628: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK927628.
-EODHD earnings COX.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1828962: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1828962
 earnings dates failed for 888295: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK888295.
-EODHD earnings CREE.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1334036: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1334036
 earnings dates failed for 858877: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK858877.
 earnings dates failed for 1375877: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1375877
-EODHD earnings CSRE_old2.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings CTXS.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings CVC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 64803: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK64803.j
-EODHD earnings CY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1076378: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1076378
 earnings dates failed for 1762831: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1762831
-EODHD earnings DBD_old.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1159508: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1159508
 earnings dates failed for 1666700: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1666700
-EODHD earnings DDR.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 315189: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK315189.
 earnings dates failed for 1571996: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1571996
 earnings dates failed for 835403: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK835403.
+earnings dates failed for 854775: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK854775.
 earnings dates failed for 1744489: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1744489
-EODHD earnings DISH.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings DNA_old.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings DNZOF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings DOW_old.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1049724: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1049724
+earnings dates failed for 946770: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK946770.
 earnings dates failed for 1093557: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1093557
-EODHD earnings EA.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings EFII.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings EGIO.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings EGRX.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings EK.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings EKDKQ.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings EKTAF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings EMKR.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1002242: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1002242
+earnings dates failed for 1039610: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1039610
 earnings dates failed for 32604: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK32604.j
-EODHD earnings ENL.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings ENZ.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1570562: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1570562
-EODHD earnings ETFC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1136808: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1136808
 earnings dates failed for 65984: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK65984.j
-EODHD earnings EVRZF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1324424: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1324424
+earnings dates failed for 37996: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK37996.j
 earnings dates failed for 1472787: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1472787
-EODHD earnings FDML.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1136893: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1136893
 earnings dates failed for 2065232: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK2065232
+earnings dates failed for 2043424: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK2043424
+earnings dates failed for 1433087: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1433087
 earnings dates failed for 37785: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK37785.j
-EODHD earnings FNJN.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings FSL.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings FUJIF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings GC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1038143: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1038143
+earnings dates failed for 883569: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK883569.
+earnings dates failed for 40533: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK40533.j
 earnings dates failed for 40545: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK40545.j
-EODHD earnings GEN.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings GENSF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 882095: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK882095.
 earnings dates failed for 24741: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK24741.j
 earnings dates failed for 1467858: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1467858
-EODHD earnings GNBC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1652044: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1652044
 earnings dates failed for 1500435: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1500435
 earnings dates failed for 1121788: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1121788
+earnings dates failed for 886982: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK886982.
 earnings dates failed for 1126741: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1126741
-EODHD earnings GUID.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 42582: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK42582.j
 earnings dates failed for 46080: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK46080.j
 earnings dates failed for 354950: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK354950.
 earnings dates failed for 916789: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK916789.
-EODHD earnings HIK.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1142231: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1142231
 earnings dates failed for 715153: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK715153.
-EODHD earnings HNHPD.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings HOLX.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings HOS.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings HOT.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1645590: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1645590
 earnings dates failed for 47217: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK47217.j
-EODHD earnings HRC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings HSNI.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings HSP.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1089113: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1089113
 earnings dates failed for 2120882: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK2120882
-EODHD earnings HYUD.LSE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings HZNP.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1571949: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1571949
 earnings dates failed for 1405495: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1405495
-EODHD earnings IDKOF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings IDTI.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1107457: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1107457
-EODHD earnings IMGN.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1110803: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1110803
+earnings dates failed for 879169: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK879169.
+earnings dates failed for 1039765: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1039765
+earnings dates failed for 1046257: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1046257
 earnings dates failed for 50863: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK50863.j
-EODHD earnings IO.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1642896: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1642896
-EODHD earnings IPG.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings IPXL.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings IRBT.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1355790: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1355790
 earnings dates failed for 1035267: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1035267
 earnings dates failed for 780571: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK780571.
 earnings dates failed for 49826: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK49826.j
-EODHD earnings JAPAF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings JCP.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1481513: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1481513
-EODHD earnings JMATF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 200406: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK200406.
-EODHD earnings JNS.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 788329: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK788329.
 earnings dates failed for 19617: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK19617.j
-EODHD earnings JWN.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings K.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1357615: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1357615
 earnings dates failed for 1601046: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1601046
 earnings dates failed for 55785: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK55785.j
 earnings dates failed for 1587523: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1587523
-EODHD earnings KNDGF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings LCI.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 21344: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK21344.j
 earnings dates failed for 59527: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK59527.j
-EODHD earnings LEG.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 889331: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK889331.
-EODHD earnings LGLD.LSE: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 920148: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK920148.
-EODHD earnings LKII.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1639691: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1639691
 earnings dates failed for 1065696: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1065696
-EODHD earnings LL.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings LLTC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 59478: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK59478.j
 earnings dates failed for 936468: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK936468.
 earnings dates failed for 60667: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK60667.j
 earnings dates failed for 1290109: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1290109
-EODHD earnings LSCG.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings LSI1.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1397187: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1397187
-EODHD earnings LVLT.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings LXK.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1335258: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1335258
-EODHD earnings MAHMF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings MASI.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1141391: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1141391
+earnings dates failed for 62996: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK62996.j
 earnings dates failed for 1067318: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1067318
 earnings dates failed for 1613103: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1613103
-EODHD earnings MEDI_old.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1326801: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1326801
 earnings dates failed for 851968: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK851968.
-EODHD earnings MIFI.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings MLNX.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings MME.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings MNTA.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 764180: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK764180.
 earnings dates failed for 67887: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK67887.j
+earnings dates failed for 1289419: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1289419
 earnings dates failed for 1510295: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1510295
+earnings dates failed for 310158: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK310158.
 earnings dates failed for 789019: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK789019.
 earnings dates failed for 68505: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK68505.j
 earnings dates failed for 1243429: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1243429
-EODHD earnings MTZPY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings MWV.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1037646: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1037646
+earnings dates failed for 723125: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK723125.
 earnings dates failed for 1288469: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1288469
 earnings dates failed for 1120193: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1120193
 earnings dates failed for 1065280: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1065280
 earnings dates failed for 1653477: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1653477
-EODHD earnings NINOY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings NLS.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1736541: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1736541
+earnings dates failed for 320187: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK320187.
 earnings dates failed for 1282631: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1282631
 earnings dates failed for 924613: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK924613.
 earnings dates failed for 1002047: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1002047
-EODHD earnings NTDOF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1122904: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1122904
-EODHD earnings NUVA.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1604821: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1604821
 earnings dates failed for 1045810: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1045810
 earnings dates failed for 353278: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK353278.
-EODHD earnings NVRO.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1114448: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1114448
 earnings dates failed for 814453: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK814453.
-EODHD earnings NXH.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1413447: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1413447
-EODHD earnings OCDDY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings OCPNY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings OCQLF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings OCR.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings ODP.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings OHP.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings OIIM.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings OPNT.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings OPTU.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings OR.PA: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 71691: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK71691.j
+earnings dates failed for 1005284: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1005284
 earnings dates failed for 898173: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK898173.
-EODHD earnings OSAGF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings OSTBP.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1299130: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1299130
-EODHD earnings PCRFF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 75362: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK75362.j
+earnings dates failed for 77476: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK77476.j
+earnings dates failed for 1684425: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1684425
 earnings dates failed for 78003: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK78003.j
-EODHD earnings PGNX.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 80424: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK80424.j
 earnings dates failed for 76334: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK76334.j
+earnings dates failed for 313216: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK313216.
+earnings dates failed for 1022408: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1022408
 earnings dates failed for 1413329: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1413329
 earnings dates failed for 713676: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK713676.
-EODHD earnings PNCOF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings POLY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1643953: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1643953
+earnings dates failed for 1437672: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1437672
 earnings dates failed for 1639825: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1639825
-EODHD earnings PTSC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings PULS1.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1633917: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1633917
 earnings dates failed for 804328: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK804328.
 earnings dates failed for 1324948: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1324948
-EODHD earnings REMY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1740332: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1740332
-EODHD earnings RHHBF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings RLD.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 917273: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK917273.
 earnings dates failed for 943819: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK943819.
-EODHD earnings RNECF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1635282: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1635282
 earnings dates failed for 1024478: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1024478
 earnings dates failed for 1428439: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1428439
-EODHD earnings ROVI.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-earnings dates failed for 313216: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK313216.
+earnings dates failed for 946563: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK946563.
+earnings dates failed for 1038683: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1038683
 earnings dates failed for 1000184: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1000184
-EODHD earnings SC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SCSS.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SEAC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SEKEF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SFLY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SHBBF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SHLD_old.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 829224: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK829224.
+earnings dates failed for 1069336: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1069336
+earnings dates failed for 1738519: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1738519
 earnings dates failed for 1831651: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1831651
-EODHD earnings SHPG.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SIELY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SIGM.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SIRF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1594805: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1594805
+earnings dates failed for 89800: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK89800.j
+earnings dates failed for 1015650: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1015650
 earnings dates failed for 1038074: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1038074
-EODHD earnings SNCR.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SNMSF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 849869: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK849869.
+earnings dates failed for 95227: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK95227.j
 earnings dates failed for 1121404: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1121404
 earnings dates failed for 1314727: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1314727
-EODHD earnings SONVY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 313838: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK313838.
-EODHD earnings SPPI.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SRX.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings SSNI.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings STJ.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 109177: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK109177.
+earnings dates failed for 314590: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK314590.
 earnings dates failed for 1605484: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1605484
 earnings dates failed for 932787: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK932787.
-EODHD earnings STWRY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1137789: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1137789
+earnings dates failed for 16918: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK16918.j
 earnings dates failed for 930826: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK930826.
 earnings dates failed for 93556: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK93556.j
 earnings dates failed for 4127: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK4127.js
-EODHD earnings SWM.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 310764: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK310764.
 earnings dates failed for 732717: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK732717.
 earnings dates failed for 2073804: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK2073804
-EODHD earnings TCLRY.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings TCSG.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 947263: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK947263.
-EODHD earnings THLEF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings TIVO.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings TLAB.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1094285: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1094285
+earnings dates failed for 818686: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK818686.
 earnings dates failed for 1094517: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1094517
 earnings dates failed for 97745: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK97745.j
-EODHD earnings TRYIF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 916365: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK916365.
 earnings dates failed for 928876: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK928876.
-EODHD earnings TTCNF.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings TWC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings TWTR.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings TWX.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 100517: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK100517.
+earnings dates failed for 1610520: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1610520
 earnings dates failed for 101984: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK101984.
+earnings dates failed for 217410: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK217410.
+earnings dates failed for 1090727: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1090727
 earnings dates failed for 36104: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK36104.j
-EODHD earnings UTRS.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings VAR.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 103379: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK103379.
 earnings dates failed for 1913510: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1913510
 earnings dates failed for 751978: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK751978.
-EODHD earnings VISN.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1607678: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1607678
-EODHD earnings VLDR.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings VMW.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings VOW.XETRA: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings VVNT.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
+earnings dates failed for 1347178: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1347178
+earnings dates failed for 839923: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK839923.
+earnings dates failed for 797721: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK797721.
 earnings dates failed for 732712: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK732712.
-EODHD earnings WEBC.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 72971: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK72971.j
 earnings dates failed for 104169: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK104169.
-EODHD earnings WOW.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 105770: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK105770.
-EODHD earnings X.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings YGE.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
-EODHD earnings YHOO.US: 403 Client Error: Forbidden for url: https://eodhd.com/api/calendar/earnings?api
 earnings dates failed for 1041061: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1041061
 earnings dates failed for 1136869: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK1136869
 earnings dates failed for 877212: 404 Client Error: Not Found for url: https://data.sec.gov/submissions/CIK877212.
-power: D 30647.1508 on 14946 control days; n* {'0.25': 92950507454, '0.3': 64548963510}; events placed 1199 -> /home/runner/work/act-trigger/act-trigger/data/moon_t/power.json
+power: D 1.4722 on 23683 control days; n* {'0.25': 215, '0.3': 149}; events placed 1982 -> /home/runner/work/act-trigger/act-trigger/data/moon_t/power.json

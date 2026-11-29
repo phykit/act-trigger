@@ -1,28 +1,29 @@
 {
-  "spec_sha256": "19ed059cd1e5d853919991c1a269d716955f651f5976c47bc04949571de148f1",
-  "computed_utc": "2026-11-29T08:42:02+00:00",
+  "spec_sha256": "b810e6b5022857bf92c15b6895266fdd9ddd1a6dbee56d74c528ac13bcfd8ea8",
+  "computed_utc": "2026-11-29T10:27:20+00:00",
   "delta": 0.25,
-  "control_days": 14946,
-  "D": 30647.150845833006,
-  "events_placed": 1199,
+  "control_days": 23683,
+  "D": 1.472209660643535,
+  "events_placed": 1982,
   "events_by_exchange": {
-    "US": 969,
-    "KO": 67,
-    "TW": 55,
-    "SHE": 32,
-    "LSE": 31,
-    "HK": 17,
-    "SHG": 16,
-    "KQ": 5,
-    "SW": 2,
-    "XETRA": 2,
-    "PA": 2,
-    "AS": 1
+    "US": 1479,
+    "LSE": 136,
+    "XETRA": 84,
+    "KO": 79,
+    "TW": 61,
+    "SHE": 38,
+    "HK": 29,
+    "PA": 27,
+    "SHG": 21,
+    "SW": 11,
+    "AS": 10,
+    "KQ": 7
   },
   "events_by_forum": {
-    "itc_id": 441,
-    "itc_fd": 372,
-    "cafc": 347,
+    "eu": 786,
+    "itc_id": 442,
+    "itc_fd": 370,
+    "cafc": 345,
     "scotus": 39
   },
   "benchmark_coverage": {
@@ -125,257 +126,255 @@
   },
   "markets_without_benchmark": [],
   "notes": {
-    "no line with a session on day 0 and 260 prior sessions (rules 7 and 16a)": 155,
-    "home-market line used: KO": 72,
-    "home-market line used: SHE": 42,
-    "home-market line used: LSE": 34,
-    "home-market line used: TW": 75,
-    "home-market line used: SHG": 17,
-    "home-market line used: HK": 25,
-    "home-market line used: KQ": 5,
-    "home-market line used: XETRA": 2,
-    "home-market line used: SW": 2,
-    "home-market line used: PA": 2,
-    "home-market line used: AS": 1,
-    "rows merged into one event per (issuer, day 0)": 152,
-    "overlapping event (rule 8)": 27
+    "no line with a session on day 0 and 260 prior sessions (rules 7 and 16a)": 325,
+    "home-market line used: KO": 91,
+    "home-market line used: SHE": 50,
+    "home-market line used: LSE": 190,
+    "home-market line used: TW": 81,
+    "home-market line used: SHG": 23,
+    "home-market line used: HK": 43,
+    "home-market line used: KQ": 8,
+    "home-market line used: XETRA": 129,
+    "home-market line used: AS": 10,
+    "home-market line used: SW": 18,
+    "home-market line used: PA": 35,
+    "rows merged into one event per (issuer, day 0)": 497,
+    "overlapping event (rule 8)": 40
   },
   "nstar_by_delta": {
-    "0.25": 92950507454,
-    "0.3": 64548963510
+    "0.25": 215,
+    "0.3": 149
   },
-  "control_day_reaction_rate": 0.04687132494754965,
+  "control_day_reaction_rate": 0.04029509697331639,
   "control_value_quantiles": {
-    "0.001": -151.8305413637797,
-    "0.01": -4.161027558136021,
-    "0.05": -2.1018002850824233,
-    "0.25": -0.7396505774773995,
-    "0.5": 0.016914842190750276,
-    "0.75": 0.8581590293983316,
-    "0.95": 4.3292903938422995,
-    "0.99": 18.146778943776784,
-    "0.999": 32.0651201373852
+    "0.001": -7.691592343935265,
+    "0.01": -3.578205298383909,
+    "0.05": -2.0741692514221612,
+    "0.25": -0.772350582909892,
+    "0.5": -0.05245390356809232,
+    "0.75": 0.7015229300473688,
+    "0.95": 2.060975261708347,
+    "0.99": 3.6961751458307015,
+    "0.999": 8.177094276169171
   },
   "control_sigma_quantiles": {
-    "0.001": 9.343340868030129e-06,
-    "0.01": 1.2782258794376822e-05,
-    "0.05": 0.001062480211058898,
-    "0.25": 0.010139214208685632,
-    "0.5": 0.01482576896522062,
-    "0.75": 0.022098179647428773,
-    "0.95": 0.04257936690045286,
-    "0.99": 0.07732043588273088,
-    "0.999": 0.52748384326691
+    "0.001": 0.004106270249317523,
+    "0.01": 0.005475845297341805,
+    "0.05": 0.007041445610575534,
+    "0.25": 0.010542067820549509,
+    "0.5": 0.014625357136347682,
+    "0.75": 0.02120550447485936,
+    "0.95": 0.03812286728046671,
+    "0.99": 0.06185135315879244,
+    "0.999": 0.11445868937162318
   },
-  "D_robust_MAD": 1.1785175066760698,
+  "D_robust_MAD": 1.0931780100594377,
   "candidate_stale_price_screens": {
-    "sigma >= 0.002": {
-      "control_days": 14129,
-      "lines": 434,
-      "D": 1.5842913734859847,
+    "sigma >= 0.002 (now applied in rule 9; kept for comparison)": {
+      "control_days": 23683,
+      "lines": 672,
+      "D": 1.472209660643535,
       "nstar_by_delta": {
-        "0.25": 249,
-        "0.3": 173
+        "0.25": 215,
+        "0.3": 149
       }
     },
     "zero-return share < 0.2": {
-      "control_days": 13594,
-      "lines": 411,
-      "D": 1.5289693056132199,
+      "control_days": 23683,
+      "lines": 672,
+      "D": 1.472209660643535,
       "nstar_by_delta": {
-        "0.25": 232,
-        "0.3": 161
+        "0.25": 215,
+        "0.3": 149
       }
     },
     "both": {
-      "control_days": 13594,
-      "lines": 411,
-      "D": 1.5289693056132199,
+      "control_days": 23683,
+      "lines": 672,
+      "D": 1.472209660643535,
       "nstar_by_delta": {
-        "0.25": 232,
-        "0.3": 161
+        "0.25": 215,
+        "0.3": 149
       }
     }
   },
   "largest_control_values": [
     {
-      "line": "BLGPY.US",
-      "date": "2012-01-12",
-      "sigma": 4.005173126970818e-10,
-      "zero_share": 1.0,
-      "value": -2656404.5406913934
+      "line": "ASRT.US",
+      "date": "2018-08-07",
+      "sigma": 0.03386403673462347,
+      "zero_share": 0.0,
+      "value": -35.781706751431244
     },
     {
-      "line": "BLGPY.US",
-      "date": "2012-01-11",
-      "sigma": 4.005173126970818e-10,
-      "zero_share": 1.0,
-      "value": -2642416.259215056
+      "line": "ASRT.US",
+      "date": "2018-08-08",
+      "sigma": 0.034271248890894584,
+      "zero_share": 0.0,
+      "value": -34.02451972902903
     },
     {
-      "line": "BLGPY.US",
-      "date": "2012-09-27",
-      "sigma": 8.19712466981614e-05,
-      "zero_share": 1.0,
-      "value": 3747.2586051570474
+      "line": "LSCG.US",
+      "date": "2018-02-13",
+      "sigma": 0.1399313639000721,
+      "zero_share": 0.11666666666666667,
+      "value": -28.853481855520005
     },
     {
-      "line": "BLGPY.US",
-      "date": "2012-09-28",
-      "sigma": 8.324139838228534e-05,
-      "zero_share": 1.0,
-      "value": 3674.4457160340917
+      "line": "AKRX.US",
+      "date": "2018-02-21",
+      "sigma": 0.008215295221774992,
+      "zero_share": 0.0,
+      "value": 28.70930043508781
     },
     {
-      "line": "BLGPY.US",
-      "date": "2012-10-02",
-      "sigma": 8.292314690944901e-05,
-      "zero_share": 1.0,
-      "value": 3655.0804494774975
+      "line": "AKRX.US",
+      "date": "2018-02-23",
+      "sigma": 0.008553381110700692,
+      "zero_share": 0.0,
+      "value": 26.586060902829942
     },
     {
-      "line": "BLGPY.US",
-      "date": "2012-10-03",
-      "sigma": 8.28907627504058e-05,
-      "zero_share": 1.0,
-      "value": 3641.1267452111747
+      "line": "AKRX.US",
+      "date": "2018-02-22",
+      "sigma": 0.008214825175217134,
+      "zero_share": 0.0,
+      "value": 24.077295724929826
     },
     {
-      "line": "BLGPY.US",
-      "date": "2012-10-01",
-      "sigma": 8.382573126454164e-05,
-      "zero_share": 1.0,
-      "value": 3632.013046630061
+      "line": "KENDR.AS",
+      "date": "2010-12-30",
+      "sigma": 0.01788041303617674,
+      "zero_share": 0.016666666666666666,
+      "value": -16.821961784075402
     },
     {
-      "line": "HXSCL.US",
-      "date": "2020-12-23",
-      "sigma": 1.1542342265073687e-05,
-      "zero_share": 1.0,
-      "value": -975.0329154684074
+      "line": "SK1A.XETRA",
+      "date": "2014-08-13",
+      "sigma": 0.015675916942359994,
+      "zero_share": 0.016666666666666666,
+      "value": 14.85972298011946
     },
     {
-      "line": "HXSCL.US",
-      "date": "2020-12-24",
-      "sigma": 1.1496858299240235e-05,
-      "zero_share": 1.0,
-      "value": -974.9248683017864
+      "line": "0FH7.LSE",
+      "date": "2025-09-25",
+      "sigma": 0.022210107670395114,
+      "zero_share": 0.03333333333333333,
+      "value": 14.032022256856807
     },
     {
-      "line": "HXSCL.US",
-      "date": "2020-12-22",
-      "sigma": 1.172718991287694e-05,
-      "zero_share": 1.0,
-      "value": -960.5459138996835
+      "line": "LXK.US",
+      "date": "2015-07-17",
+      "sigma": 0.00968748103103266,
+      "zero_share": 0.0,
+      "value": -13.988198635943405
     },
     {
-      "line": "HXSCL.US",
-      "date": "2020-12-21",
-      "sigma": 1.1872428489265985e-05,
-      "zero_share": 1.0,
-      "value": -949.6730585846344
+      "line": "MAHMF.US",
+      "date": "2021-04-20",
+      "sigma": 0.02944567007236205,
+      "zero_share": 0.0,
+      "value": -13.809384258311987
     },
     {
-      "line": "HXSCL.US",
-      "date": "2019-12-24",
-      "sigma": 1.2695346033510312e-05,
-      "zero_share": 1.0,
-      "value": -690.9441723384521
+      "line": "0N5H.LSE",
+      "date": "2021-09-29",
+      "sigma": 0.009717309081996013,
+      "zero_share": 0.11666666666666667,
+      "value": 13.659116157344316
     },
     {
-      "line": "HXSCL.US",
-      "date": "2019-12-26",
-      "sigma": 1.2718510447287296e-05,
-      "zero_share": 1.0,
-      "value": -687.9917349433553
+      "line": "2401.TW",
+      "date": "2007-03-13",
+      "sigma": 0.021578152728500503,
+      "zero_share": 0.05,
+      "value": 13.220729274044661
     },
     {
-      "line": "HXSCL.US",
-      "date": "2019-12-23",
-      "sigma": 1.2788855943123877e-05,
-      "zero_share": 1.0,
-      "value": -687.7172639481537
+      "line": "0FQ8.LSE",
+      "date": "2025-03-11",
+      "sigma": 0.02184780038028881,
+      "zero_share": 0.11666666666666667,
+      "value": 12.941505075251595
     },
     {
-      "line": "HXSCL.US",
-      "date": "2019-12-20",
-      "sigma": 1.2724737157862923e-05,
-      "zero_share": 1.0,
-      "value": -686.7183680310975
+      "line": "GOOGL.US",
+      "date": "2015-07-10",
+      "sigma": 0.006761999181735037,
+      "zero_share": 0.0,
+      "value": 11.888587678062427
     },
     {
-      "line": "HXSCL.US",
-      "date": "2019-12-19",
-      "sigma": 1.2694941229613766e-05,
-      "zero_share": 1.0,
-      "value": -685.9358403264413
+      "line": "GOOG.US",
+      "date": "2015-07-10",
+      "sigma": 0.006992786760679167,
+      "zero_share": 0.0,
+      "value": 11.61707086779136
     },
     {
-      "line": "BLGPY.US",
-      "date": "2012-10-05",
-      "sigma": 8.313334829247203e-05,
-      "zero_share": 1.0,
-      "value": -635.4627578883274
+      "line": "SIA.AS",
+      "date": "2010-12-30",
+      "sigma": 0.01435976587641392,
+      "zero_share": 0.06666666666666667,
+      "value": -11.589985430757366
     },
     {
-      "line": "HXSCL.US",
-      "date": "2018-12-19",
-      "sigma": 2.5868667268733368e-05,
-      "zero_share": 1.0,
-      "value": -548.6019072960094
+      "line": "QCOM.US",
+      "date": "2017-10-30",
+      "sigma": 0.009027678201094432,
+      "zero_share": 0.016666666666666666,
+      "value": -11.350934452075505
     },
     {
-      "line": "BLGPY.US",
-      "date": "2012-06-08",
-      "sigma": 4.331526644943683e-05,
-      "zero_share": 1.0,
-      "value": 425.9031246605407
+      "line": "STJ.US",
+      "date": "2016-04-20",
+      "sigma": 0.01048265446454638,
+      "zero_share": 0.0,
+      "value": 11.180058567722464
     },
     {
-      "line": "BLGPY.US",
-      "date": "2012-06-11",
-      "sigma": 4.363926667851522e-05,
-      "zero_share": 1.0,
-      "value": 421.49702306542446
+      "line": "GOOGL.US",
+      "date": "2015-07-13",
+      "sigma": 0.006826704904144628,
+      "zero_share": 0.0,
+      "value": 11.115511705052686
     },
     {
-      "line": "BLGPY.US",
-      "date": "2012-06-07",
-      "sigma": 4.4650234323178693e-05,
-      "zero_share": 1.0,
-      "value": 413.98323570134903
+      "line": "0Q2F.LSE",
+      "date": "2019-10-21",
+      "sigma": 0.01969184774632611,
+      "zero_share": 0.0,
+      "value": -11.057303308675795
     },
     {
-      "line": "DAIUF.US",
-      "date": "2017-01-10",
-      "sigma": 0.0004486449201326537,
-      "zero_share": 1.0,
-      "value": -227.74664195420942
+      "line": "VOW.XETRA",
+      "date": "2008-10-20",
+      "sigma": 0.05438193257747064,
+      "zero_share": 0.0,
+      "value": -10.995883443328278
     },
     {
-      "line": "HXSCL.US",
-      "date": "2016-12-19",
-      "sigma": 3.1893278604242386e-05,
-      "zero_share": 1.0,
-      "value": -175.39244556174438
+      "line": "0FQ8.LSE",
+      "date": "2025-03-13",
+      "sigma": 0.022219179375461605,
+      "zero_share": 0.11666666666666667,
+      "value": -10.728622302905624
     },
     {
-      "line": "IDKOF.US",
-      "date": "2017-05-16",
-      "sigma": 0.001152228195591021,
-      "zero_share": 0.9833333333333333,
-      "value": -150.4592136062262
+      "line": "NLST.US",
+      "date": "2018-09-04",
+      "sigma": 0.04070144441401653,
+      "zero_share": 0.0,
+      "value": 10.696061634093875
     },
     {
-      "line": "IDKOF.US",
-      "date": "2017-05-17",
-      "sigma": 0.001153011736396268,
-      "zero_share": 0.9833333333333333,
-      "value": -149.65696821726922
+      "line": "0FQ8.LSE",
+      "date": "2025-03-14",
+      "sigma": 0.029060124317855318,
+      "zero_share": 0.11666666666666667,
+      "value": -10.691014592770554
     }
   ],
-  "earnings_lookup_failures": {
-    "403": 244
-  },
+  "earnings_lookup_failures": {},
   "note": "power analysis on the draft: no event return read. Reacting events needed = n*; placed events times the reaction rate gives the expected reacting count (Earth's rate was about 6 per cent)."
 }

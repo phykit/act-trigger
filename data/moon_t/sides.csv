@@ -1596,3 +1596,1326 @@ itc_id,337-1276:ID,337-1276,2023-01-10,Respondent,Apple Inc.,direct,US0378331005
 itc_fd,337-1276:FD,337-1276,2023-10-26,Complainant,Masimo Corporation,direct,US5747951003,US:MASI,,,,,True
 itc_fd,337-1276:FD,337-1276,2023-10-26,Respondent,Apple Inc.,direct,US0378331005,US:AAPL,320193,,,,True
 itc_id,337-1432:ID,337-1432,2026-07-01,Respondent,"Samsung Electronics Co., Ltd.",direct,KR7005930003,KO:005930;US:SSNLF,,,,,True
+eu,62003CJ0446,,2005-12-13,party,Marks & Spencer plc,direct,GB0031274896,LSE:MKS;US:MAKSF,,,,,True
+eu,62003CJ0405,,2005-10-18,party,Colgate-Palmolive Company,direct,US1941621039,US:CL,21665,,,,True
+eu,62003CJ0123,,2004-12-09,party,Greencore Group plc,direct,US:GNCGF,US:GNCGF,,,,,True
+eu,62003CJ0397,,2006-05-18,party,Archer Daniels Midland Co,direct,US0394831020,US:ADM,7084,,,,True
+eu,62003CJ0551,,2006-04-06,party,General Motors BV,direct,US:GM_old,US:GM_old,,,,,True
+eu,62003CJ0207,,2005-04-21,party,Millennium Pharmaceuticals Inc,direct,US:MLNM,US:MLNM,,,,,True
+eu,62003CJ0228,,2005-03-17,party,The Gillette Company,direct,US:G_old,US:G_old,,,,,True
+eu,62004CJ0308,,2006-06-29,party,SGL Carbon AG,direct,US:SGLFF,US:SGLFF,,,,,True
+eu,62004CJ0339,,2006-07-18,party,ENI SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62004CJ0301,,2006-06-29,party,SGL Carbon AG,direct,US:SGLFF,US:SGLFF,,,,,True
+eu,62004CJ0123,,2006-09-12,party,Siemens AG,direct,AS:SIA,AS:SIA,,,,,True
+eu,62004CJ0123,,2006-09-12,party,UBS AG,direct,CH0244767585,SW:UBSG;US:UBS,1610520,,,,True
+eu,62004CJ0120,,2005-10-06,party,Medion AG,direct,DE0006605009,XETRA:MDN,,,,,True
+eu,62004CJ0403,,2007-01-25,party,Nippon Steel Corp,direct,US:NISTF,US:NISTF,,,,,True
+eu,62004CJ0514,,2006-07-13,party,Uroplasty BV,direct,US:UPI,US:UPI,,,,,True
+eu,62004CJ0074,,2006-07-13,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62004CJ0408,,2008-04-22,party,Salzgitter AG,direct,US:SZGPF,US:SZGPF,,,,,True
+eu,62005CJ0328,,2007-05-10,party,SGL Carbon AG,direct,US:SGLFF,US:SGLFF,,,,,True
+eu,62005CJ0412,,2007-04-26,party,Alcon Inc,direct,US:ACL,US:ACL,,,,,True
+eu,62005CJ0316,,2006-12-14,party,Nokia Corp,direct,US6549022043,US:NOK,924613,,,,True
+eu,62005CJ0282,,2007-04-19,party,Holcim  AG,direct,US:HCMLF,US:HCMLF,,,,,True
+eu,62005CJ0059,,2006-02-23,party,Siemens AG,direct,AS:SIA,AS:SIA,,,,,True
+eu,62005CJ0431,,2007-09-11,party,Merck & Co. Inc,direct,US58933Y1055,US:MRK,310158,,,,True
+eu,62005CJ0089,,2006-07-13,party,United Utilities plc,direct,US:UUGWF,US:UUGWF,,,,,True
+eu,62006CJ0306,,2008-04-03,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62006CJ0144,,2007-10-04,party,Henkel KGaA,direct,US:HELKF,US:HELKF,,,,,True
+eu,62006CJ0309,,2008-04-10,party,Marks & Spencer plc,direct,GB0031274896,LSE:MKS;US:MAKSF,,,,,True
+eu,62006CJ0262,,2007-11-22,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62006CJ0510,,2009-03-19,party,Archer Daniels Midland Co,direct,US0394831020,US:ADM,7084,,,,True
+eu,62006CJ0511,,2009-07-09,party,Archer Daniels Midland Co,direct,US0394831020,US:ADM,7084,,,,True
+eu,62006CJ0208,,2007-09-27,party,Medion AG,direct,DE0006605009,XETRA:MDN,,,,,True
+eu,62006CJ0181,,2007-07-05,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62007CJ0529,,2009-06-11,party,Chocoladefabriken Lindt & Sprüngli AG,direct,US:LDSVF,US:LDSVF,,,,,True
+eu,62007CJ0431,,2009-04-02,party,Bouygues SA,direct,US:BOUYF,US:BOUYF,,,,,True
+eu,62007CJ0302,,2009-03-05,party,J D Wetherspoon plc,direct,US:JDWPF,US:JDWPF,,,,,True
+eu,62007CJ0252,,2008-11-27,party,Intel Corporation Inc,direct,US4581401001,US:INTC,50863,,,,True
+eu,62007CJ0542,,2009-06-11,party,Imagination Technologies Ltd,direct,US:IGNMF,US:IGNMF,,,,,True
+eu,62007CJ0144,,2008-10-02,party,K-Swiss Inc,direct,US:KSWS,US:KSWS,,,,,True
+eu,62007CJ0488,,2008-12-18,party,Royal Bank of Scotland plc,direct,US:RBS,US:RBS,,,,,True
+eu,62007CJ0440,,2009-07-16,party,Schneider Electric SA,direct,FR0000121972,PA:SU;US:SBGSF,,,,,True
+eu,62007CJ0569,,2009-10-01,party,HSBC Holdings plc,direct,US4042804066,US:HSBC,1089113,,,,True
+eu,62008CJ0280,,2010-10-14,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62008CJ0399,,2010-09-02,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62008CJ0413,,2010-06-17,party,Lafarge SA,direct,PA:LG,PA:LG,,,,,True
+eu,62008CJ0097,,2009-09-10,party,Akzo Nobel NV,direct,US0101995035,US:AKZOY,3124,,,,True
+eu,62008CJ0398,,2010-01-21,party,Audi AG,direct,US:AUDVF,US:AUDVF,,,,,True
+eu,62008CJ0317,,2010-03-18,party,Telecom Italia SpA,direct,US:TIAOD,US:TIAOD,,,,,True
+eu,62008CJ0317,,2010-03-18,party,Telecom Italia SpA,direct,US:TIAOD,US:TIAOD,,,,,True
+eu,62008CJ0471,,2010-07-01,party,Finnair Oyj,direct,FI4000567029,US:FNNNF,,,,,True
+eu,62008CJ0138,,2009-10-15,party,Hochtief AG,direct,DE0006070006,LSE:0EPW;XETRA:HOT,,,,,True
+eu,62008CJ0379,,2010-03-09,party,ENI SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62008CJ0029,,2009-10-29,party,AB SKF,direct,US7843754042,US:SKFRY,,,,,True
+eu,62008CJ0564,,2009-11-12,party,SGL Carbon AG,direct,US:SGLFF,US:SGLFF,,,,,True
+eu,62008CJ0021,,2009-03-26,party,Sunplus Technology Co. Ltd,direct,TW0002401007,TW:2401,,,,,True
+eu,62009CJ0446,,2011-12-01,party,Nokia Corporation,direct,US6549022043,US:NOK,924613,,,,True
+eu,62009CJ0447,,2011-09-13,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62009CJ0543,,2011-05-05,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62009CJ0051,,2010-06-24,party,Harman International Industries Inc,direct,US:HAR,US:HAR,,,,,True
+eu,62009CJ0520,,2011-09-29,party,Arkema SA,direct,FR0010313833,LSE:0IB0;PA:AKE,,,,,True
+eu,62009CJ0148,,2011-09-22,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62009CJ0310,,2011-09-15,party,Accor SA,direct,US00435F3091,US:ACCYY,,,,,True
+eu,62009CJ0323,,2011-09-22,party,Marks & Spencer plc,direct,GB0031274896,LSE:MKS;US:MAKSF,,,,,True
+eu,62009CJ0062,,2010-04-22,party,Medicines,direct,US5846881051,US:MDCO,,,,,True
+eu,62009CJ0314,,2010-09-30,party,Strabag AG,direct,US:STAGF,US:STAGF,,,,,True
+eu,62009CJ0109,,2011-03-10,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62009CJ0337,,2012-07-19,party,Zhejiang Xinan Chemical Industrial Group Co. Ltd,direct,CNE000001907,SHG:600596,,,,,True
+eu,62010CJ0399,,2013-03-19,party,Bouygues SA,direct,US:BOUYF,US:BOUYF,,,,,True
+eu,62010CJ0457,,2012-12-06,party,AstraZeneca plc,direct,GB0009895292,LSE:AZN;US:AZN;US:AZNCF,901832,,,,True
+eu,62010CJ0281,,2011-10-20,party,"PepsiCo, Inc",direct,US7134481081,US:PEP,77476,,,,True
+eu,62010CJ0259,,2011-11-10,party,The Rank Group plc,direct,US:RANKF,US:RANKF,,,,,True
+eu,62010CJ0463,,2011-10-13,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62010CJ0549,,2012-04-19,party,Tomra Systems ASA,direct,US:TMRAF,US:TMRAF,,,,,True
+eu,62010CJ0616,,2012-07-12,party,Solvay SA,direct,US:SVYSF,US:SVYSF,930826,,,,True
+eu,62010CJ0110,,2011-10-25,party,Solvay SA,direct,US:SVYSF,US:SVYSF,930826,,,,True
+eu,62010CJ0452,,2012-06-21,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62010CJ0581,,2012-10-23,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62010CJ0628,,2012-07-19,party,Alliance One International Inc,direct,US74737V2051,US:PYYX;US:AOI,,,,,True
+eu,62010CJ0608,,2012-07-12,party,Südzucker AG,direct,US:SUEZF,US:SUEZF,,,,,True
+eu,62010CJ0109,,2011-10-25,party,Solvay SA,direct,US:SVYSF,US:SVYSF,930826,,,,True
+eu,62010CJ0157,,2011-12-08,party,Banco Bilbao Vizcaya Argentaria SA,direct,AS:BBV,AS:BBV,,,,,True
+eu,62010CJ0247,,2012-11-15,party,"Zhejiang Aokang Shoes Co., Ltd",direct,CNE100001M12,SHG:603001,,,,,True
+eu,62010CJ0017,,2012-02-14,party,Toshiba Corporation,direct,US:TOSBF,US:TOSBF,,,,,True
+eu,62011CJ0247,,2014-04-10,party,Areva,direct,US:ARVCF,US:ARVCF,,,,,True
+eu,62011CJ0044,,2012-07-19,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62011CJ0022,,2012-10-04,party,Finnair Oyj,direct,FI4000567029,US:FNNNF,,,,,True
+eu,62011CJ0566,,2013-10-17,party,"Iberdrola, SA",direct,US4507371015,US:IBDRY;US:IBDSF,,,,,True
+eu,62011CJ0012,,2013-01-31,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62011CJ0019,,2012-06-28,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62011CJ0457,,2013-06-27,party,Kyocera,direct,US:KYOCF,US:KYOCF,57083,,,,True
+eu,62011CJ0239,,2013-12-19,party,Siemens AG,direct,AS:SIA,AS:SIA,,,,,True
+eu,62011CJ0088,,2011-11-10,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62011CJ0501,,2013-07-18,party,Schindler Holding Ltd,direct,US:SHLAF,US:SHLAF,1655190,,,,True
+eu,62011CJ0510,,2013-10-24,party,Kone Oyj,direct,FI0009013403,US:KNYJF,,,,,True
+eu,62011CJ0508,,2013-05-08,party,Eni SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62011CJ0287,,2013-07-04,party,Aalberts Industries NV,direct,NL0000852564,LSE:0NX1;AS:AALB,,,,,True
+eu,62011CJ0668,,2013-09-26,party,Alliance One International Inc,direct,US74737V2051,US:PYYX;US:AOI,,,,,True
+eu,62011CJ0604,,2013-05-30,party,Bankinter SA,direct,ES0113679I37,LSE:0H7O,,,,,True
+eu,62011CJ0604,,2013-05-30,party,Banco Bilbao Vizcaya Argentaria SA,direct,AS:BBV,AS:BBV,,,,,True
+eu,62011CJ0452,,2012-12-19,party,Heineken NV,direct,US4230123014,US:HEINY,,,,,True
+eu,62011CJ0615,,2013-05-16,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62011CJ0414,,2013-07-18,party,Daiichi Sankyo Co. Ltd,direct,US:DSKYF,US:DSKYF,,,,,True
+eu,62011CJ0098,,2012-05-24,party,Chocoladefabriken Lindt & Sprüngli AG,direct,US:COCXF,US:COCXF,,,,,True
+eu,62011CJ0226,,2012-12-13,party,Expedia Inc,direct,US30212P3038,US:EXPE,1324424,,,,True
+eu,62011CJ0499,,2013-07-18,party,The Dow Chemical Company,direct,US:DOW_old,US:DOW_old,,,,,True
+eu,62011CJ0679,,2013-09-26,party,"Alliance One International, Inc",direct,US74737V2051,US:PYYX;US:AOI,,,,,True
+eu,62011CJ0318,,2012-10-25,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62011CJ0455,,2013-12-05,party,Solvay SA,direct,US:SVYSF,US:SVYSF,930826,,,,True
+eu,62012CJ0167,,2014-03-18,party,S. T,direct,KYG773821023,HK:3928,,,,,True
+eu,62012CJ0077,,2013-10-24,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62012CJ0172,,2013-09-26,party,Company,direct,US:LLC,US:LLC,,,,,True
+eu,62012CJ0050,,2013-11-26,party,Kendrion NV,direct,NL0000852531,LSE:0G68;AS:KENDR,,,,,True
+eu,62012CJ0493,,2013-12-12,party,Eli Lilly,direct,US5324571083,US:LLY,59478,,,,True
+eu,62012CJ0493,,2013-12-12,party,Company Ltd,direct,US:LLC,US:LLC,,,,,True
+eu,62012CJ0602,,2014-09-11,party,Gem-Year Industrial Co. Ltd,direct,CNE000001QW4,SHG:601002,,,,,True
+eu,62012CJ0557,,2014-06-05,party,Kone AG,direct,FI0009013403,XETRA:KC4;US:KNYJF,,,,,True
+eu,62012CJ0210,,2013-10-17,party,Sumitomo Chemical Co. Ltd,direct,US:SOMMF,US:SOMMF,,,,,True
+eu,62012CJ0355,,2014-01-23,party,Nintendo Co. Ltd,direct,JP3756600007,US:NTDOF,,,,,True
+eu,62012CJ0238,,2014-04-30,party,FLSmidth & Co. A/S,direct,US3437931054,US:FLIDY,1433087,,,,True
+eu,62012CJ0539,,2014-05-22,party,British Gas Trading Limited,B2,US:CPYYF,US:CPYYF,,,,,True
+eu,62012CJ0179,,2013-09-26,party,The Dow Chemical Company,direct,US:DOW_old,US:DOW_old,,,,,True
+eu,62012CJ0284,,2013-11-21,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62012CJ0174,,2013-12-19,party,Immofinanz AG,direct,US:IMMZF,US:IMMZF,,,,,True
+eu,62012CJ0606,,2014-03-06,party,Dresser-Rand SA,direct,US2616081038,US:DRC,,,,,True
+eu,62012CJ0382,,2014-09-11,party,MasterCard Inc,direct,US57636Q1040,US:MA,1141391,,,,True
+eu,62012CJ0414,,2014-05-08,party,Bolloré,direct,US:BOIVF,US:BOIVF,,,,,True
+eu,62012CJ0287,,2013-06-13,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62012CJ0224,,2014-04-03,party,ING Groep NV,direct,US4568371037,US:ING,1039765,,,,True
+eu,62012CJ0458,,2014-03-06,party,Telecom Italia SpA,direct,US:TIAOD,US:TIAOD,,,,,True
+eu,62012CJ0443,,2013-12-12,party,Sanofi,direct,US80105N1054,US:SNY,1121404,,,,True
+eu,62012CJ0556,,2014-06-19,party,TDC A/S,direct,US:TDCAF,US:TDCAF,,,,,True
+eu,62012CJ0365,,2014-02-27,party,EnBW Energie Baden-Württemberg AG,direct,DE0005220008,LSE:0IHQ;XETRA:EBK,,,,,True
+eu,62012CJ0068,,2013-02-07,party,Slovenská sporiteľňa a.s,B2,AT0000652011,US:EBKOF,,,,,True
+eu,62013CJ0222,,2014-10-09,party,TDC A/S,direct,US:TDCAF,US:TDCAF,,,,,True
+eu,62013CJ0454,,2015-12-17,party,Proximus SA,direct,US:BGAOF,US:BGAOF,,,,,True
+eu,62013CJ0517,,2015-12-17,party,Proximus SA,direct,US:BGAOF,US:BGAOF,,,,,True
+eu,62013CJ0037,,2014-06-25,party,Nexans SA,direct,FR0000044448,LSE:0IGF;PA:NEX,,,,,True
+eu,62013CJ0340,,2015-02-11,party,bpost SA,direct,US:BPOSF,US:BPOSF,,,,,True
+eu,62013CJ0434,,2014-12-18,party,Parker-Hannifin Corp,direct,US7010941042,US:PH,76334,,,,True
+eu,62013CJ0421,,2014-07-10,party,Apple Inc,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62013CJ0293,,2015-06-24,party,Fresh Del Monte Produce Inc,direct,KYG367381053,US:DMC;US:FDP,,,,,True
+eu,62013CJ0293,,2015-06-24,party,Fresh Del Monte Produce Inc,direct,KYG367381053,US:DMC;US:FDP,,,,,True
+eu,62013CJ0659,,2016-02-04,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62013CJ0170,,2015-07-16,party,ZTE Corp,direct,CNE000000TK5,SHE:000063,,,,,True
+eu,62013CJ0625,,2017-01-26,party,Villeroy & Boch AG,direct,DE0007657231,XETRA:VIB3,,,,,True
+eu,62013CJ0672,,2015-03-19,party,OTP Bank Nyrt,direct,US:OTPGF,US:OTPGF,,,,,True
+eu,62013CJ0482,,2015-01-21,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62013CJ0280,,2014-04-30,party,Barclays Bank SA,direct,US:ATMP,US:ATMP,312070,,,,True
+eu,62013CJ0093,,2015-03-05,party,Eni SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62013CJ0093,,2015-03-05,party,Eni SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62013CJ0597,,2015-09-17,party,Total SA,direct,PA:FPNV,PA:FPNV,,,,,True
+eu,62013CJ0217,,2014-06-19,party,Oberbank AG,direct,LSE:0C6Y,LSE:0C6Y,,,,,True
+eu,62013CJ0614,,2017-01-26,party,Masco Corp,direct,US5745991068,US:MAS,62996,,,,True
+eu,62013CJ0364,,2014-12-18,party,International Stem Cell Corporation,direct,US4603782016,US:ISCO,1355790,,,,True
+eu,62013CJ0373,,2015-06-24,party,H. T,direct,GB00B12RQD06,LSE:HAT,,,,,True
+eu,62013CJ0375,,2015-01-28,party,Barclays Bank plc,direct,US:ATMP,US:ATMP,312070,,,,True
+eu,62014CJ0413,,2017-09-06,party,Intel Corp,direct,US4581401001,US:INTC,50863,,,,True
+eu,62014CJ0030,,2015-01-15,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62014CJ0094,,2016-03-10,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62014CJ0247,,2016-03-10,party,HeidelbergCement AG,direct,DE0006047004,XETRA:HEI;US:HLBZF,,,,,True
+eu,62014CJ0154,,2016-06-16,party,SKW Stahl-Metallurgie Holding AG,direct,DE000SKWM021,XETRA:SK1A,,,,,True
+eu,62014CJ0089,,2015-09-03,party,A2A SpA,direct,IT0001233417,LSE:0N54,,,,,True
+eu,62014CJ0096,,2015-04-23,party,CNP Assurances SA,direct,US:CNPAF,US:CNPAF,,,,,True
+eu,62014CJ0227,,2015-04-23,party,LG Display Co. Ltd,direct,US50186V1026,US:LPL,1290109,,,,True
+eu,62014CJ0556,,2016-04-07,party,Holcim  SA,direct,US:HCMLF,US:HCMLF,,,,,True
+eu,62014CJ0250,,2015-12-23,party,Air France-KLM,direct,US0091191082,US:AFLYY,,,,,True
+eu,62014CJ0381,,2016-04-14,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62014CJ0231,,2015-07-09,party,InnoLux Corp,direct,TW0003481008,TW:3481,,,,,True
+eu,62014CJ0494,,2015-10-15,party,Axa Belgium SA,B2,FR0000120628,PA:CS;US:AXAHF,,,,,True
+eu,62014CJ0373,,2016-01-20,party,Toshiba Corporation,direct,US:TOSBF,US:TOSBF,,,,,True
+eu,62014CJ0169,,2014-07-17,party,Banco Bilbao Vizcaya Argentaria SA,direct,AS:BBV,AS:BBV,,,,,True
+eu,62014CJ0508,,2015-10-06,party,Vodafone Czech Republic a.s,B2,US92857W3088,US:VOD,839923,,,,True
+eu,62014CJ0567,,2016-07-07,party,Hoechst GmbH,B2,US80105N1054,US:SNY,1121404,,,,True
+eu,62014CJ0125,,2015-09-03,party,Unilever NV,direct,US9047678035,US:UL,217410,,,,True
+eu,62015CJ0623,,2017-01-18,party,Toshiba Corp,direct,US:TOSBF,US:TOSBF,,,,,True
+eu,62015CJ0028,,2016-09-15,party,Koninklijke KPN NV,direct,NL0000009082,LSE:0O8F;AS:KPN;US:KPN,,,,,True
+eu,62015CJ0588,,2017-09-14,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62015CJ0516,,2017-04-27,party,Akzo Nobel NV,direct,US0101995035,US:AKZOY,3124,,,,True
+eu,62015CJ0486,,2016-11-30,party,Orange,direct,US:FNCTF,US:FNCTF,1038143,,,,True
+eu,62015CJ0166,,2016-10-12,party,Microsoft Corp,direct,US5949181045,US:MSFT,789019,,,,True
+eu,62015CJ0262,,2016-05-26,party,GD European Land Systems – Steyr GmbH,B2,US3695501086,US:GD,40533,,,,True
+eu,62015CJ0327,,2016-12-21,party,TDC A/S,direct,US:TDCAF,US:TDCAF,,,,,True
+eu,62015CJ0617,,2017-05-18,party,Nike Inc,direct,US6541061031,US:NKE,320187,,,,True
+eu,62015CJ0226,,2016-07-21,party,Apple,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62015CJ0615,,2017-03-09,party,Samsung SDI Co. Ltd,direct,US7960542030,LSE:0L2T,,,,,True
+eu,62015CJ0179,,2016-03-03,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62015CJ0566,,2017-07-18,party,TUI AG,direct,US:TUIFF,US:TUIFF,,,,,True
+eu,62015CJ0211,,2016-10-26,party,Orange,direct,US:FNCTF,US:FNCTF,1038143,,,,True
+eu,62015CJ0057,,2016-07-28,party,Telenet NV,direct,US:TLGHF,US:TLGHF,,,,,True
+eu,62015CJ0329,,2017-09-13,party,ENEA S.A,direct,US:ENEAY,US:ENEAY,,,,,True
+eu,62015CJ0175,,2016-03-17,party,Taser International Inc,direct,US:TASR,US:TASR,,,,,True
+eu,62015CJ0598,,2017-12-07,party,"Banco Santander, SA",direct,US:SAN-PA,US:SAN-PA,,,,,True
+eu,62016CJ0024,,2017-09-27,party,Nintendo Co. Ltd,direct,JP3756600007,US:NTDOF,,,,,True
+eu,62016CJ0024,,2017-09-27,party,BigBen Interactive SA,direct,LSE:0O0E,LSE:0O0E,,,,,True
+eu,62016CJ0180,,2017-07-06,party,Toshiba Corporation,direct,US:TOSBF,US:TOSBF,,,,,True
+eu,62016CJ0433,,2017-07-13,party,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+eu,62016CJ0029,,2017-05-04,party,HanseYachts AG,direct,DE000A0KF6M8,XETRA:H9Y,,,,,True
+eu,62016CJ0204,,2017-11-09,party,SolarWorld AG,direct,LSE:0QJC,LSE:0QJC,,,,,True
+eu,62016CJ0573,,2017-10-19,party,Air Berlin plc,direct,US:AIBEF,US:AIBEF,,,,,True
+eu,62016CJ0226,,2017-12-20,party,Eni SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62016CJ0084,,2017-07-26,party,Compagnie générale des établissements Michelin,direct,XETRA:MCH,XETRA:MCH,,,,,True
+eu,62016CJ0231,,2017-10-19,party,Merck KGaA,direct,DE0006599905,XETRA:MRK,,,,,True
+eu,62016CJ0231,,2017-10-19,party,Merck & Co. Inc,direct,US58933Y1055,US:MRK,310158,,,,True
+eu,62016CJ0061,,2017-12-14,party,Giant  Co. Ltd,direct,US3745033080,US:GGLT,,,,,True
+eu,62016CJ0533,,2018-03-21,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62016CJ0304,,2018-02-07,party,American Express Co,direct,US0258161092,US:AXP,4962,,,,True
+eu,62016CJ0397,,2017-12-20,party,Audi AG,direct,US:AUDVF,US:AUDVF,,,,,True
+eu,62016CJ0382,,2018-05-31,party,Hornbach-Baumarkt-AG,direct,US:HBAUF,US:HBAUF,,,,,True
+eu,62016CJ0643,,2018-02-07,party,American Express Co,direct,US0258161092,US:AXP,4962,,,,True
+eu,62016CJ0205,,2017-11-09,party,SolarWorld AG,direct,LSE:0QJC,LSE:0QJC,,,,,True
+eu,62016CJ0545,,2018-02-22,party,Kubota  Limited,direct,US:KUBTF,US:KUBTF,,,,,True
+eu,62016CJ0591,,2021-03-25,party,H. Lundbeck A/S,direct,DK0010287234,US:HLUKF,,,,,True
+eu,62016CJ0614,,2021-03-25,party,Merck KGaA,direct,DE0006599905,XETRA:MRK,,,,,True
+eu,62016CJ0564,,2018-06-28,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62016CJ0096,,2018-08-07,party,Banco Santander SA,direct,XETRA:BCDRF,XETRA:BCDRF,,,,,True
+eu,62016CJ0096,,2018-08-07,party,Banco de Sabadell SA,direct,ES0113860A34,LSE:0H00,,,,,True
+eu,62016CJ0258,,2018-04-12,party,Finnair Oyj,direct,FI4000567029,US:FNNNF,,,,,True
+eu,62016CJ0492,,2017-12-20,party,Incyte Corporation,direct,US45337C1027,US:INCY,879169,,,,True
+eu,62016CJ0614_INF,,2021-03-25,party,Merck KGaA,direct,DE0006599905,XETRA:MRK,,,,,True
+eu,62017CJ0088,,2018-07-11,party,Zurich Insurance plc,direct,CH0011075394,SW:ZURN;US:ZFSVF,,,,,True
+eu,62017CJ0052,,2018-08-07,party,VTB Bank  AG,direct,US46630Q2021,LSE:VTBR,,,,,True
+eu,62017CJ0496,,2019-01-16,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62017CJ0195,,2018-04-17,party,TUIfly GmbH,B2,US:TUIFF,US:TUIFF,,,,,True
+eu,62017CJ0098,,2018-09-26,party,Koninklijke Philips NV,direct,US5004723038,US:PHG,313216,,,,True
+eu,62017CJ0666,,2019-03-13,party,AlzChem AG,direct,DE000A2YNT30,LSE:0ACT;XETRA:ACT,,,,,True
+eu,62017CJ0099,,2018-09-26,party,Infineon Technologies AG,direct,US45662N1037,US:IFNNY,1107457,,,,True
+eu,62017CJ0018,,2018-11-14,party,Danieli & C. Officine Meccaniche SpA,direct,IT0000076502,LSE:0APM,,,,,True
+eu,62017CJ0121,,2018-07-25,party,Gilead Sciences Inc,direct,US3755581036,US:GILD,882095,,,,True
+eu,62017CJ0300,,2018-08-07,party,Hochtief AG,direct,DE0006070006,LSE:0EPW;XETRA:HOT,,,,,True
+eu,62017CJ0262,,2018-11-28,party,Solvay Chimica Italia SpA,B2,US:SVYSF,US:SVYSF,930826,,,,True
+eu,62017CJ0304,,2018-09-12,party,Barclays Bank PLC,direct,US:ATMP,US:ATMP,312070,,,,True
+eu,62017CJ0151,,2018-11-22,party,Swedish Match AB,direct,SE0015812219,US:SWMAF,,,,,True
+eu,62017CJ0051,,2018-09-20,party,OTP Bank Nyrt,direct,US:OTPGF,US:OTPGF,,,,,True
+eu,62017CJ0654,,2019-07-29,party,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+eu,62017CJ0423,,2019-02-14,party,Warner-Lambert Company LLC,B2,US7170811035,US:PFE,78003,,,,True
+eu,62017CJ0654_RES,,2019-07-29,party,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+eu,62017CJ0697,,2019-07-11,party,Telecom Italia SpA,direct,US:TIAOD,US:TIAOD,,,,,True
+eu,62017CJ0265,,2019-01-16,party,"United Parcel Service, Inc",direct,US9113121068,US:UPS,1090727,,,,True
+eu,62017CJ0150,,2018-12-13,party,Kendrion NV,direct,NL0000852531,LSE:0G68;AS:KENDR,,,,,True
+eu,62017CJ0249,,2018-10-17,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62017CJ0299,,2019-09-12,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62017CJ0697_RES,,2019-07-11,party,Telecom Italia SpA,direct,US:TIAOD,US:TIAOD,,,,,True
+eu,62017CJ0637,,2019-03-28,party,Cogeco Communications Inc,direct,US:CGEAF,US:CGEAF,,,,,True
+eu,62017CJ0621,,2019-10-03,party,CIB Bank Zrt,B2,IT0000072618,LSE:0HBC,,,,,True
+eu,62017CJ0628,,2019-06-12,party,Orange Polska S.A,direct,US:PTTWF,US:PTTWF,,,,,True
+eu,62017CJ0637_RES,,2019-03-28,party,Cogeco Communications Inc,direct,US:CGEAF,US:CGEAF,,,,,True
+eu,62017CJ0608,,2019-06-19,party,Holmen AB,direct,US:HLMMF,US:HLMMF,,,,,True
+eu,62017CJ0608_RES,,2019-06-19,party,Holmen AB,direct,US:HLMMF,US:HLMMF,,,,,True
+eu,62018CJ0595,,2021-01-27,party,The Goldman Sachs Group Inc,direct,US38141G1040,US:GS,886982,,,,True
+eu,62018CJ0588,,2020-06-04,party,Twins Alimentación S.A,B2,ES0126775008,LSE:0Q2F,,,,,True
+eu,62018CJ0588_RES,,2020-06-04,party,Twins Alimentación S.A,B2,ES0126775008,LSE:0Q2F,,,,,True
+eu,62018CJ0451,,2019-07-29,party,DAF TRUCKS N.V,B2,US6937181088,US:PCAR,75362,,,,True
+eu,62018CJ0436,,2019-07-29,party,Shanxi Taigang Stainless Steel Co. Ltd,direct,CNE000000WM5,SHE:000825,,,,,True
+eu,62018CJ0159,,2019-06-26,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62018CJ0593_INF,,2019-11-28,party,ABB Ltd,direct,CH0012221716,SW:ABBN;US:ABLZF,1091587,,,,True
+eu,62018CJ0719,,2020-09-03,party,Vivendi SA,direct,US:VVVNF,US:VVVNF,,,,,True
+eu,62018CJ0823,,2020-11-25,party,GEA Group AG,direct,DE0006602006,LSE:0MPJ;XETRA:G1A,,,,,True
+eu,62018CJ0593,,2019-11-28,party,ABB Ltd,direct,CH0012221716,SW:ABBN;US:ABLZF,1091587,,,,True
+eu,62018CJ0423,,2019-10-17,party,Südzucker AG,direct,US:SUEZF,US:SUEZF,,,,,True
+eu,62018CJ0590,,2019-12-19,party,Fujikura Ltd,direct,US:FKURF,US:FKURF,2043424,,,,True
+eu,62018CJ0818,,2021-06-03,party,The Yokohama Rubber Co. Ltd,direct,US:YORUF,US:YORUF,,,,,True
+eu,62018CJ0589_INF,,2019-12-19,party,Furukawa Electric Co. Ltd,direct,JP3827200001,US:FUWAF,,,,,True
+eu,62018CJ0590_INF,,2019-12-19,party,Fujikura Ltd,direct,US:FKURF,US:FKURF,2043424,,,,True
+eu,62018CJ0589,,2019-12-19,party,Furukawa Electric Co. Ltd,direct,JP3827200001,US:FUWAF,,,,,True
+eu,62018CJ0461,,2020-12-03,party,Changmao Biochemical Engineering Co. Ltd,direct,CNE100000106,HK:0954,,,,,True
+eu,62018CJ0193,,2019-06-13,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62018CJ0606,,2020-07-16,party,Nexans,direct,FR0000044448,LSE:0IGF;PA:NEX,,,,,True
+eu,62018CJ0682,,2021-06-22,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62018CJ0010,,2020-03-04,party,Mowi ASA,direct,NO0003054108,US:MNHVF,,,,,True
+eu,62018CJ0364,,2019-11-07,party,Eni SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62018CJ0606_RES,,2020-07-16,party,Nexans,direct,FR0000044448,LSE:0IGF;PA:NEX,,,,,True
+eu,62018CJ0203,,2019-11-21,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62018CJ0379,,2019-11-21,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62018CJ0832,,2020-03-12,party,Finnair Oyj,direct,FI4000567029,US:FNNNF,,,,,True
+eu,62018CJ0601,,2020-09-24,party,Prysmian SpA,direct,IT0004176001,LSE:0NUX,,,,,True
+eu,62018CJ0661,,2020-04-30,party,CTT - Correios de Portugal,direct,PTCTT0AM0001,LSE:0QIM,,,,,True
+eu,62018CJ0499,,2021-05-06,party,Bayer AG,direct,US:BAYZF,US:BAYZF,,,,,True
+eu,62018CJ0605,,2021-09-09,party,Adler Real Estate AG,direct,LSE:0N5H,LSE:0N5H,,,,,True
+eu,62018CJ0607,,2020-05-14,party,NKT A/S,direct,US:NRKBF,US:NRKBF,,,,,True
+eu,62018CJ0607_INF,,2020-05-14,party,NKT A/S,direct,US:NRKBF,US:NRKBF,,,,,True
+eu,62018CJ0818_INF,,2021-06-03,party,The Yokohama Rubber Co. Ltd,direct,US:YORUF,US:YORUF,,,,,True
+eu,62018CJ0595_RES,,2021-01-27,party,The Goldman Sachs Group Inc,direct,US38141G1040,US:GS,886982,,,,True
+eu,62018CJ0682_RES,,2021-06-22,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62019CJ0165,,2021-03-25,party,"Slovak Telekom, a.s",B2,US2515661054,US:DTEGY,946770,,,,True
+eu,62019CJ0165_RES,,2021-03-25,party,"Slovak Telekom, a.s",B2,US2515661054,US:DTEGY,946770,,,,True
+eu,62019CJ0667,,2020-12-17,party,E.M,direct,KR7089230007,KQ:089230,,,,,True
+eu,62019CJ0100,,2020-03-05,party,Viasat Inc,direct,US92552V1008,US:VSAT,797721,,,,True
+eu,62019CJ0224,,2020-07-16,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62019CJ0322,,2021-01-14,party,K.S,direct,DE000KSAG888,XETRA:SDF;US:KPLUF,,,,,True
+eu,62019CJ0034,,2020-03-04,party,Telecom Italia SpA,direct,US:TIAOD,US:TIAOD,,,,,True
+eu,62019CJ0515,,2021-04-15,party,Eutelsat SA,direct,LSE:ETL,LSE:ETL,,,,,True
+eu,62019CJ0931,,2021-06-03,party,Titanium Ltd,direct,US88833S1069,US:TTHG,,,,,True
+eu,62019CJ0515_RES,,2021-04-15,party,Eutelsat SA,direct,LSE:ETL,LSE:ETL,,,,,True
+eu,62019CJ0607,,2020-12-17,party,Husqvarna AB,direct,US4481031015,US:HSQVY,,,,,True
+eu,62019CJ0028,,2020-04-23,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62019CJ0320,,2020-12-03,party,Ingredion Germany GmbH,B2,US4571871023,US:INGR,1046257,,,,True
+eu,62019CJ0453,,2021-07-15,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62019CJ0857,,2021-02-25,party,Slovak Telekom a.s,B2,US2515661054,US:DTEGY,946770,,,,True
+eu,62019CJ0594,,2022-01-20,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62019CJ0453_RES,,2021-07-15,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62019CJ0061,,2020-11-11,party,Orange Romania SA,B2,US:FNCTF,US:FNCTF,1038143,,,,True
+eu,62019CJ0343,,2020-07-09,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62019CJ0434,,2021-03-03,party,Poste Italiane SpA,direct,US:PITAF,US:PITAF,2149111,,,,True
+eu,62019CJ0434,,2021-03-03,party,Poste Italiane SpA,direct,US:PITAF,US:PITAF,2149111,,,,True
+eu,62019CJ0147,,2020-11-18,party,Atresmedia Corporación de Medios de Comunicación S.A,direct,US:AIOSF,US:AIOSF,,,,,True
+eu,62019CJ0152,,2021-03-25,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62019CJ0466,,2021-01-28,party,"Qualcomm, Inc",direct,US7475251036,US:QCOM,804328,,,,True
+eu,62019CJ0115,,2020-06-11,party,China Construction Bank Corp,direct,CNE1000002H1,US:CICHF,,,,,True
+eu,62019CJ0793,,2022-10-27,party,Telekom Deutschland GmbH,B2,US2515661054,US:DTEGY,946770,,,,True
+eu,62019CJ0152_RES,,2021-03-25,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62019CJ0697_SUM,,2022-06-16,party,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+eu,62019CJ0593,,2021-04-15,party,SK Telecom Co. Ltd,direct,US78440P3064,US:SKM,1015650,,,,True
+eu,62019CJ0147_RES,,2020-11-18,party,Atresmedia Corporación de Medios de Comunicación S.A,direct,US:AIOSF,US:AIOSF,,,,,True
+eu,62019CJ0697,,2022-06-16,party,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+eu,62019CJ0883,,2023-01-12,party,HSBC Holdings plc,direct,US4042804066,US:HSBC,1089113,,,,True
+eu,62019CJ0709,,2021-05-12,party,BP plc,direct,US0556221044,US:BP,313807,,,,True
+eu,62019CJ0666,,2022-04-28,party,Changmao Biochemical Engineering Co. Ltd,direct,CNE100000106,HK:0954,,,,,True
+eu,62019CJ0594_SUM,,2022-01-20,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62019CJ0883_SUM,,2023-01-12,party,HSBC Holdings plc,direct,US4042804066,US:HSBC,1089113,,,,True
+eu,62019CJ0576,,2020-10-29,party,"Intercept Pharmaceuticals, Inc",direct,US45845P1084,US:ICPT,,,,,True
+eu,62019CJ0793_RES,,2022-09-20,party,Telekom Deutschland GmbH,B2,US2515661054,US:DTEGY,946770,,,,True
+eu,62019CJ0707,,2021-05-20,party,K.S,direct,DE000KSAG888,XETRA:SDF;US:KPLUF,,,,,True
+eu,62019CJ0666_SUM,,2022-04-28,party,Changmao Biochemical Engineering Co. Ltd,direct,CNE100000106,HK:0954,,,,,True
+eu,62019CJ0707_SUM,,2021-05-20,party,K.S,direct,DE000KSAG888,XETRA:SDF;US:KPLUF,,,,,True
+eu,62020CJ0705_SUM,,2022-09-15,party,Fossil  Limited,direct,US34988V1061,US:FOSL,883569,,,,True
+eu,62020CJ0117,,2022-03-22,party,bpost SA,direct,US:BPOSF,US:BPOSF,,,,,True
+eu,62020CJ0034,,2021-09-02,party,Telekom Deutschland GmbH,B2,US2515661054,US:DTEGY,946770,,,,True
+eu,62020CJ0117_RES,,2022-03-22,party,bpost SA,direct,US:BPOSF,US:BPOSF,,,,,True
+eu,62020CJ0030,,2021-07-15,party,AB Volvo,direct,SE0000115420,US:VOLAF,,,,,True
+eu,62020CJ0490,,2021-12-14,party,V.М.А,direct,US9182251036,US:VGID,,,,,True
+eu,62020CJ0134,,2022-07-14,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62020CJ0145_RES,,2022-07-14,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62020CJ0124_RES,,2021-12-21,party,Telekom Deutschland GmbH,B2,US2515661054,US:DTEGY,946770,,,,True
+eu,62020CJ0190_SUM,,2021-07-15,party,DocMorris NV,direct,LSE:0RRB,LSE:0RRB,,,,,True
+eu,62020CJ0145,,2022-07-14,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62020CJ0690,,2023-03-09,party,"Casino, Guichard-Perrachon",direct,FR0000125585,LSE:0HB1,,,,,True
+eu,62020CJ0134_RES,,2022-07-14,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62020CJ0690_SUM,,2023-03-09,party,"Casino, Guichard-Perrachon",direct,FR0000125585,LSE:0HB1,,,,,True
+eu,62020CJ0260,,2022-05-12,party,Hansol Paper Co. Ltd,direct,KR7213500002,KO:213500,,,,,True
+eu,62020CJ0242,,2021-12-09,party,BP Europa SE,B2,US:BPAQF,US:BPAQF,313807,,,,True
+eu,62020CJ0705,,2022-09-15,party,Fossil  Limited,direct,US34988V1061,US:FOSL,883569,,,,True
+eu,62020CJ0303_RES,,2021-06-10,party,Ultimo Portfolio Investment  S.A,B2,LSE:0RIT,LSE:0RIT,,,,,True
+eu,62020CJ0556_RES,,2022-05-12,party,Schneider Electric SA,direct,FR0000121972,PA:SU;US:SBGSF,,,,,True
+eu,62020CJ0260_SUM,,2022-05-12,party,Hansol Paper Co. Ltd,direct,KR7213500002,KO:213500,,,,,True
+eu,62020CJ0179,,2022-01-27,party,Fondul Proprietatea SA,direct,US:FDLPF,US:FDLPF,,,,,True
+eu,62020CJ0179_SUM,,2022-01-27,party,Fondul Proprietatea SA,direct,US:FDLPF,US:FDLPF,,,,,True
+eu,62020CJ0421,,2022-03-03,party,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+eu,62020CJ0421_RES,,2022-03-03,party,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+eu,62020CJ0267,,2022-06-22,party,AB Volvo,direct,SE0000115420,US:VOLAF,,,,,True
+eu,62020CJ0124,,2021-12-21,party,Telekom Deutschland GmbH,B2,US2515661054,US:DTEGY,946770,,,,True
+eu,62020CJ0253,,2022-11-17,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62020CJ0253_SUM,,2022-11-17,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62020CJ0718,,2022-05-05,party,Zhejiang Jiuli Hi-Tech Metals Co. Ltd,direct,CNE100000HX2,SHE:002318,,,,,True
+eu,62020CJ0190,,2021-07-15,party,DocMorris NV,direct,LSE:0RRB,LSE:0RRB,,,,,True
+eu,62020CJ0556,,2022-05-12,party,Schneider Electric SA,direct,FR0000121972,PA:SU;US:SBGSF,,,,,True
+eu,62020CJ0344,,2022-10-13,party,L.F,direct,KO:066970,KO:066970,,,,,True
+eu,62020CJ0468,,2023-06-08,party,Fastweb SpA,B2,US8710131082,US:SCMWY,1069336,,,,True
+eu,62020CJ0271,,2021-11-25,party,Aurubis AG,direct,US:AIAGF,US:AIAGF,,,,,True
+eu,62020CJ0271_RES,,2021-11-25,party,Aurubis AG,direct,US:AIAGF,US:AIAGF,,,,,True
+eu,62020CJ0385,,2022-04-07,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62020CJ0561,,2022-04-07,party,"United Airlines, Inc",direct,US9100471096,US:UAL,100517,,,,True
+eu,62020CJ0460,,2022-12-08,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62020CJ0460_RES,,2022-12-08,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62020CJ0385_SUM,,2022-04-07,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62020CJ0561_SUM,,2022-04-07,party,"United Airlines, Inc",direct,US9100471096,US:UAL,100517,,,,True
+eu,62020CJ0588,,2022-08-01,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62020CJ0588_RES,,2022-08-01,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62020CJ0677,,2022-10-18,party,SAP SE,direct,US8030542042,US:SAP,1000184,,,,True
+eu,62020CJ0303,,2021-06-10,party,Ultimo Portfolio Investment  S.A,B2,LSE:0RIT,LSE:0RIT,,,,,True
+eu,62020CJ0267_RES,,2022-06-22,party,AB Volvo,direct,SE0000115420,US:VOLAF,,,,,True
+eu,62020CJ0102,,2021-11-25,party,eprimo GmbH,B2,US2687801033,US:EONGY,1136808,,,,True
+eu,62020CJ0490_RES,,2021-12-14,party,V.М.А,direct,US9182251036,US:VGID,,,,,True
+eu,62020CJ0296,,2021-09-30,party,Commerzbank AG,direct,US:CRZBF,US:CRZBF,,,,,True
+eu,62020CJ0677_RES,,2022-10-18,party,SAP SE,direct,US8030542042,US:SAP,1000184,,,,True
+eu,62020CJ0344_SUM,,2022-10-13,party,L.F,direct,KO:066970,KO:066970,,,,,True
+eu,62020CJ0718_SUM,,2022-05-05,party,Zhejiang Jiuli Hi-Tech Metals Co. Ltd,direct,CNE100000HX2,SHE:002318,,,,,True
+eu,62021CJ0127,,2023-03-16,party,"American Airlines, Inc",direct,US02376R1023,US:AAL,6201,,,,True
+eu,62021CJ0332,,2022-12-22,party,Quadrant Amroq Beverages SRL,B2,US7134481081,US:PEP,77476,,,,True
+eu,62021CJ0127_SUM,,2023-03-16,party,"American Airlines, Inc",direct,US02376R1023,US:AAL,6201,,,,True
+eu,62021CJ0332_SUM,,2022-12-22,party,Quadrant Amroq Beverages SRL,B2,US7134481081,US:PEP,77476,,,,True
+eu,62021CJ0507_INF,,2022-09-08,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62021CJ0399,,2022-09-08,party,FLIR Systems AB,B2,US8793601050,US:TDY,1094285,,,,True
+eu,62021CJ0252,,2023-07-04,party,Meta Platforms Inc,direct,US30303M1027,US:META;US:FB_old,1326801,,,,True
+eu,62021CJ0252_RES,,2023-07-04,party,Meta Platforms Inc,direct,US30303M1027,US:META;US:FB_old,1326801,,,,True
+eu,62021CJ0399_SUM,,2022-09-08,party,FLIR Systems AB,B2,US8793601050,US:TDY,1094285,,,,True
+eu,62021CJ0507,,2022-09-08,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62021CJ0264,,2022-07-07,party,Koninklijke Philips NV,direct,US5004723038,US:PHG,313216,,,,True
+eu,62021CJ0264_SUM,,2022-07-07,party,Koninklijke Philips NV,direct,US5004723038,US:PHG,313216,,,,True
+eu,62021CJ0154,,2023-01-12,party,Österreichische Post AG,direct,AT0000APOST4,US:OERCF,,,,,True
+eu,62021CJ0300,,2023-05-04,party,Österreichische Post AG,direct,AT0000APOST4,US:OERCF,,,,,True
+eu,62021CJ0390,,2022-10-27,party,PSA Automobiles SA,B2,NL00150001Q9,US:STLA,1605484,,,,True
+eu,62021CJ0487,,2023-05-04,party,F.F,direct,KR7007700008,KO:007700,,,,,True
+eu,62021CJ0487_RES,,2023-05-04,party,F.F,direct,KR7007700008,KO:007700,,,,,True
+eu,62021CJ0570,,2023-06-08,party,K.S,direct,DE000KSAG888,XETRA:SDF;US:KPLUF,,,,,True
+eu,62021CJ0567,,2023-06-08,party,BNP Paribas SA,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62021CJ0123_SUM,,2023-09-28,party,Changmao Biochemical Engineering Co. Ltd,direct,CNE100000106,HK:0954,,,,,True
+eu,62021CJ0763,,2023-06-29,party,TUIfly GmbH,B2,US:TUIFF,US:TUIFF,,,,,True
+eu,62021CJ0123,,2023-09-28,party,Changmao Biochemical Engineering Co. Ltd,direct,CNE100000106,HK:0954,,,,,True
+eu,62021CJ0163_RES,,2022-11-10,party,PACCAR Inc,direct,US6937181088,US:PCAR,75362,,,,True
+eu,62021CJ0163,,2022-11-10,party,PACCAR Inc,direct,US6937181088,US:PCAR,75362,,,,True
+eu,62021CJ0571,,2023-03-09,party,RWE Power Aktiengesellschaft,B2,US:RWNFF,US:RWNFF,,,,,True
+eu,62021CJ0154_SUM,,2023-01-12,party,Österreichische Post AG,direct,AT0000APOST4,US:OERCF,,,,,True
+eu,62021CJ0096,,2022-03-31,party,CTS Eventim AG & Co. KGaA,direct,US:CEVMF,US:CEVMF,,,,,True
+eu,62021CJ0100,,2023-03-21,party,Mercedes-Benz Group AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021CJ0312,,2023-02-16,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021CJ0571_SUM,,2023-03-09,party,RWE Power Aktiengesellschaft,B2,US:RWNFF,US:RWNFF,,,,,True
+eu,62021CJ0763_INF,,2023-06-29,party,TUIfly GmbH,B2,US:TUIFF,US:TUIFF,,,,,True
+eu,62021CJ0565,,2023-03-16,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62021CJ0815,,2023-04-20,party,"Amazon.com, Inc",direct,US0231351067,US:AMZN,1018724,,,,True
+eu,62021CJ0100_RES,,2023-03-21,party,Mercedes-Benz Group AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021CJ0815_SUM,,2023-04-20,party,"Amazon.com, Inc",direct,US0231351067,US:AMZN,1018724,,,,True
+eu,62021CJ0565_SUM,,2023-03-16,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62021CJ0129,,2022-10-27,party,Proximus NV,direct,US:BGAOF,US:BGAOF,,,,,True
+eu,62021CJ0436,,2022-10-06,party,"American Airlines, Inc",direct,US02376R1023,US:AAL,6201,,,,True
+eu,62021CJ0598,,2023-11-09,party,Všeobecná úverová banka a.s,B2,IT0000072618,LSE:0HBC,,,,,True
+eu,62021CJ0598_RES,,2023-11-09,party,Všeobecná úverová banka a.s,B2,IT0000072618,LSE:0HBC,,,,,True
+eu,62021CJ0129_SUM,,2022-10-27,party,Proximus NV,direct,US:BGAOF,US:BGAOF,,,,,True
+eu,62021CJ0065,,2022-06-16,party,SGL Carbon SE,direct,US:SGLFF,US:SGLFF,,,,,True
+eu,62021CJ0064,,2022-10-13,party,Bank Handlowy w Warszawie S.A,direct,LSE:0DOS,LSE:0DOS,,,,,True
+eu,62021CJ0693,,2023-12-14,party,"Naturgy Energy Group, SA",direct,ES0116870314,LSE:0NPV,,,,,True
+eu,62021CJ0064_SUM,,2022-10-13,party,Bank Handlowy w Warszawie S.A,direct,LSE:0DOS,LSE:0DOS,,,,,True
+eu,62021CJ0065_SUM,,2022-06-16,party,SGL Carbon SE,direct,US:SGLFF,US:SGLFF,,,,,True
+eu,62021CJ0466,,2023-09-14,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62021CJ0238,,2022-11-17,party,Porr Bau GmbH,B2,LSE:0J04,LSE:0J04,,,,,True
+eu,62021CJ0390_SUM,,2022-10-27,party,PSA Automobiles SA,B2,NL00150001Q9,US:STLA,1605484,,,,True
+eu,62021CJ0096_SUM,,2022-03-31,party,CTS Eventim AG & Co. KGaA,direct,US:CEVMF,US:CEVMF,,,,,True
+eu,62021CJ0807,,2023-12-05,party,Deutsche Wohnen SE,direct,US:DWHHF,US:DWHHF,,,,,True
+eu,62021CJ0605_RES,,2024-04-18,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62021CJ0807_RES,,2023-12-05,party,Deutsche Wohnen SE,direct,US:DWHHF,US:DWHHF,,,,,True
+eu,62021CJ0238_SUM,,2022-11-17,party,Porr Bau GmbH,B2,LSE:0J04,LSE:0J04,,,,,True
+eu,62021CJ0312_RES,,2023-02-16,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021CJ0038,,2023-12-21,party,BMW Bank GmbH,B2,US:BAMXF,US:BAMXF,,,,,True
+eu,62021CJ0038_RES,,2023-12-21,party,BMW Bank GmbH,B2,US:BAMXF,US:BAMXF,,,,,True
+eu,62021CJ0446,,2024-10-04,party,Meta Platforms Ireland Limited,B2,US30303M1027,US:META;US:FB_old,1326801,,,,True
+eu,62021CJ0484,,2024-04-25,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62021CJ0790,,2024-09-26,party,Covestro Deutschland AG,B2,US:CVVTF,US:CVVTF,,,,,True
+eu,62021CJ0790_SUM,,2024-09-26,party,Covestro Deutschland AG,B2,US:CVVTF,US:CVVTF,,,,,True
+eu,62021CJ0436_SUM,,2022-10-06,party,"American Airlines, Inc",direct,US02376R1023,US:AAL,6201,,,,True
+eu,62021CJ0810_SUM,,2024-01-25,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62021CJ0810,,2024-01-25,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62021CJ0693_SUM,,2023-12-14,party,"Naturgy Energy Group, SA",direct,ES0116870314,LSE:0NPV,,,,,True
+eu,62021CJ0605,,2024-04-18,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62021CJ0484_SUM,,2024-04-25,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62022CJ0297,,2023-12-21,party,"United Parcel Service, Inc",direct,US9113121068,US:UPS,1090727,,,,True
+eu,62022CJ0140,,2023-12-07,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62022CJ0297_SUM,,2023-12-21,party,"United Parcel Service, Inc",direct,US9113121068,US:UPS,1090727,,,,True
+eu,62022CJ0437,,2024-02-29,party,E.M,direct,KR7089230007,KQ:089230,,,,,True
+eu,62022CJ0611_RES,,2024-09-03,party,"Illumina, Inc",direct,US4523271090,US:ILMN,1110803,,,,True
+eu,62022CJ0611_RES,,2024-09-03,party,Grail LLC,direct,US3847471014,US:GRAL,1699031,,,,True
+eu,62022CJ0611,,2024-09-03,party,Illumina Inc,direct,US4523271090,US:ILMN,1110803,,,,True
+eu,62022CJ0611,,2024-09-03,party,Grail LLC,direct,US3847471014,US:GRAL,1699031,,,,True
+eu,62022CJ0201,,2023-11-23,party,Telia Finland Oyj,B2,US:TLSNF,US:TLSNF,,,,,True
+eu,62022CJ0407_SUM,,2023-05-11,party,Manitou BF SA,direct,US:MAOIF,US:MAOIF,,,,,True
+eu,62022CJ0407,,2023-05-11,party,Manitou BF SA,direct,US:MAOIF,US:MAOIF,,,,,True
+eu,62022CJ0201_SUM,,2023-11-23,party,Telia Finland Oyj,B2,US:TLSNF,US:TLSNF,,,,,True
+eu,62022CJ0240_RES,,2024-10-24,party,Intel Corporation Inc,direct,US4581401001,US:INTC,50863,,,,True
+eu,62022CJ0663,,2024-05-30,party,Expedia Inc,direct,US30212P3038,US:EXPE,1324424,,,,True
+eu,62022CJ0663_RES,,2024-05-30,party,Expedia Inc,direct,US30212P3038,US:EXPE,1324424,,,,True
+eu,62022CJ0593,,2023-07-06,party,First Bank SA,direct,US31931U1025,US:FRBA,,,,,True
+eu,62022CJ0581,,2024-10-04,party,thyssenkrupp AG,direct,DE0007500001,XETRA:TKA;US:TYEKF,,,,,True
+eu,62022CJ0119,,2024-12-19,party,Merck Sharp & Dohme LLC,B2,US58933Y1055,US:MRK,310158,,,,True
+eu,62022CJ0119,,2024-12-19,party,Merck Sharp & Dohme LLC,B2,US58933Y1055,US:MRK,310158,,,,True
+eu,62022CJ0221_RES,,2024-06-11,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62022CJ0221,,2024-06-11,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62022CJ0192,,2023-04-27,party,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+eu,62022CJ0771,,2024-07-29,party,MS Amlin Insurance SE,B2,US00152K2006,US:AKA,1865107,,,,True
+eu,62022CJ0192_SUM,,2023-04-27,party,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+eu,62022CJ0048_RES,,2024-09-10,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62022CJ0048_RES,,2024-09-10,party,Alphabet Inc,direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62022CJ0076,,2024-10-17,party,Santander Bank Polska S.A,direct,US:BKZHF,US:BKZHF,1459334,,,,True
+eu,62022CJ0713,,2024-07-29,party,LivaNova plc,direct,GB00BYMT0J19,US:LIVN,1639691,,,,True
+eu,62022CJ0076_SUM,,2024-10-17,party,Santander Bank Polska S.A,direct,US:BKZHF,US:BKZHF,1459334,,,,True
+eu,62022CJ0139,,2023-09-21,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62022CJ0791_SUM,,2024-01-18,party,G.A,direct,KYG3706N1034,HK:8126,,,,,True
+eu,62022CJ0425,,2024-07-04,party,Mercedes-Benz Group AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62022CJ0450,,2024-07-04,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62022CJ0048,,2024-09-10,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62022CJ0048,,2024-09-10,party,Alphabet Inc,direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62022CJ0240,,2024-10-24,party,Intel Corporation Inc,direct,US4581401001,US:INTC,50863,,,,True
+eu,62022CJ0632,,2024-07-11,party,AB Volvo,direct,SE0000115420,US:VOLAF,,,,,True
+eu,62022CJ0140_SUM,,2023-12-07,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62022CJ0632_SUM,,2024-07-11,party,AB Volvo,direct,SE0000115420,US:VOLAF,,,,,True
+eu,62022CJ0771_RES,,2024-07-29,party,MS Amlin Insurance SE,B2,US00152K2006,US:AKA,1865107,,,,True
+eu,62022CJ0791,,2024-01-18,party,G.A,direct,KYG3706N1034,HK:8126,,,,,True
+eu,62022CJ0437_RES,,2024-02-29,party,E.M,direct,KR7089230007,KQ:089230,,,,,True
+eu,62022CJ0713_RES,,2024-07-29,party,LivaNova plc,direct,GB00BYMT0J19,US:LIVN,1639691,,,,True
+eu,62022CJ0450_RES,,2024-07-04,party,Caixabank SA,direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62022CJ0425_SUM,,2024-07-04,party,Mercedes-Benz Group AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62022CJ0119_SUM,,2024-12-19,party,Merck Sharp & Dohme LLC,B2,US58933Y1055,US:MRK,310158,,,,True
+eu,62022CJ0119_SUM,,2024-12-19,party,Merck Sharp & Dohme LLC,B2,US58933Y1055,US:MRK,310158,,,,True
+eu,62022CJ0139_SUM,,2023-09-21,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62022CJ0757,,2024-07-11,party,Meta Platforms Ireland Limited,B2,US30303M1027,US:META;US:FB_old,1326801,,,,True
+eu,62022CJ0757_SUM,,2024-07-11,party,Meta Platforms Ireland Limited,B2,US30303M1027,US:META;US:FB_old,1326801,,,,True
+eu,62022CJ0581_SUM,,2024-10-04,party,thyssenkrupp AG,direct,DE0007500001,XETRA:TKA;US:TYEKF,,,,,True
+eu,62022CJ0367_RES,,2026-02-26,party,Air Canada,direct,US:ACDVF,US:ACDVF,,,,,True
+eu,62022CJ0381_RES,,2026-02-26,party,Japan Airlines Co. Ltd,direct,JP3705200008,US:JPNRF,,,,,True
+eu,62022CJ0367,,2026-02-26,party,Air Canada,direct,US:ACDVF,US:ACDVF,,,,,True
+eu,62022CJ0381,,2026-02-26,party,Japan Airlines Co. Ltd,direct,JP3705200008,US:JPNRF,,,,,True
+eu,62022CJ0382_RES,,2026-02-26,party,Cathay Pacific Airways Ltd,direct,HK0293001514,HK:0293;HK:293;US:CPCAF,,,,,True
+eu,62022CJ0382,,2026-02-26,party,Cathay Pacific Airways Ltd,direct,HK0293001514,HK:0293;HK:293;US:CPCAF,,,,,True
+eu,62022CJ0380,,2026-02-26,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62022CJ0379,,2026-02-26,party,Singapore Airlines Ltd,direct,SG1V61937297,US:SINGF,,,,,True
+eu,62022CJ0370,,2026-02-26,party,Air France-KLM,direct,US0091191082,US:AFLYY,,,,,True
+eu,62022CJ0379_RES,,2026-02-26,party,Singapore Airlines Ltd,direct,SG1V61937297,US:SINGF,,,,,True
+eu,62022CJ0370_RES,,2026-02-26,party,Air France-KLM,direct,US0091191082,US:AFLYY,,,,,True
+eu,62022CJ0380_RES,,2026-02-26,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62022CJ0738,,2026-07-02,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62022CJ0738,,2026-07-02,party,Alphabet Inc,direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62022CJ0738_RES,,2026-07-02,party,Google LLC,B2,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62022CJ0738_RES,,2026-07-02,party,Alphabet Inc,direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62023CJ0677_SUM,,2025-01-23,party,"Slovenská sporiteľňa, a.s",B2,AT0000652011,US:EBKOF,,,,,True
+eu,62023CJ0666,,2025-08-01,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62023CJ0233_RES,,2025-02-25,party,Alphabet Inc,direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62023CJ0168,,2024-06-27,party,Prysmian Cabluri şi Sisteme SA,B2,US:PRYMF,US:PRYMF,1437672,,,,True
+eu,62023CJ0517_RES,,2025-02-27,party,DocMorris NV,direct,LSE:0RRB,LSE:0RRB,,,,,True
+eu,62023CJ0517,,2025-02-27,party,DocMorris NV,direct,LSE:0RRB,LSE:0RRB,,,,,True
+eu,62023CJ0454,,2025-02-27,party,Κ.Α.Μ,direct,US00152K2006,US:AKA,1865107,,,,True
+eu,62023CJ0582_RES,,2025-07-03,party,R.S,direct,CH1107979838,SW:RSGN,,,,,True
+eu,62023CJ0582,,2025-07-03,party,R.S,direct,CH1107979838,SW:RSGN,,,,,True
+eu,62023CJ0454_SUM,,2025-02-27,party,Κ.Α.Μ,direct,US00152K2006,US:AKA,1865107,,,,True
+eu,62023CJ0612,,2025-02-13,party,Vodafone GmbH,B2,US92857W3088,US:VOD,839923,,,,True
+eu,62023CJ0612_RES,,2025-02-13,party,Vodafone GmbH,B2,US92857W3088,US:VOD,839923,,,,True
+eu,62023CJ0655,,2025-09-04,party,Quirin Privatbank AG,direct,DE0005202303,XETRA:QB7,,,,,True
+eu,62023CJ0655_RES,,2025-09-04,party,Quirin Privatbank AG,direct,DE0005202303,XETRA:QB7,,,,,True
+eu,62023CJ0646,,2025-07-03,party,R.S,direct,CH1107979838,SW:RSGN,,,,,True
+eu,62023CJ0646_RES,,2025-07-03,party,R.S,direct,CH1107979838,SW:RSGN,,,,,True
+eu,62023CJ0248_SUM,,2024-09-12,party,Novo Nordisk A/S,direct,US6701002056,US:NVO,353278,,,,True
+eu,62023CJ0248,,2024-09-12,party,Novo Nordisk A/S,direct,US6701002056,US:NVO,353278,,,,True
+eu,62023CJ0677,,2025-01-23,party,Slovenská sporiteľňa a.s,B2,AT0000652011,US:EBKOF,,,,,True
+eu,62023CJ0393,,2025-02-13,party,Heineken NV,direct,US4230123014,US:HEINY,,,,,True
+eu,62023CJ0393_RES,,2025-02-13,party,Heineken NV,direct,US4230123014,US:HEINY,,,,,True
+eu,62023CJ0385_SUM,,2024-06-13,party,Finnair Oyj,direct,FI4000567029,US:FNNNF,,,,,True
+eu,62023CJ0385,,2024-06-13,party,Finnair Oyj,direct,FI4000567029,US:FNNNF,,,,,True
+eu,62023CJ0233,,2025-02-25,party,Alphabet Inc,direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62023CJ0273,,2024-09-19,party,Telecom Italia SpA,direct,US:TIAOD,US:TIAOD,,,,,True
+eu,62023CJ0273_SUM,,2024-09-19,party,Telecom Italia SpA,direct,US:TIAOD,US:TIAOD,,,,,True
+eu,62023CJ0293,,2024-11-28,party,ENGIE Deutschland GmbH,B2,FR0010208488,PA:ENGI;US:ENGQF,,,,,True
+eu,62023CJ0293_SUM,,2024-11-28,party,ENGIE Deutschland GmbH,B2,FR0010208488,PA:ENGI;US:ENGQF,,,,,True
+eu,62023CJ0415,,2025-06-12,party,OHB System AG,B2,DE0005936124,LSE:0FH7;XETRA:OHB,,,,,True
+eu,62023CJ0415_INF,,2025-06-12,party,OHB System AG,B2,DE0005936124,LSE:0FH7;XETRA:OHB,,,,,True
+eu,62023CJ0797,,2026-05-12,party,Meta Platforms Ireland Limited,B2,US30303M1027,US:META;US:FB_old,1326801,,,,True
+eu,62023CJ0549,,2026-04-16,party,American Express Europe SA,B2,US0258161092,US:AXP,4962,,,,True
+eu,62023CJ0457,,2026-04-23,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62023CJ0797_RES,,2026-05-12,party,Meta Platforms Ireland Limited,B2,US30303M1027,US:META;US:FB_old,1326801,,,,True
+eu,62023CJ0457_SUM,,2026-04-23,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62024CJ0327,,2025-11-20,party,Telekom Deutschland GmbH,B2,US2515661054,US:DTEGY,946770,,,,True
+eu,62024CJ0327_RES,,2025-11-20,party,Telekom Deutschland GmbH,B2,US2515661054,US:DTEGY,946770,,,,True
+eu,62024CJ0186,,2025-03-27,party,Auto1 European Cars B.V,B2,US:ATOGF,US:ATOGF,,,,,True
+eu,62024CJ0092_RES,,2025-08-01,party,Banca Mediolanum SpA,direct,IT0004776628,US:BNMDF,,,,,True
+eu,62024CJ0092,,2025-08-01,party,Banca Mediolanum SpA,direct,IT0004776628,US:BNMDF,,,,,True
+eu,62024CJ0186_SUM,,2025-03-27,party,Auto1 European Cars B.V,B2,US:ATOGF,US:ATOGF,,,,,True
+eu,62024CJ0396,,2025-06-19,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62024CJ0396_SUM,,2025-06-19,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62024CJ0034,,2025-12-02,party,Apple Inc,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62024CJ0034_RES,,2025-12-02,party,Apple Inc,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62024CJ0280,,2025-06-05,party,Slovenská sporiteľňa a.s,B2,AT0000652011,US:EBKOF,,,,,True
+eu,62024CJ0280_INF,,2025-06-05,party,"Slovenská sporiteľňa, a.s",B2,AT0000652011,US:EBKOF,,,,,True
+eu,62024CJ0286,,2026-01-29,party,"Meliá Hotels International, S.A",direct,ES0176252718,US:SMIZF,,,,,True
+eu,62024CJ0286_RES,,2026-01-29,party,"Meliá Hotels International, S.A",direct,ES0176252718,US:SMIZF,,,,,True
+eu,62024CJ0353,,2025-12-18,party,SKIDATA GmbH,B2,CH0012268360,LSE:0QNQ;SW:KUD,,,,,True
+eu,62024CJ0445_SUM,,2025-11-13,party,MS Amlin Insurance SE,B2,US00152K2006,US:AKA,1865107,,,,True
+eu,62024CJ0445,,2025-11-13,party,MS Amlin Insurance SE,B2,US00152K2006,US:AKA,1865107,,,,True
+eu,62024CJ0279_RES,,2025-12-04,party,Liechtensteinische Landesbank  AG,direct,LSE:0RP8,LSE:0RP8,,,,,True
+eu,62024CJ0551,,2025-10-09,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62024CJ0279,,2025-12-04,party,Liechtensteinische Landesbank  AG,direct,LSE:0RP8,LSE:0RP8,,,,,True
+eu,62024CJ0767,,2025-12-11,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62024CJ0551_SUM,,2025-10-09,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62024CJ0633,,2026-01-22,party,F.F,direct,KR7007700008,KO:007700,,,,,True
+eu,62024CJ0589,,2026-03-19,party,Almirall BV,direct,ES0157097017,LSE:0O9B,,,,,True
+eu,62024CJ0589,,2026-03-19,party,Almirall SA,direct,ES0157097017,LSE:0O9B,,,,,True
+eu,62024CJ0589_RES,,2026-03-19,party,Almirall BV,direct,ES0157097017,LSE:0O9B,,,,,True
+eu,62024CJ0589_RES,,2026-03-19,party,Almirall SA,direct,ES0157097017,LSE:0O9B,,,,,True
+eu,62024CJ0746,,2025-11-27,party,Bank Millennium S.A,direct,LSE:0DRH,LSE:0DRH,,,,,True
+eu,62024CJ0002,,2025-10-23,party,Teva Pharmaceutical Industries Ltd,direct,IL0006290147,US:TEVA,818686,,,,True
+eu,62024CJ0002_RES,,2025-10-23,party,Teva Pharmaceutical Industries Ltd,direct,IL0006290147,US:TEVA,818686,,,,True
+eu,62024CJ0902,,2026-01-22,party,Santander Bank Polska S.A,direct,US:BKZHF,US:BKZHF,1459334,,,,True
+eu,62024CJ0746_SUM,,2025-11-27,party,Bank Millennium S.A,direct,LSE:0DRH,LSE:0DRH,,,,,True
+eu,62024CJ0013,,2025-11-13,party,"AFG, SA",B2,US6323071042,US:NTRA,1604821,,,,True
+eu,62024CJ0013_INF,,2025-11-13,party,"AFG, SA",B2,US6323071042,US:NTRA,1604821,,,,True
+eu,62024CJ0556,,2026-01-29,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62024CJ0560,,2026-06-04,party,R.S,direct,CH1107979838,SW:RSGN,,,,,True
+eu,62024CJ0752,,2026-04-16,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62024CJ0771,,2026-07-09,party,Interparking SA,B2,US:AGESF,US:AGESF,,,,,True
+eu,62024CJ0744,,2026-04-23,party,Bank Polska Kasa Opieki S.A,direct,US:BKPKF,US:BKPKF,2075877,,,,True
+eu,62024CJ0901,,2026-04-16,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62024CJ0903,,2026-06-11,party,Santander Bank Polska S.A,direct,US:BKZHF,US:BKZHF,1459334,,,,True
+eu,62024CJ0791_SUM,,2026-06-04,party,Intesa Sanpaolo Holding International S.A,B2,IT0000072618,LSE:0HBC,,,,,True
+eu,62024CJ0902_SUM,,2026-01-22,party,Santander Bank Polska S.A,direct,US:BKZHF,US:BKZHF,1459334,,,,True
+eu,62024CJ0901_SUM,,2026-04-16,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62024CJ0633_SUM,,2026-01-22,party,F.F,direct,KR7007700008,KO:007700,,,,,True
+eu,62024CJ0353_SUM,,2025-12-18,party,SKIDATA GmbH,B2,CH0012268360,LSE:0QNQ;SW:KUD,,,,,True
+eu,62024CJ0903_SUM,,2026-06-11,party,Santander Bank Polska S.A,direct,US:BKZHF,US:BKZHF,1459334,,,,True
+eu,62024CJ0791,,2026-06-04,party,Intesa Sanpaolo Holding International S.A,B2,IT0000072618,LSE:0HBC,,,,,True
+eu,62024CJ0560_RES,,2026-06-04,party,R.S,direct,CH1107979838,SW:RSGN,,,,,True
+eu,62024CJ0855_RES,,2026-10-01,party,"Crown Holdings, Inc",direct,US2283681060,US:CCK,1219601,,,,True
+eu,62024CJ0855,,2026-10-01,party,"Crown Holdings, Inc",direct,US2283681060,US:CCK,1219601,,,,True
+eu,62024CJ0845,,2026-10-01,party,"Silgan Holdings, Inc",direct,US8270481091,US:SLGN,849869,,,,True
+eu,62024CJ0845_RES,,2026-10-01,party,"Silgan Holdings, Inc",direct,US8270481091,US:SLGN,849869,,,,True
+eu,62024CJ0876,,2026-09-17,party,Vueling Airlines SA,B2,ES0177542018,US:BABWF,,,,,True
+eu,62024CJ0752_SUM,,2026-04-16,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62024CJ0876_SUM,,2026-09-17,party,Vueling Airlines SA,B2,ES0177542018,US:BABWF,,,,,True
+eu,62024CJ0744_SUM,,2026-04-23,party,Bank Polska Kasa Opieki S.A,direct,US:BKPKF,US:BKPKF,2075877,,,,True
+eu,62024CJ0556_INF,,2026-01-29,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62024CJ0771_SUM,,2026-07-09,party,Interparking SA,B2,US:AGESF,US:AGESF,,,,,True
+eu,62024CJ0669,,2026-09-10,party,Vodafone GmbH,B2,US92857W3088,US:VOD,839923,,,,True
+eu,62024CJ0669_SUM,,2026-09-10,party,Vodafone GmbH,B2,US92857W3088,US:VOD,839923,,,,True
+eu,62025CJ0191,,2026-04-30,party,Mercedes-Benz Group AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62025CJ0261,,2026-07-02,party,Raiffeisen Bank International AG,direct,US:RAIFF,US:RAIFF,,,,,True
+eu,62025CJ0120,,2026-10-15,party,PAYBACK GmbH,B2,US0258161092,US:AXP,4962,,,,True
+eu,62025CJ0321,,2026-10-15,party,„А“,direct,US00152K2006,US:AKA,1865107,,,,True
+eu,62025CJ0261_SUM,,2026-07-02,party,Raiffeisen Bank International AG,direct,US:RAIFF,US:RAIFF,,,,,True
+eu,62025CJ0191_SUM,,2026-04-30,party,Mercedes-Benz Group AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62025CJ0121,,2026-11-05,party,Evonik Operations GmbH,B2,US:EVKIF,US:EVKIF,1634157,,,,True
+eu,62025CJ0237,,2026-11-05,party,Mettler-Toledo GmbH,B2,US5926881054,US:MTD,1037646,,,,True
+eu,62003TJ0054,,2008-07-08,party,Lafarge SA,direct,PA:LG,PA:LG,,,,,True
+eu,62003TJ0271,,2008-04-10,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62003TJ0410,,2008-06-18,party,Hoechst GmbH,B2,US80105N1054,US:SNY,1121404,,,,True
+eu,62003TJ0071,,2005-06-15,party,SGL Carbon AG,direct,US:SGLFF,US:SGLFF,,,,,True
+eu,62003TJ0317,,2006-01-26,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62003TJ0012,,2009-04-30,party,Itochu Corp,direct,US:ITOCF,US:ITOCF,355363,,,,True
+eu,62003TJ0351,,2007-07-11,party,Schneider Electric SA,direct,FR0000121972,PA:SU;US:SBGSF,,,,,True
+eu,62003TJ0028,,2005-04-21,party,Holcim  AG,direct,US:HCMLF,US:HCMLF,,,,,True
+eu,62003TJ0286,,2005-04-13,party,The Gillette Company,direct,US:G_old,US:G_old,,,,,True
+eu,62003TJ0388,,2009-02-10,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62003TJ0013,,2009-04-30,party,"Nintendo Co., Ltd",direct,JP3756600007,US:NTDOF,,,,,True
+eu,62003TJ0130,,2005-09-22,party,Alcon Inc,direct,US:ACL,US:ACL,,,,,True
+eu,62004TJ0201,,2007-09-17,party,Microsoft Corp,direct,US5949181045,US:MSFT,789019,,,,True
+eu,62004TJ0196,,2008-12-17,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62004TJ0038,,2007-11-15,party,Sunplus Technology Co. Ltd,direct,TW0002401007,TW:2401,,,,,True
+eu,62004TJ0475,,2007-07-04,party,Bouygues SA,direct,US:BOUYF,US:BOUYF,,,,,True
+eu,62004TJ0425(01),,2015-07-02,party,Orange,direct,US:FNCTF,US:FNCTF,1038143,,,,True
+eu,62004TJ0068,,2008-10-08,party,SGL Carbon AG,direct,US:SGLFF,US:SGLFF,,,,,True
+eu,62004TJ0075,,2011-09-20,party,"Arch Chemicals, Inc",direct,US:ARJ,US:ARJ,,,,,True
+eu,62004TJ0135,,2005-11-24,party,GfK AG,direct,DE0005875306,XETRA:GFK,,,,,True
+eu,62004TJ0122,,2009-05-06,party,Outokumpu Oyj,direct,US:OUTFF,US:OUTFF,,,,,True
+eu,62004TJ0400,,2011-09-20,party,"Arch Chemicals, Inc",direct,US:ARJ,US:ARJ,,,,,True
+eu,62004TJ0498,,2009-06-17,party,Zhejiang Xinan Chemical Industrial Group Co. Ltd,direct,CNE000001907,SHG:600596,,,,,True
+eu,62004TJ0398,,2006-01-17,party,Henkel KGaA,direct,US:HELKF,US:HELKF,,,,,True
+eu,62004TJ0461,,2007-09-20,party,Imagination Technologies Ltd,direct,US:IGNMF,US:IGNMF,,,,,True
+eu,62005TJ0087,,2005-09-21,party,"EDP - Energias de Portugal, SA",direct,US2683531097,US:EDPFY,1039610,,,,True
+eu,62005TJ0161,,2009-09-30,party,Hoechst GmbH,B2,US80105N1054,US:SNY,1121404,,,,True
+eu,62005TJ0455,,2008-12-18,party,Componenta Oyj,direct,LSE:0E2J,LSE:0E2J,,,,,True
+eu,62005TJ0321,,2010-07-01,party,AstraZeneca plc,direct,GB0009895292,LSE:AZN;US:AZN;US:AZNCF,901832,,,,True
+eu,62005TJ0168,,2009-09-30,party,Arkema SA,direct,FR0010313833,LSE:0IB0;PA:AKE,,,,,True
+eu,62005TJ0112,,2007-12-12,party,Akzo Nobel NV,direct,US0101995035,US:AKZOY,3124,,,,True
+eu,62005TJ0175,,2009-09-30,party,Akzo Nobel NV,direct,US0101995035,US:AKZOY,3124,,,,True
+eu,62005TJ0101,,2007-12-12,party,BASF AG,direct,DE000BASF111,LSE:0BFA;XETRA:BAS;US:BFFAF,,,,,True
+eu,62005TJ0101,,2007-12-12,party,UCB SA,direct,US:UCBJF,US:UCBJF,,,,,True
+eu,62005TJ0036,,2007-09-12,party,Coats Holdings Ltd,direct,US:CGGGF,US:CGGGF,,,,,True
+eu,62005TJ0041,,2011-10-12,party,"Alliance One International, Inc",direct,US74737V2051,US:PYYX;US:AOI,,,,,True
+eu,62005TJ0342,,2007-05-23,party,Henkel KGaA,direct,US:HELKF,US:HELKF,,,,,True
+eu,62005TJ0053,,2007-01-16,party,"Calavo Growers, Inc",direct,US1282461052,US:CVGW,,,,,True
+eu,62005TJ0460,,2007-10-10,party,Bang & Olufsen A/S,direct,US:BGOUF,US:BGOUF,,,,,True
+eu,62005TJ0239,,2007-05-15,party,The Black & Decker Corporation,direct,US:BDK,US:BDK,,,,,True
+eu,62005TJ0190,,2007-06-12,party,The Sherwin-Williams Company,direct,US8243481061,US:SHW,89800,,,,True
+eu,62005TJ0241,,2007-05-23,party,The Procter & Gamble Company,direct,US7427181091,US:PG,80424,,,,True
+eu,62005TJ0020,,2010-05-19,party,Outokumpu Oyj,direct,US:OUTFF,US:OUTFF,,,,,True
+eu,62006TJ0054,,2011-11-16,party,Kendrion NV,direct,NL0000852531,LSE:0G68;AS:KENDR,,,,,True
+eu,62006TJ0303(01),,2014-11-25,party,UniCredit SpA,direct,US:UNCFF,US:UNCFF,,,,,True
+eu,62006TJ0155,,2010-09-09,party,Tomra Systems ASA,direct,US:TMRAF,US:TMRAF,,,,,True
+eu,62006TJ0065,,2012-03-06,party,FLSmidth & Co. A/S,direct,US3437931054,US:FLIDY,1433087,,,,True
+eu,62006TJ0360,,2012-09-27,party,Heijmans NV,direct,NL0009269109,LSE:0M6I;AS:HEIJM,,,,,True
+eu,62006TJ0385,,2011-03-24,party,Aalberts Industries NV,direct,NL0000852564,LSE:0NX1;AS:AALB,,,,,True
+eu,62006TJ0330,,2008-06-10,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62006TJ0059,,2011-11-16,party,Low & Bonar plc,direct,GB0005363014,LSE:LWB,,,,,True
+eu,62006TJ0146,,2008-02-13,party,Sanofi,direct,US80105N1054,US:SNY,1121404,,,,True
+eu,62006TJ0197,,2011-06-16,party,FMC Corp,direct,US3024913036,US:FMC,37785,,,,True
+eu,62006TJ0025,,2011-09-09,party,"Alliance One International, Inc",direct,US74737V2051,US:PYYX;US:AOI,,,,,True
+eu,62006TJ0378,,2011-03-24,party,IMI plc,direct,GB00BGLP8L22,LSE:IMI;US:IMIAF,,,,,True
+eu,62006TJ0325,,2008-09-10,party,Boston Scientific Ltd,direct,US1011371077,US:BSX,885725,,,,True
+eu,62006TJ0045,,2008-09-24,party,Reliance Industries Ltd,direct,US7594701077,LSE:RIGD;US:RLNIY,,,,,True
+eu,62006TJ0053,,2012-03-06,party,UPM-Kymmene Oyj,direct,US:UPMKF,US:UPMKF,,,,,True
+eu,62006TJ0277,,2009-05-07,party,"Omnicare, Inc",direct,US:OCR,US:OCR,,,,,True
+eu,62006TJ0070,,2008-07-09,party,Audi AG,direct,DE0006757008,XETRA:NSU,,,,,True
+eu,62006TJ0355,,2012-09-27,party,Koninklijke BAM Groep NV,direct,US:KBAGF,US:KBAGF,,,,,True
+eu,62006TJ0175,,2008-06-18,party,The Coca-Cola Company,direct,US1912161007,US:KO,21344,,,,True
+eu,62006TJ0186,,2011-06-16,party,Solvay SA,direct,US:SVYSF,US:SVYSF,930826,,,,True
+eu,62007TJ0421,,2011-12-08,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62007TJ0342,,2010-07-06,party,Ryanair Holdings plc,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62007TJ0141,,2011-07-13,party,United Technologies Corporation,direct,US9130171096,US:UTX,,,,,True
+eu,62007TJ0133,,2011-07-12,party,Mitsubishi Electric Corp,direct,US:MIELF,US:MIELF,,,,,True
+eu,62007TJ0486,,2011-03-22,party,Ford Motor Company,direct,US3453708600,US:F,37996,,,,True
+eu,62007TJ0240,,2011-06-16,party,Heineken NV,direct,US4230123014,US:HEINY,,,,,True
+eu,62007TJ0067,,2008-12-02,party,Ford Motor Company,direct,US3453708600,US:F,37996,,,,True
+eu,62007TJ0138,,2011-07-13,party,Schindler Holding Ltd,direct,US:SHLAF,US:SHLAF,1655190,,,,True
+eu,62007TJ0113,,2011-07-12,party,Toshiba Corp,direct,US:TOSBF,US:TOSBF,,,,,True
+eu,62007TJ0132,,2011-07-12,party,Fuji Electric Co. Ltd,direct,JP3820000002,US:FELTF,,,,,True
+eu,62007TJ0423,,2011-05-19,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62007TJ0039,,2011-07-13,party,Eni SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62007TJ0174,,2009-01-28,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62007TJ0110,,2011-03-03,party,Siemens AG,direct,AS:SIA,AS:SIA,,,,,True
+eu,62007TJ0117,,2011-03-03,party,Areva,direct,US:ARVCF,US:ARVCF,,,,,True
+eu,62007TJ0117,,2011-03-03,party,Alstom,direct,FR0010220475,PA:ALO;US:AOMFF,1062066,,,,True
+eu,62007TJ0442,,2011-09-29,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62007TJ0439,,2012-06-27,party,Coats Holdings Ltd,direct,US:CGGGF,US:CGGGF,,,,,True
+eu,62007TJ0106,,2008-09-10,party,Alcon Inc,direct,US:ACL,US:ACL,,,,,True
+eu,62007TJ0136,,2008-12-09,party,Colgate-Palmolive Company,direct,US1941621039,US:CL,21665,,,,True
+eu,62007TJ0167,,2011-04-13,party,Far Eastern New Century Corp,direct,TW0001402006,TW:1402,,,,,True
+eu,62007TJ0042,,2011-07-13,party,The Dow Chemical Company,direct,US:DOW_old,US:DOW_old,,,,,True
+eu,62007TJ0460,,2010-01-20,party,Nokia Oyj,direct,FI0009000681,LSE:0HAF,,,,,True
+eu,62007TJ0128,,2008-03-12,party,Suez,direct,US:SZEZY,US:SZEZY,,,,,True
+eu,62007TJ0366,,2010-09-13,party,The Procter & Gamble Company,direct,US7427181091,US:PG,80424,,,,True
+eu,62007TJ0059,,2011-07-13,party,Polimeri Europa SpA,B2,IT0003132476,LSE:0N9S;US:EIPAF,,,,,True
+eu,62007TJ0184,,2008-11-26,party,"Avon Products, Inc",direct,US0543031027,US:AVP,,,,,True
+eu,62007TJ0421(01),,2015-09-18,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62007TJ0212,,2008-12-02,party,"Harman International Industries, Inc",direct,US:HAR,US:HAR,,,,,True
+eu,62008TJ0346,,2010-12-17,party,Chocoladefabriken Lindt & Sprüngli AG,direct,US:COCXF,US:COCXF,,,,,True
+eu,62008TJ0395,,2010-12-17,party,Chocoladefabriken Lindt & Sprüngli AG,direct,US:COCXF,US:COCXF,,,,,True
+eu,62008TJ0240,,2009-07-08,party,The Procter & Gamble Company,direct,US7427181091,US:PG,80424,,,,True
+eu,62008TJ0070,,2010-09-09,party,Axis AB,direct,US:AXSAF,US:AXSAF,,,,,True
+eu,62008TJ0167,,2012-06-27,party,Microsoft Corp,direct,US5949181045,US:MSFT,789019,,,,True
+eu,62008TJ0399,,2009-11-19,party,Clearwire Corp,direct,US:CLWR,US:CLWR,,,,,True
+eu,62008TJ0337,,2010-12-17,party,Chocoladefabriken Lindt & Sprüngli AG,direct,US:COCXF,US:COCXF,,,,,True
+eu,62008TJ0412,,2009-12-15,party,"Trubion Pharmaceuticals, Inc",direct,US:TRBN,US:TRBN,,,,,True
+eu,62008TJ0149,,2010-09-13,party,Abbott Laboratories,direct,US0028241000,US:ABT,1800,,,,True
+eu,62008TJ0120,,2011-09-20,party,"Arch Chemicals, Inc",direct,US:ARJ,US:ARJ,,,,,True
+eu,62008TJ0304,,2012-07-10,party,Smurfit Kappa Group plc,direct,US:SMFTF,US:SMFTF,,,,,True
+eu,62008TJ0587,,2013-03-14,party,"Fresh Del Monte Produce, Inc",direct,KYG367381053,US:DMC;US:FDP,,,,,True
+eu,62008TJ0487,,2010-06-16,party,Kureha Corp,direct,US:KURCF,US:KURCF,,,,,True
+eu,62008TJ0084,,2011-04-07,party,Intesa Sanpaolo SpA,direct,IT0000072618,LSE:0HBC,,,,,True
+eu,62008TJ0103,,2012-12-13,party,Eni SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62008TJ0588,,2013-03-14,party,"Dole Food Company, Inc",direct,US:DOLE1,US:DOLE1,,,,,True
+eu,62008TJ0077,,2012-02-02,party,The Dow Chemical Company,direct,US:DOW_old,US:DOW_old,,,,,True
+eu,62008TJ0336,,2010-12-17,party,Chocoladefabriken Lindt & Sprüngli AG,direct,US:COCXF,US:COCXF,,,,,True
+eu,62008TJ0558,,2014-12-12,party,Eni SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62008TJ0543,,2014-07-11,party,RWE AG,direct,US:RWE,US:RWE,,,,,True
+eu,62008TJ0570,,2013-11-12,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62008TJ0508,,2011-10-06,party,Bang & Olufsen A/S,direct,US:BGOUF,US:BGOUF,,,,,True
+eu,62008TJ0076,,2012-02-02,party,Company,direct,US:LLC,US:LLC,,,,,True
+eu,62008TJ0541,,2014-07-11,party,Sasol,direct,US8038663006,US:SSL,314590,,,,True
+eu,62008TJ0479,,2011-09-29,party,adidas AG,direct,DE000A1EWWW0,XETRA:ADS;US:ADDDF,,,,,True
+eu,62008TJ0494,,2010-12-10,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62008TJ0111,,2012-05-24,party,"MasterCard, Inc",direct,US57636Q1040,US:MA,1141391,,,,True
+eu,62008TJ0344,,2012-05-22,party,EnBW Energie Baden-Württemberg AG,direct,DE0005220008,LSE:0IHQ;XETRA:EBK,,,,,True
+eu,62008TJ0536,,2013-09-13,party,Huvis Corp,direct,KR7079980009,KO:079980,,,,,True
+eu,62008TJ0335,,2010-07-01,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62009TJ0135,,2012-11-14,party,Nexans SA,direct,FR0000044448,LSE:0IGF;PA:NEX,,,,,True
+eu,62009TJ0146(01),,2016-07-14,party,Parker-Hannifin Corp,direct,US7010941042,US:PH,76334,,,,True
+eu,62009TJ0331,,2010-12-15,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62009TJ0419,,2011-03-24,party,Cybergun SA,direct,FR0014004QR6,PA:ALIBR;PA:ALCYB,,,,,True
+eu,62009TJ0123,,2012-03-28,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62009TJ0517,,2014-11-27,party,Alstom,direct,FR0010220475,PA:ALO;US:AOMFF,1062066,,,,True
+eu,62009TJ0497,,2010-12-16,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62009TJ0286,,2014-06-12,party,Intel Corp,direct,US4581401001,US:INTC,50863,,,,True
+eu,62009TJ0371,,2012-05-22,party,"Retractable Technologies, Inc",direct,US76129W1053,US:RVP,946563,,,,True
+eu,62009TJ0063,,2012-03-21,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62009TJ0170,,2012-10-10,party,Shanghai Prime Machinery Co. Ltd,direct,CNE100000445,HK:2345,,,,,True
+eu,62009TJ0503,,2011-03-24,party,Cybergun SA,direct,FR0014004QR6,PA:ALIBR;PA:ALCYB,,,,,True
+eu,62009TJ0370,,2012-06-29,party,GDF Suez SA,direct,PA:GSZ,PA:GSZ,,,,,True
+eu,62009TJ0318,,2011-07-06,party,Audi AG,direct,US:AUDVF,US:AUDVF,,,,,True
+eu,62009TJ0318,,2011-07-06,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62009TJ0289,,2011-09-09,party,"Omnicare, Inc",direct,US:OCR,US:OCR,,,,,True
+eu,62009TJ0384,,2014-01-23,party,SKW Stahl-Metallurgie Holding AG,direct,DE000SKWM021,XETRA:SK1A,,,,,True
+eu,62009TJ0519,,2014-05-21,party,Toshiba Corp,direct,US:TOSBF,US:TOSBF,,,,,True
+eu,62009TJ0140,,2012-11-14,party,Prysmian SpA,direct,IT0004176001,LSE:0NUX,,,,,True
+eu,62009TJ0290,,2011-09-09,party,"Omnicare, Inc",direct,US:OCR,US:OCR,,,,,True
+eu,62009TJ0395,,2014-01-23,party,Gigaset AG,direct,LSE:0DLF,LSE:0DLF,,,,,True
+eu,62009TJ0172,,2012-10-10,party,Gem-Year Industrial Co. Ltd,direct,CNE000001QW4,SHG:601002,,,,,True
+eu,62009TJ0360,,2012-06-29,party,E.ON AG,direct,US2687801033,US:EONGY,1136808,,,,True
+eu,62009TJ0146,,2013-05-17,party,Parker-Hannifin Corp,direct,US7010941042,US:PH,76334,,,,True
+eu,62009TJ0524,,2011-09-07,party,Meredith Corp,direct,US5894331017,US:MDP,,,,,True
+eu,62009TJ0147,,2013-05-17,party,Trelleborg AB,direct,US:TBABF,US:TBABF,,,,,True
+eu,62009TJ0425,,2011-10-06,party,Honda Motor Co. Ltd,direct,US4381283088,US:HMC,715153,,,,True
+eu,62009TJ0286(01),,2022-01-26,party,Intel Corporation Inc,direct,US4581401001,US:INTC,50863,,,,True
+eu,62009TJ0286(01)_RES,,2022-01-26,party,Intel Corporation Inc,direct,US4581401001,US:INTC,50863,,,,True
+eu,62010TJ0207,,2018-11-15,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62010TJ0294,,2013-04-11,party,"CBp Carbon Industries, Inc",direct,US:CBPJ,US:CBPJ,,,,,True
+eu,62010TJ0208,,2011-07-07,party,"Cree, Inc",direct,US9778521024,US:CREE;US:WOLF_old2,,,,,True
+eu,62010TJ0172,,2012-03-09,party,Colas,direct,FR0000121634,PA:RE,,,,,True
+eu,62010TJ0314,,2012-06-28,party,"Constellation Brands, Inc",direct,US21036P1084,US:STZ,16918,,,,True
+eu,62010TJ0372,,2012-06-27,party,Bolloré,direct,US:BOIVF,US:BOIVF,,,,,True
+eu,62010TJ0561,,2011-11-22,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62010TJ0363,,2011-11-15,party,Abbott Laboratories,direct,US0028241000,US:ABT,1800,,,,True
+eu,62010TJ0047,,2015-07-15,party,Akzo Nobel NV,direct,US0101995035,US:AKZOY,3124,,,,True
+eu,62010TJ0432,,2013-10-16,party,Vivendi,direct,US:VVVNF,US:VVVNF,,,,,True
+eu,62010TJ0029,,2012-03-02,party,ING Groep NV,direct,US4568371037,US:ING,1039765,,,,True
+eu,62010TJ0334,,2012-07-12,party,Leifheit AG,direct,DE0006464506,LSE:0F2Z;XETRA:LEI,,,,,True
+eu,62010TJ0378,,2013-09-16,party,Masco Corp,direct,US5745991068,US:MAS,62996,,,,True
+eu,62010TJ0200,,2013-09-16,party,Avery Dennison Corp,direct,US0536111091,US:AVY,8818,,,,True
+eu,62010TJ0045,,2015-07-15,party,GEA Group AG,direct,DE0006602006,LSE:0MPJ;XETRA:G1A,,,,,True
+eu,62010TJ0189,,2015-07-15,party,GEA Group AG,direct,DE0006602006,LSE:0MPJ;XETRA:G1A,,,,,True
+eu,62010TJ0221,,2012-03-08,party,"Iberdrola, SA",direct,US4507371015,US:IBDRY;US:IBDSF,,,,,True
+eu,62010TJ0158,,2012-05-08,party,The Dow Chemical Company,direct,US:DOW_old,US:DOW_old,,,,,True
+eu,62010TJ0227,,2018-11-15,party,"Banco Santander, SA",direct,XETRA:BCDRF,XETRA:BCDRF,,,,,True
+eu,62011TJ0451,,2013-01-15,party,"Gigabyte Technology Co., Ltd",direct,TW0002376001,TW:2376,,,,,True
+eu,62011TJ0485,,2015-07-15,party,Akzo Nobel NV,direct,US0101995035,US:AKZOY,3124,,,,True
+eu,62011TJ0135,,2012-07-10,party,The Clorox Company,direct,US1890541097,US:CLX,21076,,,,True
+eu,62011TJ0302,,2014-03-14,party,HeidelbergCement AG,direct,DE0006047004,XETRA:HEI;US:HLBZF,,,,,True
+eu,62011TJ0062,,2015-12-16,party,Air France-KLM,direct,US0091191082,US:AFLYY,,,,,True
+eu,62011TJ0009,,2015-12-16,party,Air Canada,direct,US:ACDVF,US:ACDVF,,,,,True
+eu,62011TJ0038,,2015-12-16,party,Cathay Pacific Airways Ltd,direct,HK0293001514,HK:0293;HK:293;US:CPCAF,,,,,True
+eu,62011TJ0470,,2015-04-29,party,Total SA,direct,PA:FPNV,PA:FPNV,,,,,True
+eu,62011TJ0091,,2014-02-27,party,InnoLux Corp,direct,TW0003481008,TW:3481,,,,,True
+eu,62011TJ0539,,2014-03-25,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62011TJ0544,,2013-01-16,party,Spectrum Brands  Ltd,direct,US84790A1051,US:SPB,109177,,,,True
+eu,62011TJ0128,,2014-02-27,party,LG Display Co. Ltd,direct,US50186V1026,US:LPL,1290109,,,,True
+eu,62011TJ0435,,2012-05-02,party,Universal Display Corp,direct,US91347P1057,US:OLED,1005284,,,,True
+eu,62011TJ0399,,2014-11-07,party,"Banco Santander, SA",direct,US:SAN-PA,US:SAN-PA,,,,,True
+eu,62011TJ0043,,2015-12-16,party,Singapore Airlines Ltd,direct,SG1V61937297,US:SINGF,,,,,True
+eu,62011TJ0599,,2014-05-21,party,Eni SpA,direct,US26874R1086,US:E,1002242,,,,True
+eu,62011TJ0647,,2014-04-29,party,Asos plc,direct,US:ASOMF,US:ASOMF,,,,,True
+eu,62011TJ0467,,2013-12-10,party,Colgate-Palmolive Company,direct,US1941621039,US:CL,21665,,,,True
+eu,62011TJ0293,,2014-03-14,party,Holcim  AG,direct,US:HCMLF,US:HCMLF,,,,,True
+eu,62011TJ0293,,2014-03-14,party,Holcim Ltd,direct,US:HCMLF,US:HCMLF,,,,,True
+eu,62011TJ0516,,2014-09-09,party,"MasterCard, Inc",direct,US57636Q1040,US:MA,1141391,,,,True
+eu,62011TJ0046,,2015-12-16,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62011TJ0292,,2014-03-14,party,Cemex SAB. de CV,direct,US1512908898,US:CX,1076378,,,,True
+eu,62011TJ0515,,2013-06-06,party,"Delphi Technologies, Inc",direct,JE00BD85SC56,US:DLPH,,,,,True
+eu,62011TJ0605,,2014-12-10,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62011TJ0512,,2014-11-25,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62011TJ0223,,2014-07-15,party,Siemens AG,direct,AS:SIA,AS:SIA,,,,,True
+eu,62011TJ0399(01),,2018-11-15,party,"Banco Santander, SA",direct,XETRA:BCDRF,XETRA:BCDRF,,,,,True
+eu,62011TJ0388,,2019-04-10,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62011TJ0388_RES,,2019-04-10,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62012TJ0079,,2013-12-11,party,"Cisco Systems, Inc",direct,US17275R1023,US:CSCO,858877,,,,True
+eu,62012TJ0126,,2013-06-06,party,Interroll Holding AG,direct,US:IRRHF,US:IRRHF,,,,,True
+eu,62012TJ0047,,2014-03-27,party,Intesa Sanpaolo SpA,direct,IT0000072618,LSE:0HBC,,,,,True
+eu,62012TJ0442,,2017-06-01,party,Changmao Biochemical Engineering Co. Ltd,direct,CNE100000106,HK:0954,,,,,True
+eu,62012TJ0500,,2015-02-05,party,Ryanair Ltd,direct,US7835132033,US:RYAAY,1038683,,,,True
+eu,62012TJ0291,,2014-03-25,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62012TJ0493,,2014-09-24,party,Sanofi,direct,US80105N1054,US:SNY,1121404,,,,True
+eu,62012TJ0247,,2014-05-20,party,Argo Group International Holdings Ltd,direct,BMG0464B1072,US:AGII;US:ARGO,,,,,True
+eu,62012TJ0404,,2016-01-19,party,Toshiba Corp,direct,US:TOSBF,US:TOSBF,,,,,True
+eu,62012TJ0317,,2014-09-18,party,Holcim  SA,direct,US:HCMLF,US:HCMLF,,,,,True
+eu,62012TJ0160,,2014-05-14,party,Adler Modemärkte AG,direct,DE000A1H8MU2,XETRA:ADD,,,,,True
+eu,62012TJ0073,,2015-11-18,party,Einhell Germany AG,direct,DE000A40ESU3,XETRA:EIN,,,,,True
+eu,62012TJ0175,,2015-03-09,party,Deutsche Börse AG,direct,US:DBOEF,US:DBOEF,,,,,True
+eu,62012TJ0480,,2014-12-11,party,The Coca-Cola Company,direct,US1912161007,US:KO,21344,,,,True
+eu,62012TJ0409,,2016-01-19,party,Mitsubishi Electric Corp,direct,US:MIELF,US:MIELF,,,,,True
+eu,62012TJ0428,,2013-12-06,party,"Banco Bilbao Vizcaya Argentaria, SA",direct,AS:BBV,AS:BBV,,,,,True
+eu,62012TJ0345,,2015-01-28,party,Akzo Nobel NV,direct,US0101995035,US:AKZOY,3124,,,,True
+eu,62012TJ0251,,2016-02-29,party,"EGL, Inc",direct,KYG3089V1023,HK:6882,,,,,True
+eu,62012TJ0145,,2013-04-25,party,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+eu,62012TJ0444,,2014-10-16,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62012TJ0288,,2014-04-09,party,Company,direct,US:LLC,US:LLC,,,,,True
+eu,62013TJ0068,,2014-01-23,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62013TJ0402,,2014-11-25,party,Orange,direct,US:FNCTF,US:FNCTF,1038143,,,,True
+eu,62013TJ0378,,2015-03-25,party,Apple,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62013TJ0082,,2015-09-09,party,Panasonic Corp,direct,JP3866800000,US:PCRFF,,,,,True
+eu,62013TJ0597,,2015-10-23,party,Calida Holding AG,direct,CH0126639464,SW:CALN,,,,,True
+eu,62013TJ0472,,2016-09-08,party,H. Lundbeck A/S,direct,DK0010287234,US:HLUKF,,,,,True
+eu,62013TJ0308,,2014-11-18,party,"Repsol, SA",direct,US76026T2050,US:REPYY,,,,,True
+eu,62013TJ0194,,2017-03-07,party,"United Parcel Service, Inc",direct,US9113121068,US:UPS,1090727,,,,True
+eu,62013TJ0091,,2015-09-09,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62013TJ0470,,2016-09-08,party,Merck KGaA,direct,US:MKGAY,US:MKGAY,,,,,True
+eu,62013TJ0104,,2015-09-09,party,Toshiba Corp,direct,US:TOSBF,US:TOSBF,,,,,True
+eu,62013TJ0425,,2015-11-26,party,Giant  Co. Ltd,direct,US3745033080,US:GGLT,,,,,True
+eu,62013TJ0609,,2015-01-29,party,"Blackrock, Inc",direct,US09290D1019,US:BLK,2012383,,,,True
+eu,62013TJ0084,,2015-09-09,party,Samsung SDI Co. Ltd,direct,US7960542030,LSE:0L2T,,,,,True
+eu,62013TJ0700,,2024-05-08,party,"Caixabank, SA",direct,ES0140609019,LSE:0ILK,,,,,True
+eu,62014TJ0411,,2016-02-24,party,The Coca-Cola Company,direct,US1912161007,US:KO,21344,,,,True
+eu,62014TJ0216,,2015-04-28,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62014TJ0431,,2015-10-22,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62014TJ0321,,2015-09-10,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62014TJ0550,,2015-09-17,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62014TJ0059,,2015-01-29,party,"Blackrock, Inc",direct,US09290D1019,US:BLK,2012383,,,,True
+eu,62014TJ0463,,2016-04-27,party,Österreichische Post AG,direct,AT0000APOST4,US:OERCF,,,,,True
+eu,62014TJ0692,,2016-02-25,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62014TJ0479,,2017-02-01,party,Kendrion NV,direct,NL0000852531,LSE:0G68;AS:KENDR,,,,,True
+eu,62014TJ0385,,2015-09-30,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62014TJ0525,,2015-12-08,party,Compagnie générale des établissements Michelin,direct,XETRA:MCH,XETRA:MCH,,,,,True
+eu,62014TJ0577,,2017-01-10,party,Gascogne,direct,FR0000124414,PA:ALBI,,,,,True
+eu,62014TJ0811,,2017-02-17,party,Unilever NV,direct,US9047678035,US:UL,217410,,,,True
+eu,62014TJ0671,,2017-09-12,party,Bayerische Motoren Werke AG,direct,US:BMWKY,US:BMWKY,,,,,True
+eu,62014TJ0725,,2017-02-01,party,Aalberts Industries NV,direct,NL0000852564,LSE:0NX1;AS:AALB,,,,,True
+eu,62014TJ0102,,2015-05-13,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62014TJ0631,,2015-07-16,party,Roland SE,direct,US:RLDCF,US:RLDCF,,,,,True
+eu,62014TJ0076,,2016-09-15,party,"Morningstar, Inc",direct,US6177001095,US:MORN,1289419,,,,True
+eu,62014TJ0071,,2015-05-19,party,Swatch AG,direct,US:SWGAF,US:SWGAF,,,,,True
+eu,62014TJ0758,,2016-12-15,party,Infineon Technologies AG,direct,US45662N1037,US:IFNNY,1107457,,,,True
+eu,62014TJ0783,,2017-02-16,party,SolarWorld AG,direct,LSE:0QJC,LSE:0QJC,,,,,True
+eu,62014TJ0187,,2015-10-07,party,Sonova Holding AG,direct,US:SONVF,US:SONVF,,,,,True
+eu,62014TJ0043,,2014-12-12,party,"Heidrick & Struggles International, Inc",direct,US4228191023,US:HSII,,,,,True
+eu,62014TJ0762,,2016-12-15,party,Koninklijke Philips NV,direct,US5004723038,US:PHG,313216,,,,True
+eu,62014TJ0145,,2015-05-21,party,adidas AG,direct,DE000A1EWWW0,XETRA:ADS;US:ADDDF,,,,,True
+eu,62014TJ0445,,2018-07-12,party,ABB Ltd,direct,CH0012221716,SW:ABBN;US:ABLZF,1091587,,,,True
+eu,62014TJ0758(01),,2020-07-08,party,Infineon Technologies AG,direct,US45662N1037,US:IFNNY,1107457,,,,True
+eu,62014TJ0447,,2018-07-12,party,"NKT A/S, formerly NKT Holding A/S",direct,US:NRKBF,US:NRKBF,,,,,True
+eu,62014TJ0446,,2018-07-12,party,Taihan Electric Wire,direct,KR7001440007,KO:001440,,,,,True
+eu,62014TJ0128,,2018-10-04,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62014TJ0444,,2018-07-12,party,Furukawa Electric Co. Ltd,direct,JP3827200001,US:FUWAF,,,,,True
+eu,62014TJ0450,,2018-07-12,party,Sumitomo Electric Industries Ltd,direct,US8656172033,US:SMTOY,95227,,,,True
+eu,62014TJ0448,,2018-07-12,party,Hitachi Metals Ltd,direct,US:HMTLF,US:HMTLF,,,,,True
+eu,62014TJ0449,,2018-07-12,party,Nexans,direct,FR0000044448,LSE:0IGF;PA:NEX,,,,,True
+eu,62014TJ0475,,2018-07-12,party,Prysmian SpA,direct,IT0004176001,LSE:0NUX,,,,,True
+eu,62014TJ0419,,2018-07-12,party,"The Goldman Sachs Group, Inc",direct,US38141G1040,US:GS,886982,,,,True
+eu,62014TJ0827,,2018-12-13,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62014TJ0451,,2018-07-12,party,Fujikura Ltd,direct,US:FKURF,US:FKURF,2043424,,,,True
+eu,62014TJ0758(01)_INF,,2020-07-08,party,Infineon Technologies AG,direct,US45662N1037,US:IFNNY,1107457,,,,True
+eu,62015TJ0622,,2017-04-27,party,Deere & Company,direct,US2441991054,US:DE,315189,,,,True
+eu,62015TJ0013,,2017-06-27,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62015TJ0529,,2016-12-15,party,Intesa Sanpaolo SpA,direct,IT0000072618,LSE:0HBC,,,,,True
+eu,62015TJ0350,,2016-10-11,party,Perry Ellis International Group Holdings Ltd,direct,US2888531041,US:PERY,,,,,True
+eu,62015TJ0159,,2016-09-09,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62015TJ0721,,2017-04-27,party,BASF SE,direct,DE000BASF111,LSE:0BFA;XETRA:BAS;US:BFFAF,,,,,True
+eu,62015TJ0210,,2017-03-28,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62015TJ0678,,2016-12-15,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62015TJ0451,,2017-09-07,party,AlzChem AG,direct,DE000A2YNT30,LSE:0ACT;XETRA:ACT,,,,,True
+eu,62015TJ0491,,2016-07-14,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62015TJ0214,,2017-09-21,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62015TJ0129,,2016-09-28,party,Intesa Sanpaolo SpA,direct,IT0000072618,LSE:0HBC,,,,,True
+eu,62015TJ0479,,2016-09-14,party,Lotte Co. Ltd,direct,KR7004990008,KO:004990,,,,,True
+eu,62015TJ0238,,2017-09-21,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62015TJ0675,,2018-04-23,party,Shanxi Taigang Stainless Steel Co. Ltd,direct,CNE000000WM5,SHE:000825,,,,,True
+eu,62015TJ0182_RES,,2019-04-09,party,Sopra Steria Group SA,direct,US:SPSAF,US:SPSAF,,,,,True
+eu,62015TJ0284,,2018-12-13,party,AlzChem AG,direct,DE000A2YNT30,LSE:0ACT;XETRA:ACT,,,,,True
+eu,62015TJ0339,,2018-04-16,party,Polski Koncern Naftowy Orlen SA,direct,PLPKN0000018,LSE:0FMN,,,,,True
+eu,62015TJ0537,,2018-06-26,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62015TJ0182,,2019-04-09,party,Sopra Steria Group SA,direct,US:SPSAF,US:SPSAF,,,,,True
+eu,62015TJ0492,,2019-04-12,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62015TJ0530,,2019-07-11,party,Huhtamäki Oyj,direct,US:HOYFF,US:HOYFF,,,,,True
+eu,62015TJ0762,,2019-07-12,party,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+eu,62015TJ0530_INF,,2019-07-11,party,Huhtamäki Oyj,direct,US:HOYFF,US:HOYFF,,,,,True
+eu,62015TJ0492_RES,,2019-04-12,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62015TJ0762_RES,,2019-07-12,party,Sony Corporation,direct,US8356993076,US:SONY,313838,,,,True
+eu,62015TJ0252,,2023-09-27,party,"Ferrovial, SA",direct,US:FERVF,US:FERVF,,,,,True
+eu,62015TJ0256_INF,,2023-09-27,party,"Iberdrola, SA",direct,US4507371015,US:IBDRY;US:IBDSF,,,,,True
+eu,62015TJ0256,,2023-09-27,party,"Iberdrola, SA",direct,US4507371015,US:IBDRY;US:IBDSF,,,,,True
+eu,62015TJ0252_INF,,2023-09-27,party,"Ferrovial, SA",direct,US:FERVF,US:FERVF,,,,,True
+eu,62016TJ0104,,2017-03-09,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62016TJ0132,,2017-05-05,party,"PayPal, Inc",direct,US70450Y1038,US:PYPL,1633917,,,,True
+eu,62016TJ0083,,2017-09-26,party,Banca Monte dei Paschi di Siena SpA,direct,US:BMDPF,US:BMDPF,1002788,,,,True
+eu,62016TJ0479,,2017-06-28,party,Colgate-Palmolive Co,direct,US1941621039,US:CL,21665,,,,True
+eu,62016TJ0659,,2017-06-14,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62016TJ0025,,2017-05-04,party,Haw Par Corp. Ltd,direct,US:HAWPF,US:HAWPF,,,,,True
+eu,62016TJ0650,,2017-07-13,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62016TJ0184,,2017-10-06,party,NRJ Group,direct,FR0000121691,PA:NRG,,,,,True
+eu,62016TJ0143,,2017-10-04,party,Intesa Sanpaolo SpA,direct,IT0000072618,LSE:0HBC,,,,,True
+eu,62016TJ0359,,2017-07-07,party,Axel Springer SE,direct,DE0005501357,XETRA:SPR;US:AXELF,,,,,True
+eu,62016TJ0084,,2017-09-26,party,Banca Monte dei Paschi di Siena SpA,direct,US:BMDPF,US:BMDPF,1002788,,,,True
+eu,62016TJ0430,,2017-03-22,party,"Intercontinental Exchange Holdings, Inc",direct,US45866F1049,US:ICE,1571949,,,,True
+eu,62016TJ0804,,2018-01-18,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62016TJ0676,,2018-05-15,party,Wirecard AG,direct,US:WRCDF,US:WRCDF,,,,,True
+eu,62016TJ0675,,2018-05-15,party,Wirecard AG,direct,US:WRCDF,US:WRCDF,,,,,True
+eu,62016TJ0062,,2018-09-26,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62016TJ0651,,2018-03-14,party,"Crocs, Inc",direct,US2270461096,US:CROX,1334036,,,,True
+eu,62016TJ0113,,2018-01-30,party,"Arctic Cat, Inc",direct,US:ACAT,US:ACAT,1781726,,,,True
+eu,62016TJ0640,,2018-10-18,party,GEA Group AG,direct,DE0006602006,LSE:0MPJ;XETRA:G1A,,,,,True
+eu,62016TJ0768,,2018-07-13,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62016TJ0387,,2018-10-18,party,Terna - Rete elettrica nazionale SpA,direct,IT0003242622,LSE:0LBM,,,,,True
+eu,62016TJ0403,,2017-11-20,party,Stada Arzneimittel AG,direct,PA:STDAF,PA:STDAF,,,,,True
+eu,62016TJ0712,,2018-05-16,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62016TJ0767,,2017-11-16,party,Nanogate AG,direct,DE000A0JKHC9,XETRA:N7G,,,,,True
+eu,62016TJ0118,,2018-02-20,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62016TJ0061,,2017-12-07,party,The Coca-Cola Company,direct,US1912161007,US:KO,21344,,,,True
+eu,62016TJ0398,,2018-01-16,party,Starbucks Corp,direct,US8552441094,US:SBUX,829224,,,,True
+eu,62016TJ0044,,2018-01-31,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62016TJ0623,,2018-09-19,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62016TJ0333,,2017-12-07,party,Colgate-Palmolive Co,direct,US1941621039,US:CL,21665,,,,True
+eu,62016TJ0332,,2017-12-07,party,Colgate-Palmolive Co,direct,US1941621039,US:CL,21665,,,,True
+eu,62016TJ0799,,2019-03-12,party,Xiaomi Inc,direct,KYG9830T1067,HK:1810;US:XIACF,1748830,,,,True
+eu,62016TJ0818,,2018-05-16,party,"Netflix, Inc",direct,US64110L1061,US:NFLX,1065280,,,,True
+eu,62016TJ0860,,2018-05-15,party,Wirecard AG,direct,US:WRCDF,US:WRCDF,,,,,True
+eu,62016TJ0741,,2019-06-28,party,Changmao Biochemical Engineering Co. Ltd,direct,CNE100000106,HK:0954,,,,,True
+eu,62016TJ0413,,2019-01-16,party,Cham Holding,direct,CH0001931853,SW:CHAM;SW:CPGN,,,,,True
+eu,62016TJ0781_INF,,2021-06-09,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62016TJ0640(01)_INF,,2023-01-25,party,GEA Group AG,direct,DE0006602006,LSE:0MPJ;XETRA:G1A,,,,,True
+eu,62016TJ0781,,2021-06-09,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62016TJ0640(01),,2023-01-25,party,GEA Group AG,direct,DE0006602006,LSE:0MPJ;XETRA:G1A,,,,,True
+eu,62017TJ0164,,2018-10-15,party,Apple,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62017TJ0184,,2018-09-13,party,Leifheit AG,direct,DE0006464506,LSE:0F2Z;XETRA:LEI,,,,,True
+eu,62017TJ0581,,2018-10-16,party,Asics Corporation,direct,US:ASCCF,US:ASCCF,,,,,True
+eu,62017TJ0016,,2018-07-11,party,Freedom,direct,US3563901046,US:FRHC,924805,,,,True
+eu,62017TJ0146,,2018-09-20,party,Mondi AG,direct,US:MNODF,US:MNODF,,,,,True
+eu,62017TJ0104,,2018-09-13,party,Apple Inc,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62017TJ0182,,2018-09-25,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62017TJ0033,,2018-09-25,party,"Amicus Therapeutics, Inc",direct,US03152W1099,US:FOLD,,,,,True
+eu,62017TJ0354,,2018-04-23,party,"Genomic Health, Inc",direct,US37244C1018,US:GHDX,,,,,True
+eu,62017TJ0117,,2019-01-17,party,Proximus SA/NV,direct,US:BGAOF,US:BGAOF,,,,,True
+eu,62017TJ0041,,2018-07-12,party,Lotte Co. Ltd,direct,KR7004990008,KO:004990,,,,,True
+eu,62017TJ0082,,2018-11-21,party,"PepsiCo, Inc",direct,US7134481081,US:PEP,77476,,,,True
+eu,62017TJ0135,,2019-05-06,party,Scor SE,direct,US:SZCRF,US:SZCRF,,,,,True
+eu,62017TJ0261,,2018-10-24,party,Bayer AG,direct,US:BAYZF,US:BAYZF,,,,,True
+eu,62017TJ0046,,2018-12-14,party,TDH Group,direct,VGG870841100,US:PETZ,1684425,,,,True
+eu,62017TJ0665,,2018-12-06,party,China Construction Bank Corp,direct,CNE1000002H1,US:CICHF,,,,,True
+eu,62017TJ0383_INF,,2020-04-02,party,Hansol Paper Co. Ltd,direct,KR7213500002,KO:213500,,,,,True
+eu,62017TJ0649_INF,,2020-05-28,party,"ViaSat, Inc",direct,US92552V1008,US:VSAT,797721,,,,True
+eu,62017TJ0105_RES,,2019-09-24,party,HSBC Holdings plc,direct,US4042804066,US:HSBC,1089113,,,,True
+eu,62017TJ0105,,2019-09-24,party,HSBC Holdings plc,direct,US4042804066,US:HSBC,1089113,,,,True
+eu,62017TJ0342_INF,,2022-03-30,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62017TJ0343_INF,,2022-03-30,party,Cathay Pacific Airways Ltd,direct,HK0293001514,HK:0293;HK:293;US:CPCAF,,,,,True
+eu,62017TJ0834_RES,,2022-02-23,party,"United Parcel Service, Inc",direct,US9113121068,US:UPS,1090727,,,,True
+eu,62017TJ0307,,2019-06-19,party,adidas AG,direct,DE000A1EWWW0,XETRA:ADS;US:ADDDF,,,,,True
+eu,62017TJ0383,,2020-04-02,party,Hansol Paper Co. Ltd,direct,KR7213500002,KO:213500,,,,,True
+eu,62017TJ0734_INF,,2020-03-26,party,"ViaSat, Inc",direct,US92552V1008,US:VSAT,797721,,,,True
+eu,62017TJ0307_RES,,2019-06-19,party,adidas AG,direct,DE000A1EWWW0,XETRA:ADS;US:ADDDF,,,,,True
+eu,62017TJ0762,,2019-03-20,party,Grammer AG,direct,DE0005895403,LSE:0OQX;XETRA:GMM,,,,,True
+eu,62017TJ0371,,2019-04-09,party,"Qualcomm, Inc",direct,US7475251036,US:QCOM,804328,,,,True
+eu,62017TJ0805,,2019-10-03,party,BASF SE,direct,DE000BASF111,LSE:0BFA;XETRA:BAS;US:BFFAF,,,,,True
+eu,62017TJ0806,,2019-10-03,party,BASF SE,direct,DE000BASF111,LSE:0BFA;XETRA:BAS;US:BFFAF,,,,,True
+eu,62017TJ0612,,2021-11-10,party,"Alphabet, Inc",direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62017TJ0734,,2020-03-26,party,"ViaSat, Inc",direct,US92552V1008,US:VSAT,797721,,,,True
+eu,62017TJ0245,,2021-03-10,party,"ViaSat, Inc",direct,US92552V1008,US:VSAT,797721,,,,True
+eu,62017TJ0719,,2021-03-17,party,FMC Corporation,direct,US3024913036,US:FMC,37785,,,,True
+eu,62017TJ0380,,2020-10-05,party,HeidelbergCement AG,direct,DE0006047004,XETRA:HEI;US:HLBZF,,,,,True
+eu,62017TJ0249,,2020-10-05,party,"Casino, Guichard-Perrachon",direct,FR0000125585,LSE:0HB1,,,,,True
+eu,62017TJ0816,,2021-05-12,party,"Amazon.com, Inc",direct,US0231351067,US:AMZN,1018724,,,,True
+eu,62017TJ0343,,2022-03-30,party,Cathay Pacific Airways Ltd,direct,HK0293001514,HK:0293;HK:293;US:CPCAF,,,,,True
+eu,62017TJ0816_RES,,2021-05-12,party,"Amazon.com, Inc",direct,US0231351067,US:AMZN,1018724,,,,True
+eu,62017TJ0719_RES,,2021-03-17,party,FMC Corporation,direct,US3024913036,US:FMC,37785,,,,True
+eu,62017TJ0245_RES,,2021-03-10,party,"ViaSat, Inc",direct,US92552V1008,US:VSAT,797721,,,,True
+eu,62017TJ0649,,2020-05-28,party,"ViaSat, Inc",direct,US92552V1008,US:VSAT,797721,,,,True
+eu,62017TJ0249_RES,,2020-10-05,party,"Casino, Guichard-Perrachon",direct,FR0000125585,LSE:0HB1,,,,,True
+eu,62017TJ0380_RES,,2020-10-05,party,HeidelbergCement AG,direct,DE0006047004,XETRA:HEI;US:HLBZF,,,,,True
+eu,62017TJ0834,,2022-02-23,party,"United Parcel Service, Inc",direct,US9113121068,US:UPS,1090727,,,,True
+eu,62017TJ0340,,2022-03-30,party,Japan Airlines Co. Ltd,direct,JP3705200008,US:JPNRF,,,,,True
+eu,62017TJ0337,,2022-03-30,party,Air France-KLM,direct,US0091191082,US:AFLYY,,,,,True
+eu,62017TJ0342,,2022-03-30,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62017TJ0350,,2022-03-30,party,Singapore Airlines Ltd,direct,SG1V61937297,US:SINGF,,,,,True
+eu,62017TJ0326,,2022-03-30,party,Air Canada,direct,US:ACDVF,US:ACDVF,,,,,True
+eu,62017TJ0326_INF,,2022-03-30,party,Air Canada,direct,US:ACDVF,US:ACDVF,,,,,True
+eu,62017TJ0612_RES,,2021-11-10,party,"Alphabet, Inc",direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62017TJ0337_RES,,2022-03-30,party,Air France-KLM,direct,US0091191082,US:AFLYY,,,,,True
+eu,62017TJ0106,,2023-12-20,party,JPMorgan Chase & Co,direct,US46625H1005,US:JPM,19617,,,,True
+eu,62017TJ0350_RES,,2022-03-30,party,Singapore Airlines Ltd,direct,SG1V61937297,US:SINGF,,,,,True
+eu,62017TJ0106_RES,,2023-12-20,party,JPMorgan Chase & Co,direct,US46625H1005,US:JPM,19617,,,,True
+eu,62017TJ0340_RES,,2022-03-30,party,Japan Airlines Co. Ltd,direct,JP3705200008,US:JPNRF,,,,,True
+eu,62018TJ0377,,2019-06-28,party,"Intercept Pharmaceuticals, Inc",direct,US45845P1084,US:ICPT,,,,,True
+eu,62018TJ0307,,2020-10-15,party,Zhejiang Jiuli Hi-Tech Metals Co. Ltd,direct,CNE100000HX2,SHE:002318,,,,,True
+eu,62018TJ0036,,2018-11-20,party,"Asahi Intecc Co., Ltd",direct,JP3110650003,US:AHICF,,,,,True
+eu,62018TJ0463,,2019-03-12,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62018TJ0459,,2019-02-28,party,Lotte Corp,direct,KR7004990008,KO:004990,,,,,True
+eu,62018TJ0219_RES,,2019-09-24,party,Piaggio & C. SpA,direct,US:PGGCY,US:PGGCY,,,,,True
+eu,62018TJ0219,,2019-09-24,party,Piaggio & C. SpA,direct,US:PGGCY,US:PGGCY,,,,,True
+eu,62018TJ0743,,2019-12-19,party,"Japan Tobacco, Inc",direct,JP3726800000,US:JAPAF,,,,,True
+eu,62018TJ0743_INF,,2019-12-19,party,"Japan Tobacco, Inc",direct,JP3726800000,US:JAPAF,,,,,True
+eu,62018TJ0211,,2019-12-19,party,Vanda Pharmaceuticals Ltd,direct,US9216591084,US:VNDA,1347178,,,,True
+eu,62018TJ0307_INF,,2020-10-15,party,Zhejiang Jiuli Hi-Tech Metals Co. Ltd,direct,CNE100000HX2,SHE:002318,,,,,True
+eu,62018TJ0722,,2020-12-09,party,"Repsol, SA",direct,US76026T2050,US:REPYY,,,,,True
+eu,62018TJ0211_RES,,2019-12-19,party,Vanda Pharmaceuticals Ltd,direct,US9216591084,US:VNDA,1347178,,,,True
+eu,62018TJ0749,,2019-09-24,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62018TJ0639_INF,,2020-12-16,party,SGL Carbon SE,direct,US:SGLFF,US:SGLFF,,,,,True
+eu,62018TJ0150,,2020-09-09,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62018TJ0639,,2020-12-16,party,SGL Carbon SE,direct,US:SGLFF,US:SGLFF,,,,,True
+eu,62018TJ0150_RES,,2020-09-09,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62018TJ0500,,2019-10-03,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62018TJ0132_INF,,2021-06-09,party,Roland SE,direct,US:RLDCF,US:RLDCF,,,,,True
+eu,62018TJ0341,,2021-09-29,party,Nec Corp,direct,US:NIPNF,US:NIPNF,,,,,True
+eu,62018TJ0500_INF,,2019-10-03,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62018TJ0430,,2020-12-16,party,"American Airlines, Inc",direct,US02376R1023,US:AAL,6201,,,,True
+eu,62018TJ0218_INF,,2021-05-19,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62018TJ0604,,2022-09-14,party,"Alphabet, Inc",direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62018TJ0235,,2022-06-15,party,"Qualcomm, Inc",direct,US7475251036,US:QCOM,804328,,,,True
+eu,62018TJ0722_RES,,2020-12-09,party,"Repsol, SA",direct,US76026T2050,US:REPYY,,,,,True
+eu,62018TJ0132,,2021-06-09,party,Roland SE,direct,US:RLDCF,US:RLDCF,,,,,True
+eu,62018TJ0541,,2020-12-16,party,Changmao Biochemical Engineering Co. Ltd,direct,CNE100000106,HK:0954,,,,,True
+eu,62018TJ0616,,2022-02-02,party,Polskie Górnictwo Naftowe i Gazownictwo S.A,direct,US:POGWY,US:POGWY,,,,,True
+eu,62018TJ0541_INF,,2020-12-16,party,Changmao Biochemical Engineering Co. Ltd,direct,CNE100000106,HK:0954,,,,,True
+eu,62018TJ0430_RES,,2020-12-16,party,"American Airlines, Inc",direct,US02376R1023,US:AAL,6201,,,,True
+eu,62018TJ0341_RES,,2021-09-29,party,Nec Corp,direct,US:NIPNF,US:NIPNF,,,,,True
+eu,62018TJ0218,,2021-05-19,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62018TJ0616_RES,,2022-02-02,party,Polskie Górnictwo Naftowe i Gazownictwo S.A,direct,US:POGWY,US:POGWY,,,,,True
+eu,62018TJ0235_RES,,2022-06-15,party,"Qualcomm, Inc",direct,US7475251036,US:QCOM,804328,,,,True
+eu,62018TJ0604_RES,,2022-09-14,party,"Alphabet, Inc",direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62018TJ0218(01)_INF,,2025-04-30,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62018TJ0218(01),,2025-04-30,party,Deutsche Lufthansa AG,direct,US:DLAKF,US:DLAKF,1049724,,,,True
+eu,62019TJ0156_INF,,2020-05-13,party,Koenig & Bauer AG,direct,LSE:0G15,LSE:0G15,,,,,True
+eu,62019TJ0156,,2020-05-13,party,Koenig & Bauer AG,direct,LSE:0G15,LSE:0G15,,,,,True
+eu,62019TJ0049,,2020-05-13,party,"View, Inc",direct,US92671V1061,US:VIEW,,,,,True
+eu,62019TJ0008_INF,,2020-02-13,party,"Repsol, SA",direct,US76026T2050,US:REPYY,,,,,True
+eu,62019TJ0042_INF,,2020-01-29,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62019TJ0049_INF,,2020-05-13,party,"View, Inc",direct,US92671V1061,US:VIEW,,,,,True
+eu,62019TJ0697,,2020-07-08,party,Teva Pharmaceutical Industries Ltd,direct,IL0006290147,US:TEVA,818686,,,,True
+eu,62019TJ0697_INF,,2020-07-08,party,Teva Pharmaceutical Industries Ltd,direct,IL0006290147,US:TEVA,818686,,,,True
+eu,62019TJ0506_INF,,2020-05-28,party,Workspace Group plc,direct,GB00B67G5X01,LSE:WKP,,,,,True
+eu,62019TJ0696_INF,,2020-07-08,party,Teva Pharmaceutical Industries Ltd,direct,IL0006290147,US:TEVA,818686,,,,True
+eu,62019TJ0696,,2020-07-08,party,Teva Pharmaceutical Industries Ltd,direct,IL0006290147,US:TEVA,818686,,,,True
+eu,62019TJ0819,,2020-12-09,party,Man,direct,JE00BJ1DLW90,LSE:EMG;US:MNGPF,,,,,True
+eu,62019TJ0819_INF,,2020-12-09,party,Man,direct,JE00BJ1DLW90,LSE:EMG;US:MNGPF,,,,,True
+eu,62019TJ0195_INF,,2022-02-09,party,GEA Group AG,direct,DE0006602006,LSE:0MPJ;XETRA:G1A,,,,,True
+eu,62019TJ0042,,2020-01-29,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62019TJ0663,,2021-04-21,party,"Hasbro, Inc",direct,US4180561072,US:HAS,46080,,,,True
+eu,62019TJ0008,,2020-02-13,party,"Repsol, SA",direct,US76026T2050,US:REPYY,,,,,True
+eu,62019TJ0510_INF,,2021-05-19,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62019TJ0510,,2021-05-19,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62019TJ0610,,2022-01-19,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62019TJ0849,,2022-01-26,party,Leonardo SpA,direct,IT0003856405,LSE:0ONG,,,,,True
+eu,62019TJ0849_RES,,2022-01-26,party,Leonardo SpA,direct,IT0003856405,LSE:0ONG,,,,,True
+eu,62019TJ0233_INF,,2021-10-06,party,Infineon Technologies AG,direct,US45662N1037,US:IFNNY,1107457,,,,True
+eu,62019TJ0506,,2020-05-28,party,Workspace Group plc,direct,GB00B67G5X01,LSE:WKP,,,,,True
+eu,62019TJ0569,,2021-09-29,party,AlzChem Group AG,direct,DE000A2YNT30,XETRA:ACT,,,,,True
+eu,62019TJ0233,,2021-10-06,party,Infineon Technologies AG,direct,US45662N1037,US:IFNNY,1107457,,,,True
+eu,62019TJ0584_INF,,2022-06-22,party,thyssenkrupp AG,direct,DE0007500001,XETRA:TKA;US:TYEKF,,,,,True
+eu,62019TJ0663_RES,,2021-04-21,party,"Hasbro, Inc",direct,US4180561072,US:HAS,46080,,,,True
+eu,62019TJ0399,,2022-02-02,party,Polskie Górnictwo Naftowe i Gazownictwo S.A,direct,US:POGWY,US:POGWY,,,,,True
+eu,62019TJ0359,,2021-09-15,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62019TJ0610_RES,,2022-01-19,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62019TJ0569_RES,,2021-09-29,party,AlzChem Group AG,direct,DE000A2YNT30,XETRA:ACT,,,,,True
+eu,62019TJ0609,,2022-05-18,party,Canon Inc,direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+eu,62019TJ0195,,2022-02-09,party,GEA Group AG,direct,DE0006602006,LSE:0MPJ;XETRA:G1A,,,,,True
+eu,62019TJ0363,,2022-06-08,party,ITV plc,direct,US:ITVPF,US:ITVPF,,,,,True
+eu,62019TJ0609_RES,,2022-05-18,party,Canon Inc,direct,US1380063099,US:CAJPY;US:CAJ,16988,,,,True
+eu,62019TJ0359_RES,,2021-09-15,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62019TJ0584,,2022-06-22,party,thyssenkrupp AG,direct,DE0007500001,XETRA:TKA;US:TYEKF,,,,,True
+eu,62019TJ0399_RES,,2022-02-02,party,Polskie Górnictwo Naftowe i Gazownictwo S.A,direct,US:POGWY,US:POGWY,,,,,True
+eu,62019TJ0334_RES,,2024-09-18,party,Alphabet Inc,direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62019TJ0334,,2024-09-18,party,Alphabet Inc,direct,US02079K3059,US:GOOGL,1652044,,,,True
+eu,62019TJ0671_RES,,2024-09-18,party,"Qualcomm, Inc",direct,US7475251036,US:QCOM,804328,,,,True
+eu,62019TJ0671,,2024-09-18,party,"Qualcomm, Inc",direct,US7475251036,US:QCOM,804328,,,,True
+eu,62019TJ0363_RES,,2022-06-08,party,ITV plc,direct,US:ITVPF,US:ITVPF,,,,,True
+eu,62020TJ0021,,2020-11-18,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62020TJ0025_INF,,2020-11-11,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62020TJ0021_INF,,2020-11-18,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62020TJ0755_INF,,2021-11-10,party,Nissan Motor Co. Ltd,direct,JP3672400003,US:NSANF,,,,,True
+eu,62020TJ0756_INF,,2021-11-10,party,Nissan Motor Co. Ltd,direct,JP3672400003,US:NSANF,,,,,True
+eu,62020TJ0386,,2021-07-07,party,"Micron Technology, Inc",direct,US5951121038,US:MU,723125,,,,True
+eu,62020TJ0071,,2021-03-10,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62020TJ0061,,2021-02-24,party,Sonova AG,direct,US:SONVF,US:SONVF,,,,,True
+eu,62020TJ0071_INF,,2021-03-10,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62020TJ0386_INF,,2021-07-07,party,"Micron Technology, Inc",direct,US5951121038,US:MU,723125,,,,True
+eu,62020TJ0362_INF,,2021-06-30,party,"Acciona, SA",direct,ES0125220311,LSE:0H4K,,,,,True
+eu,62020TJ0025,,2020-11-11,party,Deutsche Post AG,direct,US:DHLGY,US:DHLGY,,,,,True
+eu,62020TJ0061_INF,,2021-02-24,party,Sonova AG,direct,US:SONVF,US:SONVF,,,,,True
+eu,62020TJ0756,,2021-11-10,party,Nissan Motor Co. Ltd,direct,JP3672400003,US:NSANF,,,,,True
+eu,62020TJ0711_INF,,2022-10-05,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62020TJ0655,,2023-11-22,party,Symrise AG,direct,US:SYIEF,US:SYIEF,,,,,True
+eu,62020TJ0362,,2021-06-30,party,"Acciona, SA",direct,ES0125220311,LSE:0H4K,,,,,True
+eu,62020TJ0755,,2021-11-10,party,Nissan Motor Co. Ltd,direct,JP3672400003,US:NSANF,,,,,True
+eu,62020TJ0764,,2024-02-21,party,Anhui Wanwei Updated High-Tech Material Industry Co. Ltd,direct,CNE000000QH7,SHG:600063,,,,,True
+eu,62020TJ0745,,2024-01-31,party,Symphony Environmental Technologies plc,direct,GB0009589168,LSE:SYM,,,,,True
+eu,62020TJ0656,,2023-11-22,party,Symrise AG,direct,US:SYIEF,US:SYIEF,,,,,True
+eu,62020TJ0711,,2022-10-05,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62020TJ0064_RES,,2024-11-13,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62020TJ0655_INF,,2023-11-22,party,Symrise AG,direct,US:SYIEF,US:SYIEF,,,,,True
+eu,62020TJ0745_RES,,2024-01-31,party,Symphony Environmental Technologies plc,direct,GB0009589168,LSE:SYM,,,,,True
+eu,62020TJ0590,,2023-10-18,party,Clariant AG,direct,US:CLZNF,US:CLZNF,,,,,True
+eu,62020TJ0656_INF,,2023-11-22,party,Symrise AG,direct,US:SYIEF,US:SYIEF,,,,,True
+eu,62020TJ0590_RES,,2023-10-18,party,Clariant AG,direct,US:CLZNF,US:CLZNF,,,,,True
+eu,62020TJ0069_RES,,2024-11-13,party,Tele Columbus AG,direct,LSE:0R50,LSE:0R50,,,,,True
+eu,62020TJ0069,,2024-11-13,party,Tele Columbus AG,direct,LSE:0R50,LSE:0R50,,,,,True
+eu,62020TJ0064,,2024-11-13,party,Deutsche Telekom AG,direct,US2515661054,US:DTEGY,946770,,,,True
+eu,62020TJ0764_INF,,2024-02-21,party,Anhui Wanwei Updated High-Tech Material Industry Co. Ltd,direct,CNE000000QH7,SHG:600063,,,,,True
+eu,62020TJ0223,,2024-11-13,party,Orion Oyj,direct,FI0009014377,US:ORINF,,,,,True
+eu,62020TJ0223_RES,,2024-11-13,party,Orion Oyj,direct,FI0009014377,US:ORINF,,,,,True
+eu,62021TJ0310,,2026-03-25,party,Air Canada,direct,US:ACDVF,US:ACDVF,,,,,True
+eu,62021TJ0310_RES,,2026-03-25,party,Air Canada,direct,US:ACDVF,US:ACDVF,,,,,True
+eu,62021TJ0227,,2022-07-13,party,"Illumina, Inc",direct,US4523271090,US:ILMN,1110803,,,,True
+eu,62021TJ0227_RES,,2022-07-13,party,"Illumina, Inc",direct,US4523271090,US:ILMN,1110803,,,,True
+eu,62021TJ0204,,2022-03-09,party,Stryker Corp,direct,US8636671013,US:SYK,310764,,,,True
+eu,62021TJ0277_INF,,2022-03-30,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021TJ0204_INF,,2022-03-09,party,Stryker Corp,direct,US8636671013,US:SYK,310764,,,,True
+eu,62021TJ0280_INF,,2022-03-30,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021TJ0171_INF,,2022-03-02,party,Ubisoft Entertainment,direct,FR0000054470,PA:UBI;US:UBSFF,,,,,True
+eu,62021TJ0278_INF,,2022-03-30,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021TJ0634,,2022-07-13,party,"Rimini Street, Inc",direct,US76674Q1076,US:RMNI,1635282,,,,True
+eu,62021TJ0279_INF,,2022-03-30,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021TJ0237,,2022-05-04,party,"Fidelity National Information Services, Inc",direct,US31620M1062,US:FIS,1136893,,,,True
+eu,62021TJ0741_INF,,2023-02-15,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62021TJ0181_INF,,2022-04-27,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62021TJ0634_INF,,2022-07-13,party,"Rimini Street, Inc",direct,US76674Q1076,US:RMNI,1635282,,,,True
+eu,62021TJ0237_INF,,2022-05-04,party,"Fidelity National Information Services, Inc",direct,US31620M1062,US:FIS,1136893,,,,True
+eu,62021TJ0181,,2022-04-27,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62021TJ0278,,2022-03-30,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021TJ0279,,2022-03-30,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021TJ0623_INF,,2022-12-07,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62021TJ0329,,2022-06-22,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62021TJ0623,,2022-12-07,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62021TJ0277,,2022-03-30,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021TJ0026,,2022-06-08,party,Apple Inc,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62021TJ0280,,2022-03-30,party,Daimler AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62021TJ0026_INF,,2022-06-08,party,Apple Inc,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62021TJ0397_INF,,2023-12-20,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62021TJ0397,,2023-12-20,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62021TJ0329_INF,,2022-06-22,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62021TJ0171,,2022-03-02,party,Ubisoft Entertainment,direct,FR0000054470,PA:UBI;US:UBSFF,,,,,True
+eu,62021TJ0441,,2025-03-26,party,UBS Group AG,direct,CH0244767585,SW:UBSG;US:UBS,1610520,,,,True
+eu,62021TJ0222,,2022-10-12,party,Shopify Inc,direct,CA82509L1076,US:SHOP,1594805,,,,True
+eu,62021TJ0741,,2023-02-15,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62021TJ0074,,2023-10-18,party,Teva Pharmaceutical Industries Ltd,direct,IL0006290147,US:TEVA,818686,,,,True
+eu,62021TJ0074_RES,,2023-10-18,party,Teva Pharmaceutical Industries Ltd,direct,IL0006290147,US:TEVA,818686,,,,True
+eu,62021TJ0396,,2024-07-17,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62021TJ0222_RES,,2022-10-12,party,Shopify Inc,direct,CA82509L1076,US:SHOP,1594805,,,,True
+eu,62021TJ0396_RES,,2024-07-17,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62021TJ0561_EXT,,2024-11-27,party,HSBC Holdings plc,direct,US4042804066,US:HSBC,1089113,,,,True
+eu,62021TJ0561,,2024-11-27,party,HSBC Holdings plc,direct,US4042804066,US:HSBC,1089113,,,,True
+eu,62021TJ0561_RES,,2024-11-27,party,HSBC Holdings plc,direct,US4042804066,US:HSBC,1089113,,,,True
+eu,62021TJ0441_RES,,2025-03-26,party,UBS Group AG,direct,CH0244767585,SW:UBSG;US:UBS,1610520,,,,True
+eu,62021TJ0396_EXT,,2024-07-17,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62021TJ0441_EXT,,2025-03-26,party,UBS Group AG,direct,CH0244767585,SW:UBSG;US:UBS,1610520,,,,True
+eu,62022TJ0175,,2023-03-15,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62022TJ0154_INF,,2023-04-26,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62022TJ0175_INF,,2023-03-15,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62022TJ0153_INF,,2023-04-26,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62022TJ0174_INF,,2023-03-15,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62022TJ0005,,2023-03-22,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62022TJ0204,,2023-02-15,party,"Rimini Street, Inc",direct,US76674Q1076,US:RMNI,1635282,,,,True
+eu,62022TJ0004_INF,,2022-12-21,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62022TJ0004,,2022-12-21,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62022TJ0043_INF,,2022-12-21,party,Sanrio Co. Ltd,direct,US:SNROF,US:SNROF,1584273,,,,True
+eu,62022TJ0174,,2023-03-15,party,Novartis AG,direct,US66987V1098,US:NVS,1114448,,,,True
+eu,62022TJ0210,,2023-09-20,party,The Procter & Gamble Company,direct,US7427181091,US:PG,80424,,,,True
+eu,62022TJ0758_RES,,2024-05-08,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62022TJ0261_INF,,2023-07-12,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62022TJ0005_INF,,2023-03-22,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62022TJ0204_INF,,2023-02-15,party,"Rimini Street, Inc",direct,US76674Q1076,US:RMNI,1635282,,,,True
+eu,62022TJ0453,,2024-11-27,party,BASF SE,direct,DE000BASF111,LSE:0BFA;XETRA:BAS;US:BFFAF,,,,,True
+eu,62022TJ0398_INF,,2024-10-23,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62022TJ0453_INF,,2024-11-27,party,BASF SE,direct,DE000BASF111,LSE:0BFA;XETRA:BAS;US:BFFAF,,,,,True
+eu,62022TJ0398,,2024-10-23,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62022TJ0154,,2023-04-26,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62022TJ0153,,2023-04-26,party,Volkswagen AG,direct,DE0007664005,XETRA:VOW;US:VLKAF,,,,,True
+eu,62022TJ0430_INF,,2024-10-23,party,Nordea Bank Abp,direct,US:NBNKF,US:NBNKF,,,,,True
+eu,62022TJ0186_RES,,2024-06-05,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62022TJ0186,,2024-06-05,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62022TJ0043,,2022-12-21,party,Sanrio Co. Ltd,direct,US:SNROF,US:SNROF,1584273,,,,True
+eu,62022TJ0587,,2024-10-02,party,"Crown Holdings, Inc",direct,US2283681060,US:CCK,1219601,,,,True
+eu,62022TJ0587_RES,,2024-10-02,party,"Crown Holdings, Inc",direct,US2283681060,US:CCK,1219601,,,,True
+eu,62022TJ0356,,2025-03-19,party,"LG Chem, Ltd",direct,KR7051911006,KO:051915,,,,,True
+eu,62022TJ0647_INF,,2024-03-06,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62022TJ0261,,2023-07-12,party,mBank S.A,direct,LSE:0DU3,LSE:0DU3,,,,,True
+eu,62022TJ0019,,2023-11-29,party,Piaggio & C. SpA,direct,US:PGGCY,US:PGGCY,,,,,True
+eu,62022TJ0019_INF,,2023-11-29,party,Piaggio & C. SpA,direct,US:PGGCY,US:PGGCY,,,,,True
+eu,62022TJ0210_INF,,2023-09-20,party,The Procter & Gamble Company,direct,US7427181091,US:PG,80424,,,,True
+eu,62022TJ0757_RES,,2024-05-08,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62022TJ0556,,2024-02-28,party,"House Foods Group, Inc",direct,JP3765400001,US:HOFJF,,,,,True
+eu,62022TJ0647,,2024-03-06,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62022TJ0556_RES,,2024-02-28,party,"House Foods Group, Inc",direct,JP3765400001,US:HOFJF,,,,,True
+eu,62022TJ0181_RES,,2024-10-02,party,"Pharol, SGPS, SA",direct,PTPTC0AM0009,LSE:0FQ8,,,,,True
+eu,62022TJ0182,,2024-06-05,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62022TJ0758,,2024-05-08,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62022TJ0757,,2024-05-08,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62022TJ0420_INF,,2024-07-17,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62022TJ0182_INF,,2024-06-05,party,Deutsche Bank AG,direct,DE0005140008,XETRA:DBK;US:DB,1159508,,,,True
+eu,62022TJ0420,,2024-07-17,party,BNP Paribas,direct,FR0000131104,PA:BNP;US:BNPQF,,,,,True
+eu,62022TJ0589_INF,,2024-10-02,party,"Silgan Holdings, Inc",direct,US8270481091,US:SLGN,849869,,,,True
+eu,62022TJ0181,,2024-10-02,party,"Pharol, SGPS, SA",direct,PTPTC0AM0009,LSE:0FQ8,,,,,True
+eu,62022TJ0589,,2024-10-02,party,"Silgan Holdings, Inc",direct,US8270481091,US:SLGN,849869,,,,True
+eu,62022TJ0356_RES,,2025-03-19,party,"LG Chem, Ltd",direct,KR7051911006,KO:051915,,,,,True
+eu,62022TJ0430,,2024-10-23,party,Nordea Bank Abp,direct,US:NBNKF,US:NBNKF,,,,,True
+eu,62023TJ0593_INF,,2025-06-11,party,Nio Holding Co. Ltd,direct,US62914V1061,US:NIO,1736541,,,,True
+eu,62023TJ1167,,2024-10-23,party,Daimler Truck AG,direct,US:DTGHF,US:DTGHF,,,,,True
+eu,62023TJ1167_INF,,2024-10-23,party,Daimler Truck AG,direct,US:DTGHF,US:DTGHF,,,,,True
+eu,62023TJ0436,,2024-05-08,party,Daimler Truck AG,direct,US:DTGHF,US:DTGHF,,,,,True
+eu,62023TJ0462,,2024-10-23,party,ePlus Inc,direct,US2942681071,US:PLUS,1022408,,,,True
+eu,62023TJ0463_INF,,2024-10-23,party,ePlus Inc,direct,US2942681071,US:PLUS,1022408,,,,True
+eu,62023TJ0462_INF,,2024-10-23,party,ePlus Inc,direct,US2942681071,US:PLUS,1022408,,,,True
+eu,62023TJ0593,,2025-06-11,party,Nio Holding Co. Ltd,direct,US62914V1061,US:NIO,1736541,,,,True
+eu,62023TJ0604_INF,,2024-10-16,party,ePlus Inc,direct,US2942681071,US:PLUS,1022408,,,,True
+eu,62023TJ0604,,2024-10-16,party,ePlus Inc,direct,US2942681071,US:PLUS,1022408,,,,True
+eu,62023TJ0035_INF,,2023-11-15,party,Daimler Truck AG,direct,US:DTGHF,US:DTGHF,,,,,True
+eu,62023TJ0500,,2024-06-05,party,"Enterprise Holdings, Inc",direct,US:ETOLF,US:ETOLF,,,,,True
+eu,62023TJ0598,,2025-06-11,party,Nio Holding Co. Ltd,direct,US62914V1061,US:NIO,1736541,,,,True
+eu,62023TJ1032,,2025-05-21,party,"Airbnb, Inc",direct,US0090661010,US:ABNB,1559720,,,,True
+eu,62023TJ0598_INF,,2025-06-11,party,Nio Holding Co. Ltd,direct,US62914V1061,US:NIO,1736541,,,,True
+eu,62023TJ1032_INF,,2025-05-21,party,"Airbnb, Inc",direct,US0090661010,US:ABNB,1559720,,,,True
+eu,62023TJ0184,,2024-02-28,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62023TJ0035,,2023-11-15,party,Daimler Truck AG,direct,US:DTGHF,US:DTGHF,,,,,True
+eu,62023TJ0499,,2024-06-05,party,"Enterprise Holdings, Inc",direct,US:ETOLF,US:ETOLF,,,,,True
+eu,62023TJ1175,,2025-10-01,party,Siemens Healthineers AG,direct,US:SEMHF,US:SEMHF,1738519,,,,True
+eu,62023TJ0544,,2024-11-06,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62023TJ0312,,2024-06-19,party,"Naturgy Energy Group, SA",direct,ES0116870314,LSE:0NPV,,,,,True
+eu,62023TJ0312_INF,,2024-06-19,party,"Naturgy Energy Group, SA",direct,ES0116870314,LSE:0NPV,,,,,True
+eu,62023TJ0544_INF,,2024-11-06,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62023TJ0184_INF,,2024-02-28,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62023TJ0548_INF,,2024-04-24,party,Daimler Truck AG,direct,US:DTGHF,US:DTGHF,,,,,True
+eu,62023TJ0548,,2024-04-24,party,Daimler Truck AG,direct,US:DTGHF,US:DTGHF,,,,,True
+eu,62023TJ0463,,2024-10-23,party,ePlus Inc,direct,US2942681071,US:PLUS,1022408,,,,True
+eu,62023TJ0036,,2025-05-14,party,The New York Times Company,direct,US6501111073,US:NYT,71691,,,,True
+eu,62023TJ0563,,2025-07-23,party,Pernod Ricard,direct,US:PDRDF,US:PDRDF,,,,,True
+eu,62023TJ0499_INF,,2024-06-05,party,"Enterprise Holdings, Inc",direct,US:ETOLF,US:ETOLF,,,,,True
+eu,62023TJ1096,,2025-03-26,party,Lotus Bakeries,direct,US54569X1072,US:LOTBY,,,,,True
+eu,62023TJ1129,,2025-12-10,party,Intel Corporation Inc,direct,US4581401001,US:INTC,50863,,,,True
+eu,62023TJ1096_INF,,2025-03-26,party,Lotus Bakeries,direct,US54569X1072,US:LOTBY,,,,,True
+eu,62023TJ1129_INF,,2025-12-10,party,Intel Corporation Inc,direct,US4581401001,US:INTC,50863,,,,True
+eu,62023TJ0500_INF,,2024-06-05,party,"Enterprise Holdings, Inc",direct,US:ETOLF,US:ETOLF,,,,,True
+eu,62023TJ0436_INF,,2024-05-08,party,Daimler Truck AG,direct,US:DTGHF,US:DTGHF,,,,,True
+eu,62023TJ0373,,2024-09-04,party,Galenica AG,direct,US:GALNF,US:GALNF,,,,,True
+eu,62023TJ0036_RES,,2025-05-14,party,The New York Times Company,direct,US6501111073,US:NYT,71691,,,,True
+eu,62023TJ0263,,2025-04-30,party,Symrise AG,direct,US:SYIEF,US:SYIEF,,,,,True
+eu,62023TJ0373_INF,,2024-09-04,party,Galenica AG,direct,US:GALNF,US:GALNF,,,,,True
+eu,62023TJ0263_INF,,2025-04-30,party,Symrise AG,direct,US:SYIEF,US:SYIEF,,,,,True
+eu,62023TJ0348_RES,,2025-09-03,party,Zalando SE,direct,US:ZLDSF,US:ZLDSF,,,,,True
+eu,62023TJ0348,,2025-09-03,party,Zalando SE,direct,US:ZLDSF,US:ZLDSF,,,,,True
+eu,62023TJ1097_RES,,2026-06-03,party,Vivendi SE,direct,US:VVVNF,US:VVVNF,,,,,True
+eu,62023TJ1078_RES,,2026-06-03,party,"Meta Platforms, Inc",direct,US30303M1027,US:META;US:FB_old,1326801,,,,True
+eu,62023TJ0563_INF,,2025-07-23,party,Pernod Ricard,direct,US:PDRDF,US:PDRDF,,,,,True
+eu,62023TJ1175_INF,,2025-10-01,party,Siemens Healthineers AG,direct,US:SEMHF,US:SEMHF,1738519,,,,True
+eu,62023TJ1079,,2026-07-08,party,Apple Inc,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62023TJ1078,,2026-06-03,party,"Meta Platforms, Inc",direct,US30303M1027,US:META;US:FB_old,1326801,,,,True
+eu,62023TJ1097,,2026-06-03,party,Vivendi SE,direct,US:VVVNF,US:VVVNF,,,,,True
+eu,62023TJ1079_RES,,2026-07-08,party,Apple Inc,direct,US0378331005,US:AAPL,320193,,,,True
+eu,62023TJ1139,,2026-09-09,party,Booking Holdings Inc,direct,US09857L1089,US:BKNG;US:PCLN_old,1075531,,,,True
+eu,62023TJ1139_RES,,2026-09-09,party,Booking Holdings Inc,direct,US09857L1089,US:BKNG;US:PCLN_old,1075531,,,,True
+eu,62024TJ0393,,2025-07-23,party,"Robertet, Inc",direct,US:RBTEF,US:RBTEF,,,,,True
+eu,62024TJ0393_INF,,2025-07-23,party,"Robertet, Inc",direct,US:RBTEF,US:RBTEF,,,,,True
+eu,62024TJ0013_INF,,2024-11-20,party,Pernod Ricard,direct,US:PDRDF,US:PDRDF,,,,,True
+eu,62024TJ0011_INF,,2024-12-04,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62024TJ0011,,2024-12-04,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62024TJ0030,,2024-12-04,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62024TJ0094,,2025-05-21,party,"Airbnb, Inc",direct,US0090661010,US:ABNB,1559720,,,,True
+eu,62024TJ0094_INF,,2025-05-21,party,"Airbnb, Inc",direct,US0090661010,US:ABNB,1559720,,,,True
+eu,62024TJ0013,,2024-11-20,party,Pernod Ricard,direct,US:PDRDF,US:PDRDF,,,,,True
+eu,62024TJ0135,,2025-05-21,party,"Ty, Inc",direct,KR7363280009,KO:363280,,,,,True
+eu,62024TJ0135_INF,,2025-05-21,party,"Ty, Inc",direct,KR7363280009,KO:363280,,,,,True
+eu,62024TJ0030_INF,,2024-12-04,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62024TJ0565,,2025-10-29,party,"Itron, Inc",direct,US4657411066,US:ITRI,780571,,,,True
+eu,62024TJ0174,,2026-01-21,party,The Goodyear Tire & Rubber Company,direct,US3825501014,US:GT,42582,,,,True
+eu,62024TJ0174_RES,,2026-01-21,party,The Goodyear Tire & Rubber Company,direct,US3825501014,US:GT,42582,,,,True
+eu,62024TJ0565_INF,,2025-10-29,party,"Itron, Inc",direct,US4657411066,US:ITRI,780571,,,,True
+eu,62024TJ0252,,2025-11-12,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62024TJ0252_INF,,2025-11-12,party,"LG Electronics, Inc",direct,US50186Q2021,LSE:LGLD,,,,,True
+eu,62024TJ0491_RES,,2025-10-22,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62024TJ0491,,2025-10-22,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62024TJ0481,,2025-12-10,party,Savencia SA,direct,US:BNGRF,US:BNGRF,,,,,True
+eu,62024TJ0400,,2025-03-19,party,Mercedes-Benz Group AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62024TJ0196,,2025-09-24,party,"Digi International, Inc",direct,US2537981027,US:DGII,854775,,,,True
+eu,62024TJ0400_INF,,2025-03-19,party,Mercedes-Benz Group AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62024TJ0196_INF,,2025-09-24,party,"Digi International, Inc",direct,US2537981027,US:DGII,854775,,,,True
+eu,62024TJ0617,,2025-12-03,party,Nokia Oyj,direct,FI0009000681,LSE:0HAF,,,,,True
+eu,62024TJ0617_INF,,2025-12-03,party,Nokia Oyj,direct,FI0009000681,LSE:0HAF,,,,,True
+eu,62024TJ0591,,2026-07-01,party,Sandoz AG,direct,US7999261008,US:SDZNY,,,,,True
+eu,62024TJ0077_RES,,2026-06-24,party,Dassault Aviation,direct,FR0000121725,US:DUAVF,,,,,True
+eu,62024TJ0077,,2026-06-24,party,Dassault Aviation,direct,FR0000121725,US:DUAVF,,,,,True
+eu,62024TJ0591_INF,,2026-07-01,party,Sandoz AG,direct,US7999261008,US:SDZNY,,,,,True
+eu,62024TJ0523,,2026-11-11,party,Kerry Inc,direct,US:KRYAF,US:KRYAF,,,,,True
+eu,62024TJ0203,,2026-10-07,party,Zalando SE,direct,US:ZLDSF,US:ZLDSF,,,,,True
+eu,62025TJ0043,,2026-01-21,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62025TJ0043_INF,,2026-01-21,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62025TJ0228_INF,,2026-04-22,party,"Crocs, Inc",direct,US2270461096,US:CROX,1334036,,,,True
+eu,62025TJ0228,,2026-04-22,party,"Crocs, Inc",direct,US2270461096,US:CROX,1334036,,,,True
+eu,62025TJ0680,,2026-11-04,party,Mercedes-Benz AG,direct,US:MBGAF,US:MBGAF,1067318,,,,True
+eu,62025TJ0675,,2026-09-02,party,Royal,direct,CNE100000JS8,SHE:002329,,,,,True
+eu,62025TJ0376,,2026-09-02,party,Puma SE,direct,DE0006969603,XETRA:PUM;US:PMMAF,,,,,True
+eu,62025TJ0004,,2026-11-25,party,International,direct,US:SSILF,US:SSILF,,,,,True
