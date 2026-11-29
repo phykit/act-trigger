@@ -6,6 +6,7 @@ Two stages, run as separate invocations so that n* is recorded before any event 
 
   python scripts/moon_t.py nstar   benchmark coverage, reference dispersion D (rule 13), n* -> data/moon_t/nstar.json
   python scripts/moon_t.py run     events, costs, statistics and variants -> results/moon_t_result_<date>.md
+  python scripts/moon_t.py power   on the draft: D and n* for delta 0.25 and 0.30 -> data/moon_t/power.json
 
 Both refuse real data unless prereg/moon_t_prereg.md and data/moon_t/sides.csv exist; `run` also refuses unless
 nstar.json was written against the same specification hash.
@@ -17,7 +18,8 @@ in this script resolves parties):
   inv             ITC investigation number, blank otherwise (bootstrap clusters, rule 14)
   date            decision date, YYYY-MM-DD
   side, name      party side and name as in the source
-  tier            direct | A | B1 | B2 | C (rule 4; direct = the party is itself a listed issuer)
+  tier            direct | A | B1 | B2 | B3 | C (rule 4; direct = the party is itself a listed issuer;
+                  B3 = acquirer of a delisted party, from Wikidata)
   issuer          stable issuer identifier (LEI, CIK or EODHD code); one event per (issuer, day 0), rule 8
   lines           the issuer's lines in rule 7 order, "EXCH:CODE" separated by ";": home-market primary first,
                   then the US line (OTC and ADR included), e.g. "LSE:VOD;US:VOD"
@@ -71,24 +73,25 @@ DELTA = 0.25                                      # operator input 1
 Z_A, Z_B = 1.645, 0.842                           # rule 16
 DRAWS, SEED = 10_000, 20261128                    # rule 14
 ALPHA_FIRST = 0.025                               # rule 15: Moon-T run before Tide
-TIER_RANK = {"direct": 0, "A": 1, "B1": 2, "B2": 3, "C": 4}
+TIER_RANK = {"direct": 0, "A": 1, "B1": 2, "B2": 3, "B3": 4, "C": 5}
 ITC_REVIEW_DAYS = 60
 DATABENTO_FROM = dt.date(2018, 5, 1)
 DATABENTO_CAP = float(os.environ.get("DATABENTO_MAX_USD", "20"))
 NY = ZoneInfo("America/New_York")
 
 # Rule 8a. Fund first; the market's headline index (.INDX) is used for an event whose estimation window the fund
-# does not cover. Codes marked "confirm" are not named in the draft or are unverified EODHD codes: the nstar stage
-# reports what each code returns, and stops if a market with events has neither series.
+# does not cover. Codes marked "confirm" are unverified EODHD codes: scripts/moon_t_sides.py checks every code
+# against EODHD's symbol lists (data/moon_t/bench_check.md), and the nstar stage stops if a market with events has
+# neither series.
 BENCH = {
     "US": ("SPY.US", "GSPC.INDX"),
     "LSE": ("ISF.LSE", "FTSE.INDX"),
     "XETRA": ("EXS1.XETRA", "GDAXI.INDX"),
-    "PA": ("CAC.PA", "FCHI.INDX"),            # confirm: the draft names "CAC 40 ETF" without a code
+    "PA": ("CAC.PA", "FCHI.INDX"),            # Amundi CAC 40 UCITS ETF (draft of 29 November 2026)
     "AS": ("IAEX.AS", "AEX.INDX"),
     "SW": ("CSSMI.SW", "SSMI.INDX"),
     "KO": ("069500.KO", "KS200.INDX"),        # confirm index code
-    "KQ": ("229200.KO", "KQ11.INDX"),         # confirm: the draft names "KOSDAQ 150 ETF" without a code
+    "KQ": ("229200.KO", "KQ11.INDX"),         # KODEX KOSDAQ150, listed 2015 (draft of 29 November 2026); confirm index code
     "TSE": ("1306.TSE", "TOPX.INDX"),         # confirm index code
     "HK": ("2800.HK", "HSI.INDX"),
     "TW": ("0050.TW", "TWII.INDX"),
@@ -150,7 +153,8 @@ def resolve_tiers(s: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
 
 
 def calibration_set() -> set[tuple[str, dt.date]]:
-    """Rule 6: Moon run 4's 37 events and Earth v2's reacting events (both arms); US lines, keyed "CODE.US"."""
+    """Rule 6: Moon run 4's 37 events and every Earth v2 event with a computed window (both arms), whose returns
+    have been reported; US lines, keyed "CODE.US"."""
     if SELFTEST:
         return set()
     cal = set()
@@ -159,7 +163,7 @@ def calibration_set() -> set[tuple[str, dt.date]]:
     cal |= {(f"{t}.US", pd.Timestamp(d).date()) for t, d in zip(m["ticker"], m["date"])}
     for f in EARTH_CAL:
         e = pd.read_csv(f)
-        e = e[e["reacting"].astype(str) == "True"]
+        e = e[e["status"] == "ok"]
         cal |= {(f"{t}.US", pd.Timestamp(d).date()) for t, d in zip(e["ticker"], e["date"])}
     return cal
 
@@ -405,8 +409,13 @@ def load_lines(s: pd.DataFrame) -> tuple[dict[str, Line], dict, dict]:
 
 # ----------------------------------------------------------------------------- stage 1: coverage, D and n*
 
-def stage_nstar() -> None:
-    require_frozen()
+def stage_nstar(power: bool = False) -> None:
+    """With power=True (on the draft, before the freeze): the same D, reported for delta 0.25 and 0.30 in
+    data/moon_t/power.json; nstar.json is not written. Reads control-day returns only, never an event return."""
+    if not power:
+        require_frozen()
+    elif not SIDES.exists():
+        sys.exit("data/moon_t/sides.csv does not exist: run scripts/moon_t_sides.py first")
     s, _ = resolve_tiers(load_sides())
     lines, cover, _ = load_lines(s)
     ev, notes = place_events(s, lines)
@@ -414,7 +423,9 @@ def stage_nstar() -> None:
     missing = sorted(ex for ex in set(ev["exchange"]) if not cover[ex]["fund_rows"] and not cover[ex]["index_rows"])
     if missing:
         NSTAR.with_name("benchmark_coverage.json").write_text(json.dumps(cover, indent=2))
-        sys.exit(f"no rule 8a benchmark series for markets with events: {missing}; see benchmark_coverage.json")
+        if not power:
+            sys.exit(f"no rule 8a benchmark series for markets with events: {missing}; see benchmark_coverage.json")
+        log(f"power: markets without a benchmark series are left out: {missing}")
     vals, seen = [], set()
     for (ln, cik), g in ev.groupby(["line", "cik"]):
         L = lines[ln]
@@ -434,7 +445,20 @@ def stage_nstar() -> None:
     nstar = int(math.ceil(((Z_A + Z_B) * D / DELTA) ** 2)) if np.isfinite(D) else None
     rec = dict(spec_sha256=spec_sha(), computed_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                delta=DELTA, control_days=int(len(v)), D=D, nstar=nstar, events_placed=int(len(ev)),
-               events_by_exchange=ev["exchange"].value_counts().to_dict(), benchmark_coverage=cover, notes=notes)
+               events_by_exchange=ev["exchange"].value_counts().to_dict(),
+               events_by_forum=ev["forum"].value_counts().to_dict(), benchmark_coverage=cover,
+               markets_without_benchmark=missing, notes=notes)
+    if power:
+        rec.pop("nstar")
+        rec["nstar_by_delta"] = {str(d): (int(math.ceil(((Z_A + Z_B) * D / d) ** 2)) if np.isfinite(D) else None)
+                                 for d in (0.25, 0.30)}
+        rec["control_day_reaction_rate"] = float(len(v) / max(len(seen), 1))
+        rec["note"] = ("power analysis on the draft: no event return read. Reacting events needed = n*; placed events "
+                       "times the reaction rate gives the expected reacting count (Earth's rate was about 6 per cent).")
+        out = NSTAR.with_name("power.json")
+        out.write_text(json.dumps(rec, indent=2, default=str))
+        log(f"power: D {D:.4f} on {len(v)} control days; n* {rec['nstar_by_delta']}; events placed {len(ev)} -> {out}")
+        return
     NSTAR.write_text(json.dumps(rec, indent=2, default=str))
     log(f"n* record: D {D:.4f} on {len(v)} control days, n* {nstar} -> {NSTAR}")
 
@@ -547,7 +571,7 @@ def stats(df: pd.DataFrame, by: str = "date", col: str = "SN") -> dict:
     if n == 0:
         return dict(n=0)
     v = ok[col].values.astype(float)
-    k = max(1, math.ceil(0.05 * n))
+    k = max(2, math.ceil(0.05 * n))          # rule 17, as Tide: at least two events removed
     lab = clusters(ok, by)
     return dict(n=n, clusters=int(lab.max() + 1), mean=float(v.mean()), median=float(np.median(v)),
                 trimmed=float(np.sort(v)[:-k].mean()) if n > k else float("nan"), k_trim=k,
@@ -837,6 +861,10 @@ def selftest() -> None:
     results = {}
     for drift in (0.0, 1.0):
         synthetic(drift)
+        if drift == 0.0:
+            stage_nstar(power=True)
+            pw = json.loads(NSTAR.with_name("power.json").read_text())
+            assert pw["nstar_by_delta"]["0.3"] < pw["nstar_by_delta"]["0.25"] and not NSTAR.exists(), "power mode"
         stage_nstar()
         rec = json.loads(NSTAR.read_text())
         assert rec["nstar"] and rec["control_days"] > 100, "n* recorded on control days"
@@ -864,10 +892,12 @@ def main() -> None:
     stage = sys.argv[1] if len(sys.argv) > 1 else ""
     if stage == "nstar":
         stage_nstar()
+    elif stage == "power":
+        stage_nstar(power=True)
     elif stage == "run":
         stage_run()
     else:
-        sys.exit("usage: python scripts/moon_t.py nstar|run   (RULINGS_SELFTEST=1 for the self-test)")
+        sys.exit("usage: python scripts/moon_t.py power|nstar|run   (RULINGS_SELFTEST=1 for the self-test)")
 
 
 if __name__ == "__main__":
