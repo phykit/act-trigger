@@ -25,6 +25,29 @@ from resolver import normalise_v2  # noqa: E402
 OUT = Path("data/eventset"); OUT.mkdir(parents=True, exist_ok=True)
 ASIA = {"KO", "KQ", "TSE", "HK", "TW", "SHG", "SHE"}
 HOLDOUT = "2023-01-01"
+# Home market = the exchange of the issuer's ISIN country (rule 7). Secondary lines (e.g. LSE international order
+# book lines for US companies) are therefore never chosen over the home line.
+HOME = {"US": {"US"}, "GB": {"LSE"}, "JE": {"LSE"}, "GG": {"LSE"}, "IE": {"LSE", "US"}, "DE": {"XETRA"},
+        "FR": {"PA"}, "NL": {"AS"}, "CH": {"SW"}, "KR": {"KO", "KQ"}, "JP": {"TSE"}, "HK": {"HK"}, "KY": {"HK", "US"},
+        "BM": {"HK", "US"}, "TW": {"TW"}, "CN": {"SHG", "SHE", "HK"}}
+
+
+def isin_index():
+    """normalised name -> list of (code, exchange, isin country) from the EODHD lists cached by the ITC probe."""
+    out = {}
+    for f in Path("data/itc").glob("eodhd_*.csv"):
+        try:
+            t = pd.read_csv(f, dtype=str)
+        except Exception:
+            continue
+        if "Type" in t:
+            t = t[t["Type"].fillna("").str.contains("Common Stock|ADR|Depositary|Preferred", case=False)]
+        ex = f.stem.replace("eodhd_", "").replace("_delisted", "")
+        for r in t.itertuples():
+            n, c, i = getattr(r, "Name", None), getattr(r, "Code", None), getattr(r, "Isin", None)
+            if isinstance(n, str) and isinstance(c, str):
+                out.setdefault(normalise_v2(n), []).append((c, ex, i[:2] if isinstance(i, str) and len(i) > 2 else None))
+    return out
 
 
 def rows():
@@ -63,11 +86,15 @@ def day0(date, exchange, published_in):
 
 def main():
     d = rows()
-    idx = ip.listed_index()
+    ip.listed_index()          # ensures the EODHD lists are cached locally
+    idx = isin_index()
     out, stats = [], {"no line on day 0": 0, "short history (16a)": 0}
     for x in d.itertuples():
         cands = idx.get(normalise_v2(x.issuer), []) if isinstance(x.issuer, str) else []
-        lines = [c for c in cands if c[1] != "US"] + [(x.code, x.exchange)] + [c for c in cands if c[1] == "US"]
+        ctry = next((c[2] for c in cands if c[2]), None)
+        home = [(c[0], c[1]) for c in cands if ctry and c[1] in HOME.get(ctry, set())]
+        us = [(c[0], c[1]) for c in cands if c[1] == "US"]
+        lines = home + us + [(x.code, x.exchange)]
         chosen = None
         for code, ex in lines:                       # rule 7: home market first, then US
             if not isinstance(code, str):
@@ -84,7 +111,7 @@ def main():
         if (dt.date.fromisoformat(z) - dt.date.fromisoformat(first)).days < 380:
             stats["short history (16a)"] += 1
             continue
-        out.append(dict(pool=x.pool, issuer=normalise_v2(x.issuer) if isinstance(x.issuer, str) else code,
+        out.append(dict(isin_country=ctry, pool=x.pool, issuer=normalise_v2(x.issuer) if isinstance(x.issuer, str) else code,
                         line=f"{code}.{ex}", exchange=ex, day0=z))
     ip.SPAN_CACHE.write_text(json.dumps(ip.spans))
     e = pd.DataFrame(out)
@@ -97,7 +124,8 @@ def main():
     for p in ("appellate", "itc", "eu"):
         lines.append(f"| {p} | {int((prim.pool == p).sum())} | {int((hold.pool == p).sum())} | {int((e.pool == p).sum())} |")
     lines += [f"| **All** | **{len(prim)}** | **{len(hold)}** | **{len(e)}** |", "",
-              "By exchange (primary): " + str(prim.exchange.value_counts().to_dict()), "",
+              "By exchange (primary): " + str(prim.exchange.value_counts().to_dict()),
+              "By ISIN country (primary): " + str(prim.isin_country.value_counts().head(12).to_dict()), "",
               f"Required for n* at delta 0.25 and a 6 per cent reaction rate: about 2,500 primary events; "
               f"shortfall {max(0, 2500 - len(prim))}."]
     (OUT / "summary.md").write_text("\n".join(lines) + "\n")
