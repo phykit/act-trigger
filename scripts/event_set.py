@@ -134,3 +134,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+# rerun 2026-11-30T04:26Z after EU GLEIF completion
