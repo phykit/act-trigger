@@ -1,6 +1,7 @@
 # Project Moon-T (docs/drafts/moon_t_prereg_DRAFT.md; prereg/moon_t_prereg.md once frozen). This file is on main only
 # so that the workflow can be dispatched; run it with the branch that holds the script (resolver-probe until merged).
 # Modes:
+#   dbcost   - on the draft: Databento cost upper bound for the quoted-spread variant (no download)
 #   power    - on the draft: D and n* for delta 0.25 and 0.30 from control days only (no event return)
 #   selftest - synthetic sides and prices; asserts the pipeline's checks; writes nothing under data/ or results/
 #   nstar    - reference dispersion D and n* (rules 13 and 16) -> data/moon_t/nstar.json; reads no event return
@@ -13,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "selftest, power, nstar or run"
+        description: "selftest, power, dbcost, nstar or run"
         default: "selftest"
 
 concurrency:
@@ -47,7 +48,7 @@ jobs:
           if [ -n "$EODHD_API_KEY" ]; then echo "EODHD_API_KEY present"; else echo "EODHD_API_KEY missing"; exit 1; fi
           if [ -n "$DATABENTO_API_KEY" ]; then echo "DATABENTO_API_KEY present"; else echo "DATABENTO_API_KEY missing: the quoted-spread variant will be reported as not run"; fi
       - name: Moon-T ${{ inputs.mode }}
-        if: ${{ inputs.mode == 'power' || inputs.mode == 'nstar' || inputs.mode == 'run' }}
+        if: ${{ inputs.mode == 'power' || inputs.mode == 'dbcost' || inputs.mode == 'nstar' || inputs.mode == 'run' }}
         run: |
           set -o pipefail
           mkdir -p data/moon_t/logs
@@ -55,5 +56,5 @@ jobs:
       - name: Commit outputs
         if: ${{ always() && inputs.mode != 'selftest' }}
         run: |
-          git add results/moon_t_* data/moon_t/nstar.json data/moon_t/power.json data/moon_t/benchmark_coverage.json data/moon_t/quotes.json data/moon_t/eodhd_earnings.json data/moon_t/logs/ 2>/dev/null || true
+          git add results/moon_t_* data/moon_t/nstar.json data/moon_t/power.json data/moon_t/databento_estimate.json data/moon_t/benchmark_coverage.json data/moon_t/quotes.json data/moon_t/eodhd_earnings.json data/moon_t/logs/ 2>/dev/null || true
           bash scripts/ci/commit_push.sh "Moon-T ${{ inputs.mode }} $(date -u +%F) [skip ci]"
