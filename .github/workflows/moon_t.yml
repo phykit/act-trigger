@@ -1,0 +1,59 @@
+# Project Moon-T (docs/drafts/moon_t_prereg_DRAFT.md; prereg/moon_t_prereg.md once frozen). This file is on main only
+# so that the workflow can be dispatched; run it with the branch that holds the script (resolver-probe until merged).
+# Modes:
+#   power    - on the draft: D and n* for delta 0.25 and 0.30 from control days only (no event return)
+#   selftest - synthetic sides and prices; asserts the pipeline's checks; writes nothing under data/ or results/
+#   nstar    - reference dispersion D and n* (rules 13 and 16) -> data/moon_t/nstar.json; reads no event return
+#   run      - events, costs, statistics and variants -> results/moon_t_result_<date>.md (once only)
+# nstar and run refuse to start unless prereg/moon_t_prereg.md and data/moon_t/sides.csv exist; run also needs a
+# nstar.json written against the same specification hash. EODHD price caches are not committed.
+name: moon_t
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "selftest, power, nstar or run"
+        default: "selftest"
+
+concurrency:
+  group: moon_t
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      EODHD_API_KEY: ${{ secrets.EODHD_API_KEY }}
+      DATABENTO_API_KEY: ${{ secrets.DATABENTO_API_KEY }}
+      DATABENTO_MAX_USD: "20"
+      SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q pandas numpy scipy requests databento
+      - name: Self-test
+        if: ${{ inputs.mode == 'selftest' }}
+        run: RULINGS_SELFTEST=1 RULINGS_SCRATCH="$RUNNER_TEMP/moon_t" python scripts/moon_t.py
+      - name: Keys present
+        if: ${{ inputs.mode != 'selftest' }}
+        run: |
+          if [ -n "$EODHD_API_KEY" ]; then echo "EODHD_API_KEY present"; else echo "EODHD_API_KEY missing"; exit 1; fi
+          if [ -n "$DATABENTO_API_KEY" ]; then echo "DATABENTO_API_KEY present"; else echo "DATABENTO_API_KEY missing: the quoted-spread variant will be reported as not run"; fi
+      - name: Moon-T ${{ inputs.mode }}
+        if: ${{ inputs.mode == 'power' || inputs.mode == 'nstar' || inputs.mode == 'run' }}
+        run: |
+          set -o pipefail
+          mkdir -p data/moon_t/logs
+          python scripts/moon_t.py ${{ inputs.mode }} 2>&1 | tee data/moon_t/logs/${{ inputs.mode }}.log
+      - name: Commit outputs
+        if: ${{ always() && inputs.mode != 'selftest' }}
+        run: |
+          git add results/moon_t_* data/moon_t/nstar.json data/moon_t/power.json data/moon_t/benchmark_coverage.json data/moon_t/quotes.json data/moon_t/eodhd_earnings.json data/moon_t/logs/ 2>/dev/null || true
+          bash scripts/ci/commit_push.sh "Moon-T ${{ inputs.mode }} $(date -u +%F) [skip ci]"
