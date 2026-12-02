@@ -1,13 +1,13 @@
 # Tier A probe: Federal Circuit certificates of interest (counts only, no prices)
 
-Run 2026-12-01 06:54 UTC. CourtListener calls 44; responses by status {200: 25}. Stopped at the time limit; rerun to continue from the cache.
+Run 2026-12-02 04:47 UTC. CourtListener calls 81; responses by status {200: 50}. Stopped at the time limit; rerun to continue from the cache.
 
 | Measure | Count |
 | --- | --- |
 | Federal Circuit rulings with a company side | 1804 |
-| Queried | 251 |
-| With at least one certificate-type document in RECAP | 98 |
-| With at least one available as text | 14 |
+| Queried | 302 |
+| With at least one certificate-type document in RECAP | 128 |
+| With at least one available as text | 19 |
 | Results discarded for docket mismatch | 0 |
 | Sample documents read | 0 |
 | Sample: parent section found | 0 |
