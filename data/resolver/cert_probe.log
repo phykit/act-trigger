@@ -2,48 +2,30 @@ cert probe: 1804 Federal Circuit rulings with a company side
 cert probe: 100 of 1804 rulings; calls 0; {}
 cert probe: 200 of 1804 rulings; calls 0; {}
 cert probe: 300 of 1804 rulings; calls 0; {}
-CourtListener 429; waiting 42s
-CourtListener 429; waiting 34s
-CourtListener 429; waiting 22s
-CourtListener 429; waiting 3s
-CourtListener 429; waiting 2s
-CourtListener 429; waiting 5s
-CourtListener 429; waiting 4s
-CourtListener 429; waiting 24s
-CourtListener 429; waiting 3s
-CourtListener 429; waiting 23s
-CourtListener 429; waiting 18s
-CourtListener 429; waiting 6s
-CourtListener 429; waiting 4s
+CourtListener 429; waiting 36s
+CourtListener 429; waiting 52s
 CourtListener 429; waiting 1s
-CourtListener 429; waiting 22s
-CourtListener 429; waiting 19s
-CourtListener 429; waiting 6s
+CourtListener 429; waiting 43s
 CourtListener 429; waiting 4s
-CourtListener 429; waiting 1s
-CourtListener 429; waiting 20s
-CourtListener 429; waiting 18s
-CourtListener 429; waiting 6s
-CourtListener 429; waiting 4s
+CourtListener 429; waiting 38s
 CourtListener 429; waiting 2s
-CourtListener 429; waiting 21s
-CourtListener 429; waiting 19s
-CourtListener 429; waiting 4s
-CourtListener 429; waiting 9s
-CourtListener 429; Retry-After 2974s: stopping cleanly, cache kept for the next run
-CourtListener 429; Retry-After 2973s: stopping cleanly, cache kept for the next run
+CourtListener 429; waiting 3s
+CourtListener 429; waiting 36s
+CourtListener 429; waiting 2s
+CourtListener 429; Retry-After 78066s: stopping cleanly, cache kept for the next run
+CourtListener 429; Retry-After 78064s: stopping cleanly, cache kept for the next run
 /home/runner/work/act-trigger/act-trigger/scripts/cert_probe.py:206: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   f"Run {dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC. CourtListener calls {cl.calls}; responses by status {dict(cl.status)}."
 # Tier A probe: Federal Circuit certificates of interest (counts only, no prices)
 
-Run 2026-12-02 05:53 UTC. CourtListener calls 80; responses by status {200: 50}. Stopped at the time limit; rerun to continue from the cache.
+Run 2026-12-02 06:56 UTC. CourtListener calls 37; responses by status {200: 25}. Stopped at the time limit; rerun to continue from the cache.
 
 | Measure | Count |
 | --- | --- |
 | Federal Circuit rulings with a company side | 1804 |
-| Queried | 355 |
-| With at least one certificate-type document in RECAP | 174 |
-| With at least one available as text | 30 |
+| Queried | 385 |
+| With at least one certificate-type document in RECAP | 195 |
+| With at least one available as text | 33 |
 | Results discarded for docket mismatch | 0 |
 | Sample documents read | 0 |
 | Sample: parent section found | 0 |
