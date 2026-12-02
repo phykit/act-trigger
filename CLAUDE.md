@@ -28,18 +28,16 @@ When a workflow starts using a new key, add a row here in the same commit.
 | `GOVINFO_API_KEY` | GovInfo (api.data.gov) | Federal Circuit opinions and parties | govinfo_cafc, govinfo_parties, govinfo_probe, opinion_sources, legora_bundle, water_coder (main) |
 | `SEC_CONTACT` | SEC EDGAR (User-Agent contact, not a key) | Company tickers, Exhibit 21 | air, appeals, disclosure, metal, tide, legora_bundle, water_coder (main) |
 | `ANTHROPIC_API_KEY` | Anthropic API | Water coder 3 (AI stakes coding) | water_coder (main) |
-| `EODHD_API_KEY` | EOD Historical Data, EOD All World (monthly plan) | Prices, active and delisted security master | moon_t (ci/moon-t-dispatch); security_master, listing_dates, moon_t_prep, parents_extra, tier_c, tier_c_retry, eu_probe, itc_probe (resolver-probe) |
-| `DATABENTO_API` | Databento | Quoted-spread cost variant for Moon-T | **none: see mismatch below** |
+| `EODHD_API_KEY` | EOD Historical Data, EOD All World (monthly plan) | Prices, active and delisted security master | moon_t (main); security_master, listing_dates, moon_t_prep, parents_extra, tier_c, tier_c_retry, eu_probe, ie_probe, itc_probe, ptab_probe (resolver-probe) |
+| `DATABENTO_API_KEY` | Databento | Quoted-spread cost variant for Moon-T (reported variant only) | moon_t (main); moon_t_prep (resolver-probe) |
 | `OPENFIGI_API_KEY` | OpenFIGI | Identifier mapping for parent matching | parents_extra (resolver-probe) |
 | `COMPANIES_HOUSE_API_KEY` | UK Companies House | PSC register for UK parent matching | not yet read by any workflow |
 | `AWS_DEPLOY_ROLE_ARN` | AWS (account pyskyt, eu-west-2) | GitHub OIDC role `gha-court-monitor-deploy` | monitor_deploy (main) |
 | `ALERT_EMAIL` | AWS SNS | Address for court-monitor alerts | monitor_deploy (main) |
 | `USPTO_ODP_API_KEY` | USPTO Open Data Portal | PTAB data for Tide | tide (main); **not yet stored** (Tide is parked behind this key) |
 
-**Open mismatch (29 Nov 2026).** The stored secret is `DATABENTO_API`, but `moon_t.yml` on
-`ci/moon-t-dispatch` and `resolver-probe` reads `secrets.DATABENTO_API_KEY`, which does not exist
-and resolves to an empty string. Fix one side before Moon-T runs: rename the secret to
-`DATABENTO_API_KEY` (preferred, matching the other `_API_KEY` names), or change the workflow.
+Databento: the secret was renamed from `DATABENTO_API` to `DATABENTO_API_KEY` on 2 Dec 2026 to match
+the workflows; the old name no longer exists.
 
 ## Keys held outside GitHub
 
