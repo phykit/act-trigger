@@ -1,7 +1,7 @@
 """Moon-T rule 2: PTAB final written decisions, parties resolved to a listed parent (names and dates only; no price).
 
-Input: data/tide/ptab_decisions.csv (trial, kind, date, side, name), written by the Tide ODP fetch once the USPTO key
-is in place (`tide` workflow, mode fetch). Only kind "fwd" (final written decisions) is used.
+Input: data/tide/ptab_decisions.csv (trial, kind, date, side, name), written by scripts/ptab_unified_convert.py from
+the operator's Unified Patents portal export (the USPTO ODP key could not be obtained; source amended 2 Dec 2026). Only kind "fwd" (final written decisions) is used.
 
 Per party and decision date, in rule 4 order:
   - the party is itself a listed issuer (EDGAR name match): read by Tide v1, so its events are calibration events
@@ -10,7 +10,7 @@ Per party and decision date, in rule 4 order:
     party (appeals_common.ex21_parent_pit, as Earth v2 item 6);
   - B2, GLEIF: the party's ultimate (else direct) parent, listed by EDGAR name match, relationship started on or before
     the decision date (resolver.gleif_entity / gleif_parent, the appellate point-in-time rule).
-Tier A (PTAB mandatory notices) needs the notices themselves and is not built here.
+Tier A (PTAB mandatory notices) is not available from the export and is not built (rule 4, limitation).
 
 Output: data/moon_t/ptab_sides.csv in the sides.csv schema (scripts/moon_t_sides.py appends it) and
 data/moon_t/ptab_summary.md. RULINGS_SELFTEST=1 runs on synthetic decisions with the helpers' own stubs.
@@ -93,7 +93,7 @@ def synthetic() -> pd.DataFrame:
 
 def main() -> None:
     if not SELFTEST and not PTAB.exists():
-        sys.exit("data/tide/ptab_decisions.csv is absent: run the tide workflow in fetch mode once the USPTO key is set")
+        sys.exit("data/tide/ptab_decisions.csv is absent: convert the Unified Patents export with scripts/ptab_unified_convert.py")
     dec = synthetic() if SELFTEST else pd.read_csv(PTAB, dtype=str, keep_default_na=False)
     tick = edgar_tickers()
     g = Gleif(OUT / "gleif_selftest.json" if SELFTEST else ROOT / "data" / "resolver" / "gleif_cache.json")

@@ -9,3 +9,5 @@ data/resolver/parents_extra_cache.json
 data/itc/investigations.json
 data/itc/eodhd_*.csv
 data/itc/span_cache.json
+# Unified Patents raw export (licence not checked for redistribution); only the converted file is committed
+data/tide/raw/

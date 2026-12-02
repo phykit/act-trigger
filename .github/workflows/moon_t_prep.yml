@@ -1,7 +1,8 @@
 # Moon-T preparation on the draft (no event return is read):
 #   1. scripts/moon_t_sides.py  - EODHD symbol lists (names only), benchmark code check, eligible sides and counts
 #   2. scripts/moon_t.py power  - D on the eligible companies' control days, n* for delta 0.25 and 0.30
-# Runs on push to resolver-probe when either script or this file changes, or by hand. EODHD price caches are not
+# Runs on push to resolver-probe when a listed script, the converted PTAB file (data/tide/ptab_decisions.csv, from the
+# Unified Patents export by scripts/ptab_unified_convert.py) or this file changes, or by hand. EODHD price caches are not
 # committed; summaries, sides and symbol lists are.
 name: moon-t-prep
 
@@ -14,6 +15,8 @@ on:
       - "scripts/itc_gleif_dates.py"
       - "scripts/moon_t_freeze.py"
       - "scripts/moon_t_ptab.py"
+      - "scripts/ptab_unified_convert.py"
+      - "data/tide/ptab_decisions.csv"
       - "scripts/moon_t.py"
       - ".github/workflows/moon_t_prep.yml"
 
@@ -43,19 +46,21 @@ jobs:
         run: |
           if [ -n "$EODHD_API_KEY" ]; then echo "EODHD_API_KEY present"; else echo "EODHD_API_KEY missing"; exit 1; fi
       - name: Self-test
-        run: RULINGS_SELFTEST=1 RULINGS_SCRATCH="$RUNNER_TEMP/moon_t" python scripts/moon_t.py
+        run: |
+          RULINGS_SELFTEST=1 RULINGS_SCRATCH="$RUNNER_TEMP/moon_t" python scripts/moon_t.py
+          RULINGS_SELFTEST=1 python scripts/ptab_unified_convert.py
       - name: ITC GLEIF start dates (names and dates only)
         run: |
           set -o pipefail
           mkdir -p data/moon_t/logs
           python scripts/itc_gleif_dates.py 2>&1 | tee data/moon_t/logs/itc_gleif_dates.log
-      - name: PTAB parties (rule 2; once the Tide ODP fetch has written data/tide/ptab_decisions.csv)
+      - name: PTAB parties (rule 2; once the Unified Patents export has been converted to data/tide/ptab_decisions.csv)
         run: |
           set -o pipefail
           if [ -f data/tide/ptab_decisions.csv ]; then
             python scripts/moon_t_ptab.py 2>&1 | tee data/moon_t/logs/ptab.log
           else
-            echo "data/tide/ptab_decisions.csv absent: PTAB not added (USPTO key pending)"
+            echo "data/tide/ptab_decisions.csv absent: PTAB not added (Unified Patents export pending)"
           fi
       - name: Eligible sides and benchmark codes
         run: |
