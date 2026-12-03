@@ -1,7 +1,9 @@
 # Project Tide (prereg/tide_prereg.md). Modes:
 #   probe - one page of each ODP PTAB endpoint, field structure only (data/tide/odp_probe.md); no prices
 #   fetch - every ODP decision and proceeding, OCR text dropped (data/tide/odp_*.json.gz); no prices
-#   run   - events, costs and statistics (scripts/tide.py); the PTAB arms run only once data/tide/ptab_decisions.csv exists
+#   selftest - synthetic data only: Tide v1, the ODP download converter and Tide v2; writes nothing to the repository
+#   run   - events, costs and statistics (scripts/tide.py); the PTAB arms run only once data/tide/ptab_decisions.csv exists;
+#           Tide v2 (scripts/tide_v2.py) runs in the same job once prereg/tide_v2_prereg.md exists (joint rule)
 # The ODP key is the Actions secret USPTO_ODP_API_KEY, sent only as the X-API-KEY header; it is never printed.
 name: tide
 
@@ -9,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "probe, fetch or run"
+        description: "probe, fetch, selftest or run"
         default: "probe"
 
 concurrency:
@@ -26,6 +28,7 @@ jobs:
     env:
       USPTO_ODP_API_KEY: ${{ secrets.USPTO_ODP_API_KEY }}
       SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+      EODHD_API_KEY: ${{ secrets.EODHD_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -44,14 +47,24 @@ jobs:
           set -o pipefail
           mkdir -p data/tide/logs
           python scripts/tide_ptab_fetch.py 2>&1 | tee data/tide/logs/fetch.log
+      - name: Self-tests
+        if: ${{ inputs.mode == 'selftest' }}
+        run: |
+          set -o pipefail
+          RULINGS_SELFTEST=1 RULINGS_SCRATCH="$RUNNER_TEMP/t" python scripts/tide_odp_convert.py
+          RULINGS_SELFTEST=1 RULINGS_SCRATCH="$RUNNER_TEMP/t" python scripts/tide_v2.py
       - name: Project Tide
         if: ${{ inputs.mode == 'run' }}
         run: |
           set -o pipefail
           mkdir -p data/tide/logs
           python scripts/tide.py 2>&1 | tee data/tide/logs/tide.log
+          if [ -f prereg/tide_v2_prereg.md ]; then python scripts/tide_v2.py 2>&1 | tee data/tide/logs/tide_v2.log; fi
       - name: Commit outputs
-        if: always()
+        if: ${{ always() && inputs.mode != 'selftest' }}
         run: |
-          git add results/ data/tide/ data/appeals/ohlc_*.csv.gz 2>/dev/null || true
+          # one path at a time: a single missing path would otherwise make git add stage nothing
+          for f in results/tide_* data/tide data/appeals/ohlc_*.csv.gz; do
+            [ -e "$f" ] && git add "$f" || true
+          done
           bash scripts/ci/commit_push.sh "Tide ${{ inputs.mode }} $(date -u +%F) [skip ci]"
