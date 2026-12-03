@@ -1,8 +1,12 @@
 {
-  "computed_utc": "2026-11-29T12:34:25+00:00",
-  "events_us_from_2018": 748,
-  "symbol_days": 2409,
-  "days": 913,
+  "computed_utc": "2026-12-03T00:55:43+00:00",
+  "events_us_from_2018": 752,
+  "symbol_days": 2421,
+  "days": 917,
   "cap_usd": 20.0,
-  "status": "not estimated: DATABENTO_API_KEY is not set"
+  "status": "estimated",
+  "upper_bound_usd": 0.0169,
+  "failed_days": 0,
+  "expected_usd_at_6pct_reaction": 0.001,
+  "note": "Upper bound prices every placed US event; the run downloads only reacting confirmatory events (Earth's reaction rate was about 6 per cent)."
 }

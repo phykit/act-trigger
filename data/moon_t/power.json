@@ -1,18 +1,18 @@
 {
-  "spec_sha256": "79e0c31007fe6ca1722a0e1874b88bbd69a97cb129b2c7d10e461517574bff51",
-  "computed_utc": "2026-11-29T12:34:09+00:00",
-  "delta": 0.25,
-  "control_days": 23676,
-  "D": 1.4686586990117665,
-  "events_placed": 1982,
+  "spec_sha256": "b289cff79272af929003d0ca4affbd2f67161979fac627ed4a36a28c8609cb5d",
+  "computed_utc": "2026-12-03T00:55:29+00:00",
+  "delta": 0.4,
+  "control_days": 21117,
+  "D": 1.4680664087722528,
+  "events_placed": 2000,
   "events_by_exchange": {
-    "US": 1479,
-    "LSE": 136,
-    "XETRA": 84,
-    "KO": 79,
+    "US": 1487,
+    "LSE": 131,
+    "KO": 91,
+    "XETRA": 86,
     "TW": 61,
     "SHE": 38,
-    "HK": 29,
+    "HK": 30,
     "PA": 27,
     "SHG": 21,
     "SW": 11,
@@ -20,178 +20,179 @@
     "KQ": 7
   },
   "events_by_forum": {
-    "eu": 786,
+    "eu": 803,
     "itc_id": 442,
-    "itc_fd": 370,
+    "itc_fd": 371,
     "cafc": 345,
     "scotus": 39
   },
   "benchmark_coverage": {
     "AS": {
       "fund": "IAEX.AS",
-      "fund_rows": 5373,
+      "fund_rows": 5376,
       "fund_first": "2005-11-23",
       "index": "AEX.INDX",
-      "index_rows": 6157,
+      "index_rows": 6160,
       "index_first": "2003-01-01"
     },
     "HK": {
       "fund": "2800.HK",
-      "fund_rows": 5894,
+      "fund_rows": 5897,
       "fund_first": "2003-01-02",
       "index": "HSI.INDX",
-      "index_rows": 5897,
+      "index_rows": 5900,
       "index_first": "2003-01-02"
     },
     "KO": {
       "fund": "069500.KO",
-      "fund_rows": 5780,
+      "fund_rows": 5783,
       "fund_first": "2003-06-24",
       "index": "KS200.INDX",
-      "index_rows": 5944,
+      "index_rows": 5947,
       "index_first": "2003-01-01"
     },
     "KQ": {
       "fund": "229200.KO",
-      "fund_rows": 2733,
+      "fund_rows": 2736,
       "fund_first": "2015-10-01",
       "index": "KQ11.INDX",
-      "index_rows": 5944,
+      "index_rows": 5947,
       "index_first": "2003-01-01"
     },
     "LSE": {
       "fund": "ISF.LSE",
-      "fund_rows": 6040,
+      "fund_rows": 6043,
       "fund_first": "2003-01-02",
       "index": "BUK100P.INDX",
-      "index_rows": 4121,
+      "index_rows": 4123,
       "index_first": "2010-09-17"
     },
     "PA": {
       "fund": "CAC.PA",
-      "fund_rows": 6120,
+      "fund_rows": 6123,
       "fund_first": "2003-01-02",
       "index": "FCHI.INDX",
-      "index_rows": 6136,
+      "index_rows": 6139,
       "index_first": "2003-01-01"
     },
     "SHE": {
       "fund": "159919.SHE",
-      "fund_rows": 3522,
+      "fund_rows": 3525,
       "fund_first": "2012-05-28",
       "index": "000300.SHG",
-      "index_rows": 4345,
+      "index_rows": 4348,
       "index_first": "2008-12-31"
     },
     "SHG": {
       "fund": "510300.SHG",
-      "fund_rows": 3524,
+      "fund_rows": 3527,
       "fund_first": "2012-05-28",
       "index": "000300.SHG",
-      "index_rows": 4345,
+      "index_rows": 4348,
       "index_first": "2008-12-31"
     },
     "SW": {
       "fund": "CSSMI.SW",
-      "fund_rows": 5972,
+      "fund_rows": 5975,
       "fund_first": "2003-01-03",
       "index": "SSMI.INDX",
-      "index_rows": 6008,
+      "index_rows": 6011,
       "index_first": "2003-01-03"
     },
     "TW": {
       "fund": "0050.TW",
-      "fund_rows": 5633,
+      "fund_rows": 5636,
       "fund_first": "2003-11-25",
       "index": "TWII.INDX",
-      "index_rows": 5940,
+      "index_rows": 5943,
       "index_first": "2003-01-01"
     },
     "US": {
       "fund": "SPY.US",
-      "fund_rows": 6015,
+      "fund_rows": 6018,
       "fund_first": "2003-01-02",
       "index": "GSPC.INDX",
-      "index_rows": 6015,
+      "index_rows": 6018,
       "index_first": "2003-01-02"
     },
     "XETRA": {
       "fund": "EXS1.XETRA",
-      "fund_rows": 6074,
+      "fund_rows": 6077,
       "fund_first": "2003-01-02",
       "index": "GDAXI.INDX",
-      "index_rows": 6077,
+      "index_rows": 6080,
       "index_first": "2003-01-02"
     }
   },
   "markets_without_benchmark": [],
   "notes": {
-    "no line with a session on day 0 and 260 prior sessions (rules 7 and 16a)": 325,
-    "home-market line used: KO": 91,
+    "no line with a session on day 0 and 260 prior sessions (rules 7 and 16a)": 331,
+    "home-market line used: KO": 107,
     "home-market line used: SHE": 50,
-    "home-market line used: LSE": 190,
+    "home-market line used: LSE": 184,
     "home-market line used: TW": 81,
     "home-market line used: SHG": 23,
-    "home-market line used: HK": 43,
+    "home-market line used: HK": 44,
     "home-market line used: KQ": 8,
-    "home-market line used: XETRA": 129,
+    "home-market line used: XETRA": 132,
     "home-market line used: AS": 10,
     "home-market line used: SW": 18,
     "home-market line used: PA": 35,
-    "rows merged into one event per (issuer, day 0)": 497,
-    "overlapping event (rule 8)": 40
+    "rows merged into one event per (issuer, day 0)": 518,
+    "overlapping event (rule 8)": 38
   },
+  "sec_earnings_failures": [],
   "nstar_by_delta": {
     "0.25": 214,
     "0.3": 149
   },
-  "control_day_reaction_rate": 0.04028318692480846,
+  "control_day_reaction_rate": 0.03543703494869962,
   "control_value_quantiles": {
-    "0.001": -7.691741115854466,
-    "0.01": -3.578336784243006,
-    "0.05": -2.0737213407260304,
-    "0.25": -0.7722677291579477,
-    "0.5": -0.05271091722356969,
-    "0.75": 0.7004693667019161,
-    "0.95": 2.0600583147509637,
-    "0.99": 3.6775948928064874,
-    "0.999": 8.150059417353281
+    "0.001": -7.661366507903519,
+    "0.01": -3.471398938526416,
+    "0.05": -2.030046944427071,
+    "0.25": -0.7628608619388987,
+    "0.5": -0.05347459068255761,
+    "0.75": 0.6900764217709582,
+    "0.95": 2.052259210214064,
+    "0.99": 3.733555839682085,
+    "0.999": 8.204808960072373
   },
   "control_sigma_quantiles": {
-    "0.001": 0.00410612213266143,
-    "0.01": 0.005475758507635357,
-    "0.05": 0.007041374144941708,
-    "0.25": 0.01054103670388053,
-    "0.5": 0.014625295386298556,
-    "0.75": 0.02120878714004015,
-    "0.95": 0.03811576237705546,
-    "0.99": 0.06166776204413537,
-    "0.999": 0.1134719219397709
+    "0.001": 0.004094293959696314,
+    "0.01": 0.005599007996270265,
+    "0.05": 0.007188775838055496,
+    "0.25": 0.01077551630967927,
+    "0.5": 0.014955495309100036,
+    "0.75": 0.021592762821011156,
+    "0.95": 0.03855810685656869,
+    "0.99": 0.06215225806498474,
+    "0.999": 0.11491863102062001
   },
-  "D_robust_MAD": 1.09260892414772,
+  "D_robust_MAD": 1.0775361192450263,
   "candidate_stale_price_screens": {
     "sigma >= 0.002 (now applied in rule 9; kept for comparison)": {
-      "control_days": 23676,
-      "lines": 672,
-      "D": 1.4686586990117665,
+      "control_days": 21117,
+      "lines": 677,
+      "D": 1.4680664087722528,
       "nstar_by_delta": {
         "0.25": 214,
         "0.3": 149
       }
     },
     "zero-return share < 0.2": {
-      "control_days": 23676,
-      "lines": 672,
-      "D": 1.4686586990117665,
+      "control_days": 21117,
+      "lines": 677,
+      "D": 1.4680664087722528,
       "nstar_by_delta": {
         "0.25": 214,
         "0.3": 149
       }
     },
     "both": {
-      "control_days": 23676,
-      "lines": 672,
-      "D": 1.4686586990117665,
+      "control_days": 21117,
+      "lines": 677,
+      "D": 1.4680664087722528,
       "nstar_by_delta": {
         "0.25": 214,
         "0.3": 149
@@ -312,13 +313,6 @@
       "value": -11.589985430757366
     },
     {
-      "line": "QCOM.US",
-      "date": "2017-10-30",
-      "sigma": 0.009027678201094432,
-      "zero_share": 0.016666666666666666,
-      "value": -11.350934452075505
-    },
-    {
       "line": "STJ.US",
       "date": "2016-04-20",
       "sigma": 0.01048265446454638,
@@ -373,6 +367,13 @@
       "sigma": 0.014632349609259512,
       "zero_share": 0.0,
       "value": -10.645304150083584
+    },
+    {
+      "line": "MCH.XETRA",
+      "date": "2016-11-17",
+      "sigma": 0.00984691593293982,
+      "zero_share": 0.0,
+      "value": -10.482495492829836
     }
   ],
   "earnings_lookup_failures": {},
