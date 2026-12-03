@@ -29,3 +29,14 @@ Both versions read the PTAB records under the Tide source amendment (`docs/draft
 ## Operator inputs still open before freezing
 
 - Tide v1 left three operator inputs blank (minimum net effect worth trading above the cost gate's floor, position sizing, a ratified pre-mortem). The pre-mortem is above; the other two are to be set here before Tide v2 is frozen.
+
+## Implementation choices to confirm before freezing (owner, 3 December 2026)
+
+`scripts/tide_v2.py` implements the three changes; its self-test (synthetic prices) gives SUPPORT with drift and KILL without, and uses the EODHD-delisted and Exhibit 21 paths. These choices are not settled by the text above and are to be confirmed or changed before the freeze:
+
+1. **Matching.** Earth v1's normaliser, exact match. An EDGAR listing is preferred when a name matches several; a name matching several EODHD codes, none in EDGAR, is excluded and counted.
+2. **Earnings screen for delisted companies.** A company found only in EODHD's lists has no SEC filer number in EDGAR's current list, so Tide v1's 8-K item 2.02 screen cannot be applied; such events are kept, flagged and counted in the report. (Alternative: look the filer number up in EDGAR's full company index, including former filers, before freezing.)
+3. **GLEIF links.** Tier B2 requires a relationship start date on or before day 0; an undated link is excluded (Moon-T kept such links for a sensitivity only).
+4. **Prices and costs.** EODHD adjusted closes for the stock and SPY, and the cost gate's Corwin and Schultz spread on EODHD highs and lows scaled to the adjusted close, as Moon-T.
+5. **Reused tickers.** EODHD may reuse a delisted company's code for a later listing; an event is kept only if the code's history covers 260 sessions before day 0 and ten after, which does not by itself rule out a reused code. Stated as a limitation.
+6. **Secondary bootstrap.** Clustered by decision date, 10,000 draws, Tide v1's seed 20261030.
