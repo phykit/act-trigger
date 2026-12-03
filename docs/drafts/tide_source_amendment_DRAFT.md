@@ -24,13 +24,27 @@ download up to 3,000 records at a time (operator, 3 December 2026).
 3. **Field mapping (to be completed before hashing, from the export's header row only).** The frozen rules need
    these fields; the column that supplies each is entered here.
 
-   | Frozen rule | Field needed | Export column |
-   |---|---|---|
-   | Arms 1 and 2 | Trial number and trial type (IPR, PGR, CBM) | to be entered |
-   | Counting rule 1 | The record's own decision-type field (final written decision; institution granted or denied) | to be entered |
-   | Counting rule 2 | Decision issue date | to be entered |
-   | Counting rule 3 | Patent owner name and the patent owner's real parties in interest | to be entered |
-   | Counting rule 3 | Petitioner name and the petitioner's real parties in interest | to be entered |
+   Expected columns, from the public ODP field list (the API's decision record, which the portal's download serves);
+   each is to be confirmed against the header before hashing:
+
+   | Frozen rule | Field needed | Expected ODP field | Confirmed column |
+   |---|---|---|---|
+   | Arms 1 and 2 | Trial number; trial type (IPR, PGR, CBM) | `trialNumber`; `trialTypeCode` | to be entered |
+   | Counting rule 1 | The record's own decision-type field | `decisionData.decisionTypeCategory` (not `trialOutcomeCategory`, which describes the trial, not the decision) | to be entered |
+   | Counting rule 2 | Decision issue date | `decisionData.decisionIssueDate` | to be entered |
+   | Counting rule 3, owner | Patent owner name and real parties in interest | `patentOwnerData.patentOwnerName`; `patentOwnerData.realPartyInInterestName` | to be entered |
+   | Counting rule 3, petitioner | Petitioner name and real parties in interest | `regularPetitionerData.realPartyInInterestName` | to be entered |
+
+   - **Petitioner name.** The ODP record has no separate petitioner-name field; the petitioner is identified by its
+     real-party-in-interest field. That was already true of the API source Tide v1 named, so reading the petitioner
+     side from that field is the frozen rule as the source allows, not a change; it is recorded here so it is not
+     mistaken for one.
+   - **Several names in one field.** A party field may hold several names. They are split on semicolons, vertical
+     bars and line breaks, never on commas (company names contain commas), before Earth v1's matching is applied.
+     Without this, the shared name normaliser would keep only the text before the first semicolon.
+   - **Decision-type values.** Which values of the decision-type field count as a final written decision and as an
+     institution decision is fixed in `KIND` in `scripts/tide_odp_convert.py` and stated here, from the header step's
+     list of distinct values, before hashing. Every other value is excluded and counted.
 
    - If every field is present, the amendment is procedural only and Tide v1 runs as frozen.
    - If the decision-type field is absent, Tide cannot run on this source: the decision type must not be inferred
@@ -40,8 +54,10 @@ download up to 3,000 records at a time (operator, 3 December 2026).
      rule 3 is restated to the named petitioner and patent owner only, and this is recorded as a substantive change and
      a limitation (fewer matched parties; a subsidiary litigating in its own name is lost in Tide v1 and found only
      through tiers B1 and B2 in Tide v2).
-4. **How the header is read.** The operator downloads one batch. A script prints the column names and nothing else;
-   no row values are printed or read until this amendment is hashed.
+4. **How the header is read.** The operator downloads one batch into `data/tide/raw/`. `scripts/tide_odp_convert.py --header` prints
+   the column names and the distinct values of the decision-type and trial-type fields, and nothing else: no dates, no
+   parties and no counts by date. No other row value is read until this amendment is hashed; the converter refuses to
+   run until `prereg/tide_source_amendment.md` exists.
 
 ## Multiple testing (rule 4)
 
