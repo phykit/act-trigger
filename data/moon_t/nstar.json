@@ -1,10 +1,10 @@
 {
   "spec_sha256": "b289cff79272af929003d0ca4affbd2f67161979fac627ed4a36a28c8609cb5d",
-  "computed_utc": "2026-12-03T00:29:27+00:00",
-  "delta": 0.25,
-  "control_days": 23695,
-  "D": 1.4683509012050082,
-  "nstar": 214,
+  "computed_utc": "2026-12-03T00:48:26+00:00",
+  "delta": 0.4,
+  "control_days": 20804,
+  "D": 1.472183841867213,
+  "nstar": 84,
   "events_placed": 1981,
   "events_by_exchange": {
     "US": 1478,
@@ -141,5 +141,6 @@
     "home-market line used: PA": 35,
     "rows merged into one event per (issuer, day 0)": 496,
     "overlapping event (rule 8)": 40
-  }
+  },
+  "sec_earnings_failures": []
 }
