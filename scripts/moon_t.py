@@ -69,7 +69,7 @@ HOLDOUT_START = dt.date(2023, 1, 1)               # rule 3
 REACT_Z, CALM, OVERLAP, HOLD = 2.0, 0.02, 6, 5    # rules 8 and 9, as Tide
 HISTORY, EST_WIN = 260, 250                       # rule 16a; market-model window for the 8a substitution test
 CTRL_SPAN, CTRL_GAP = 252, 10                     # rule 13, as Tide item 6
-DELTA = 0.25                                      # operator input 1
+DELTA = 0.40                                      # operator input 1 (frozen 3 Dec 2026)
 Z_A, Z_B = 1.645, 0.842                           # rule 16
 DRAWS, SEED = 10_000, 20261128                    # rule 14
 ALPHA_FIRST = 0.025                               # rule 15: Moon-T run before Tide
@@ -242,6 +242,7 @@ def eodhd_earnings(s: str) -> set[dt.date]:
 
 
 _edgar: dict[str, set] = {}
+SEC_FAIL: list[str] = []          # CIKs whose 8-K lookup failed: unscreened for earnings, reported
 
 
 def us_filer_earnings(cik: str) -> set[dt.date]:
@@ -251,9 +252,10 @@ def us_filer_earnings(cik: str) -> set[dt.date]:
             _edgar[cik] = {dt.date(2005, 1, 20) + dt.timedelta(days=int(x)) for x in np.arange(0, 7800, 91) + rng.integers(0, 5)}
         else:
             try:
-                _edgar[cik] = earnings_dates(cik)
+                _edgar[cik] = earnings_dates(f"{int(cik):010d}")  # EDGAR needs the 10-digit CIK
             except Exception as exc:  # noqa: BLE001
                 log(f"earnings dates failed for {cik}: {str(exc)[:80]}")
+                SEC_FAIL.append(str(cik))
                 _edgar[cik] = set()
     return _edgar[cik]
 
@@ -462,7 +464,7 @@ def stage_nstar(power: bool = False) -> None:  # noqa: C901
                delta=DELTA, control_days=int(len(v)), D=D, nstar=nstar, events_placed=int(len(ev)),
                events_by_exchange=ev["exchange"].value_counts().to_dict(),
                events_by_forum=ev["forum"].value_counts().to_dict(), benchmark_coverage=cover,
-               markets_without_benchmark=missing, notes=notes)
+               markets_without_benchmark=missing, notes=notes, sec_earnings_failures=sorted(set(SEC_FAIL)))
     if power:
         rec.pop("nstar")
         rec["nstar_by_delta"] = {str(d): (int(math.ceil(((Z_A + Z_B) * D / d) ** 2)) if np.isfinite(D) else None)
@@ -961,7 +963,7 @@ def selftest() -> None:
     t = pd.DataFrame(dict(forum=["x", "x"], ruling=["1", "1"], side=["p", "p"], name=["n", "n"], tier=["C", "B1"], issuer=["Q", "R"]))
     r, n = resolve_tiers(t)
     assert len(r) == 1 and r["issuer"].iloc[0] == "R" and list(n.values()) == [1], "rule 5: highest tier wins"
-    assert math.ceil(((Z_A + Z_B) * 1.0 / DELTA) ** 2) == 99, "rule 16 formula"
+    assert math.ceil(((Z_A + Z_B) * 1.0 / 0.25) ** 2) == 99, "rule 16 formula"
     cal = pd.bdate_range("2020-01-01", "2020-01-31")
     wed = dt.date(2020, 1, 8)
     assert cal[first_session(cal, "US", "scotus", wed)].date() == wed, "rule 8b: US line, same day"
