@@ -56,5 +56,8 @@ jobs:
       - name: Commit outputs
         if: ${{ always() && inputs.mode != 'selftest' }}
         run: |
-          git add results/moon_t_* data/moon_t/nstar.json data/moon_t/power.json data/moon_t/databento_estimate.json data/moon_t/benchmark_coverage.json data/moon_t/quotes.json data/moon_t/eodhd_earnings.json data/moon_t/logs/ 2>/dev/null || true
+          # one path at a time: a single missing path would otherwise make git add stage nothing
+          for f in results/moon_t_* data/moon_t/nstar.json data/moon_t/power.json data/moon_t/databento_estimate.json data/moon_t/benchmark_coverage.json data/moon_t/quotes.json data/moon_t/eodhd_earnings.json data/moon_t/logs; do
+            [ -e "$f" ] && git add "$f" || true
+          done
           bash scripts/ci/commit_push.sh "Moon-T ${{ inputs.mode }} $(date -u +%F) [skip ci]"
