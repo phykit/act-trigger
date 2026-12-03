@@ -15,3 +15,17 @@ Tide v2 is Tide v1 (`prereg/tide_prereg.md`, SHA-256 23a74a67...) with three cha
 - Tide v1's PTAB final-written-decision arm remains primary and is the row entered in the Holm family with Moon-T.
 - A trading claim from Tide needs SUPPORT under v1 and under v2. SUPPORT under v1 alone is reported as "Support, not robust to survivorship" and is not paper-traded.
 - Both versions are run once, on the same fetch of PTAB decisions, after both specifications are frozen.
+
+## Source (3 December 2026)
+
+Both versions read the PTAB records under the Tide source amendment (`docs/drafts/tide_source_amendment_DRAFT.md`, to be hashed as `prereg/tide_source_amendment.md` before any PTAB record is read).
+
+## Pre-mortem (operator, 3 December 2026)
+
+1. **Costs are the binding risk.** Moon-T (run of 3 December 2026, `results/moon_t_result_2026-12-03.md`) found positive drift before costs (mean SG +0.355, bootstrap p 0.011, 76 events) and none after: the median Corwin and Schultz round trip of 1.94% consumed all of it (mean SN -0.054, p 0.640). Tide uses the same cost gate. If Tide fails, the likeliest reason is that the continuation is real but smaller than the round trip; a SUPPORT (GROSS ONLY) outcome is to be read that way and is not a Support.
+2. **Corwin and Schultz may overstate the cost.** On 13 Moon-T events with Databento quotes the quoted median round trip was 0.20% against Corwin and Schultz's estimate on the same events. That comparison is a reported variant on 13 events, decides nothing here, and does not change Tide's cost rule; quoted-spread costs can only be tested under a fresh pre-registration (operator, 3 December 2026: on the intake list).
+3. **Anticipation.** Final written decisions are often foreseeable from institution and the oral hearing (Tide v1 limitation 4), so day-0 reactions may be rarer and smaller than in Earth.
+
+## Operator inputs still open before freezing
+
+- Tide v1 left three operator inputs blank (minimum net effect worth trading above the cost gate's floor, position sizing, a ratified pre-mortem). The pre-mortem is above; the other two are to be set here before Tide v2 is frozen.
