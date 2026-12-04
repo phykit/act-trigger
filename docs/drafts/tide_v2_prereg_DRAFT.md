@@ -7,7 +7,7 @@ Status: draft of 28 November 2026 for operator review. It must be frozen before 
 Tide v2 is Tide v1 (`prereg/tide_prereg.md`, SHA-256 23a74a67...) with three changes and no others. Every rule not mentioned here is Tide v1's rule, word for word.
 
 1. **Security master and prices (replaces Tide v1 item 6 and limitation 1).** Parties are matched against EDGAR's current company list plus EODHD's active and delisted US lists, on normalised name and listing dates; daily prices come from EODHD. A delisted company is kept if its price history covers 260 trading days before day 0 and ten after.
-2. **Parties (adds to Tide v1 item 3).** A side whose named party is not itself listed is resolved to its listed parent by the resolver's tiers A, B1 and B2 as defined in the Moon-T draft (court disclosure, Exhibit 21, GLEIF with a relationship in force on day 0). Tier C (AI) is not used in Tide v2.
+2. **Parties (adds to Tide v1 item 3).** A side whose named party is not itself listed is resolved to its listed parent by tiers B1 and B2 as defined in the Moon-T specification (a 10-K Exhibit 21 filed in the three years to day 0 that names the party; a GLEIF parent relationship in force on day 0), in that order. Tier A (court disclosure) has no PTAB source other than the real parties in interest, which Tide v1's counting rule 3 already reads, so it adds nothing here. Tier C (AI) is not used in Tide v2.
 3. **Secondary statistics (adds).** The volatility-scaled net return SN (Moon-T rule 12), the date-clustered bootstrap and the Kolari and Pynnonen test are reported beside Tide v1's statistics. They do not decide Tide v2.
 
 ## Joint decision rule (binds Tide v1 and v2)
@@ -15,6 +15,10 @@ Tide v2 is Tide v1 (`prereg/tide_prereg.md`, SHA-256 23a74a67...) with three cha
 - Tide v1's PTAB final-written-decision arm remains primary and is the row entered in the Holm family with Moon-T.
 - A trading claim from Tide needs SUPPORT under v1 and under v2. SUPPORT under v1 alone is reported as "Support, not robust to survivorship" and is not paper-traded.
 - Both versions are run once, on the same fetch of PTAB decisions, after both specifications are frozen.
+
+## Multiple testing (programme rules 4 and 4.6)
+
+Tide adds one row to the programme's Benjamini and Hochberg family when it reports: Tide v1's final-written-decision arm, decided jointly with v2 under the rule above, so m moves from 113 to 114. The institution arm (secondary) and the Earth arm (companion) add no rows. Under Moon-T rule 15 Tide is tested at 0.05, Moon-T having not been supported. Rule 4.6 (attainability): the decision uses a bootstrap of 10,000 draws on at least 100 reacting events, so the smallest attainable p is below 0.001 and the test can reach 0.05.
 
 ## Source (3 December 2026)
 

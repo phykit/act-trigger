@@ -53,6 +53,8 @@ jobs:
           set -o pipefail
           RULINGS_SELFTEST=1 RULINGS_SCRATCH="$RUNNER_TEMP/t" python scripts/tide_odp_convert.py
           RULINGS_SELFTEST=1 RULINGS_SCRATCH="$RUNNER_TEMP/t" python scripts/tide_v2.py
+          RULINGS_SELFTEST=1 python scripts/tide_freeze.py
+          python scripts/tide_freeze.py --check || true
       - name: Project Tide
         if: ${{ inputs.mode == 'run' }}
         run: |
