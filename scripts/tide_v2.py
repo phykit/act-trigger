@@ -32,7 +32,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from appeals_common import (ROOT, SELFTEST, bootstrap_mean_p, edgar_tickers, ex21_parent_pit, log,  # noqa: E402
-                            near_earnings, normalise, rolling_ar)
+                            near_earnings, normalise, rolling_ar, sec_get)
 import cost_gate  # noqa: E402
 import moon_t as mt  # noqa: E402  (EODHD prices, SEC 8-K screen, cluster bootstrap, Kolari and Pynnonen)
 from resolver import Gleif, gleif_entity, gleif_parent  # noqa: E402
@@ -88,6 +88,37 @@ def direct(name: str, master: dict) -> tuple[dict | None, str]:
     return None, "ambiguous"
 
 
+# EDGAR's full company index (all filers, former ones included), to give delisted companies found only in EODHD's lists
+# an SEC filer number so Tide v1's 8-K screen applies to them (operator decision, 4 December 2026).
+CIK_INDEX = (SCRATCH if SELFTEST else ROOT / "data" / "tide") / "edgar_cik_lookup.csv.gz"
+_cik_index: dict[str, set[str]] | None = None
+
+
+def former_filer_cik(name: str) -> str:
+    """The CIK whose EDGAR entity name normalises to the same key as `name`; "" if none or several."""
+    global _cik_index
+    if _cik_index is None:
+        if SELFTEST:
+            df = pd.DataFrame({"name": [f"GONE CORP {i}" for i in range(3)], "cik": [f"{900000 + i:010d}" for i in range(3)]})
+        elif CIK_INDEX.exists():
+            df = pd.read_csv(CIK_INDEX, dtype=str, keep_default_na=False)
+        else:
+            raw = sec_get("https://www.sec.gov/Archives/edgar/cik-lookup-data.txt", timeout=300).text
+            recs = []
+            for line in raw.splitlines():           # "NAME:CIK:" per line; names can contain colons
+                parts = line.rstrip().rstrip(":").rsplit(":", 1)
+                if len(parts) == 2 and parts[1].isdigit():
+                    recs.append((parts[0], f"{int(parts[1]):010d}"))
+            df = pd.DataFrame(recs, columns=["name", "cik"])
+            CIK_INDEX.parent.mkdir(parents=True, exist_ok=True)
+            df.to_csv(CIK_INDEX, index=False, compression="gzip")
+        _cik_index = {}
+        for n, c in zip(df["name"], df["cik"]):
+            _cik_index.setdefault(normalise(n), set()).add(c)
+    hits = _cik_index.get(normalise(name), set())
+    return next(iter(hits)) if len(hits) == 1 else ""
+
+
 # ----------------------------------------------------------------------------- change 2: parents (B1, B2)
 
 def resolve_parties(dec: pd.DataFrame, master: dict) -> tuple[pd.DataFrame, dict]:
@@ -103,7 +134,12 @@ def resolve_parties(dec: pd.DataFrame, master: dict) -> tuple[pd.DataFrame, dict
     for r in dec.itertuples(index=False):
         hit, how = direct(str(r.name), master)
         if hit:
-            rows.append(dict(r._asdict(), ticker=hit["code"], cik=hit["cik"], tier=f"direct ({how})"))
+            cik = hit["cik"]
+            if not cik:
+                cik = former_filer_cik(str(r.name))
+                bump("EODHD-only company: filer number found in EDGAR's full index" if cik
+                     else "EODHD-only company: no unique filer number in EDGAR's full index (unscreened, flagged)")
+            rows.append(dict(r._asdict(), ticker=hit["code"], cik=cik, tier=f"direct ({how})"))
             bump(f"direct, {how}")
             continue
         if how == "ambiguous":
@@ -337,6 +373,7 @@ def selftest(drift: float = 0.006) -> str:
     txt = report(pd.DataFrame(rows)).read_text()
     assert "direct, delisted" in txt, "delisted names matched through EODHD"
     assert "B1, Exhibit 21" in txt and "Tier: B1" in txt, "subsidiaries resolved through Exhibit 21"
+    assert "filer number found in EDGAR's full index" in txt and "no unique filer number" in txt, "former-filer lookup"
     return txt
 
 

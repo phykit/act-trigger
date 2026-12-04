@@ -26,16 +26,20 @@ Both versions read the PTAB records under the Tide source amendment (`docs/draft
 2. **Corwin and Schultz may overstate the cost.** On 13 Moon-T events with Databento quotes the quoted median round trip was 0.20% against Corwin and Schultz's estimate on the same events. That comparison is a reported variant on 13 events, decides nothing here, and does not change Tide's cost rule; quoted-spread costs can only be tested under a fresh pre-registration (operator, 3 December 2026: on the intake list).
 3. **Anticipation.** Final written decisions are often foreseeable from institution and the oral hearing (Tide v1 limitation 4), so day-0 reactions may be rarer and smaller than in Earth.
 
-## Operator inputs still open before freezing
+## Operator inputs (operator, 4 December 2026, before any PTAB record was read)
 
-- Tide v1 left three operator inputs blank (minimum net effect worth trading above the cost gate's floor, position sizing, a ratified pre-mortem). The pre-mortem is above; the other two are to be set here before Tide v2 is frozen.
+Tide v1 left these blank; they are set here and bind both versions under the joint rule. Neither changes either verdict.
 
-## Implementation choices to confirm before freezing (owner, 3 December 2026)
+1. **Minimum net effect worth trading: 0.50% per trade.** A joint Support goes to paper trading only if Tide v1's primary mean N per five-day trade is at least 0.50% after costs, in addition to Tide v1's holdout condition (holdout mean N above zero). A Support below 0.50% is reported as "Support, below the minimum net effect" and is not traded.
+2. **Sizing for the paper log:** inverse volatility, 5% of reference capital at the median stock's sigma, at most four concurrent events (as Moon-T).
+3. **Pre-mortem:** above (ratified 3 December 2026).
 
-`scripts/tide_v2.py` implements the three changes; its self-test (synthetic prices) gives SUPPORT with drift and KILL without, and uses the EODHD-delisted and Exhibit 21 paths. These choices are not settled by the text above and are to be confirmed or changed before the freeze:
+## Implementation choices (owner, 3 December 2026; confirmed by the operator, 4 December 2026)
+
+`scripts/tide_v2.py` implements the three changes; its self-test (synthetic prices) gives SUPPORT with drift and KILL without, and uses the EODHD-delisted and Exhibit 21 paths. These choices settle what the text above leaves open. Items 1 and 3 to 6 were confirmed as drafted; item 2 was changed by the operator:
 
 1. **Matching.** Earth v1's normaliser, exact match. An EDGAR listing is preferred when a name matches several; a name matching several EODHD codes, none in EDGAR, is excluded and counted.
-2. **Earnings screen for delisted companies.** A company found only in EODHD's lists has no SEC filer number in EDGAR's current list, so Tide v1's 8-K item 2.02 screen cannot be applied; such events are kept, flagged and counted in the report. (Alternative: look the filer number up in EDGAR's full company index, including former filers, before freezing.)
+2. **Earnings screen for delisted companies.** A company found only in EODHD's lists is given an SEC filer number from EDGAR's full company index (`cik-lookup-data.txt`, all filers including former ones), matched on Earth v1's normalised name and kept only if exactly one number matches; Tide v1's 8-K item 2.02 screen then applies. An event whose company still has no unique number is kept, unscreened, flagged and counted in the report.
 3. **GLEIF links.** Tier B2 requires a relationship start date on or before day 0; an undated link is excluded (Moon-T kept such links for a sensitivity only).
 4. **Prices and costs.** EODHD adjusted closes for the stock and SPY, and the cost gate's Corwin and Schultz spread on EODHD highs and lows scaled to the adjusted close, as Moon-T.
 5. **Reused tickers.** EODHD may reuse a delisted company's code for a later listing; an event is kept only if the code's history covers 260 sessions before day 0 and ten after, which does not by itself rule out a reused code. Stated as a limitation.
