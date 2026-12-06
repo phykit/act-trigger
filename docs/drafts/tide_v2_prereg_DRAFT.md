@@ -20,6 +20,8 @@ Tide v2 is Tide v1 (`prereg/tide_prereg.md`, SHA-256 23a74a67...) with three cha
 
 Tide adds one row to the programme's Benjamini and Hochberg family when it reports: Tide v1's final-written-decision arm, decided jointly with v2 under the rule above, so m moves from 113 to 114. The institution arm (secondary) and the Earth arm (companion) add no rows. Under Moon-T rule 15 Tide is tested at 0.05, Moon-T having not been supported. Rule 4.6 (attainability): the decision uses a bootstrap of 10,000 draws on at least 100 reacting events, so the smallest attainable p is below 0.001 and the test can reach 0.05.
 
+*Owner's statement under programme rule 4.2 (6 December 2026; answers governance section 7 vi)).* The Moon-T and Tide Holm family enters the programme family as two rows, one per primary hypothesis: Moon-T (row 113) and Tide (row 114). Moon-T takes a row although its registered outcome is UNSCORABLE, because its deciding statistic was computed on returns and reported (primary SN, bootstrap p 0.640; `results/moon_t_result_2026-12-03.md`). Rule 4.3 excludes only gate and census results, which are fixed before any return is read; leaving out a test whose returns were read would let it drop out of the family after the fact. Each row carries its own deciding p-value; rule 15's Holm step governs Tide's own verdict and is not replaced. This is the owner's statement; the governance file records it (rule 4.2), and until it does the file's m of 112 stands.
+
 ## Source (3 December 2026)
 
 Both versions read the PTAB records under the Tide source amendment (`docs/drafts/tide_source_amendment_DRAFT.md`, to be hashed as `prereg/tide_source_amendment.md` before any PTAB record is read).
