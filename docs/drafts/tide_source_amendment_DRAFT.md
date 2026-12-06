@@ -63,5 +63,5 @@ download up to 3,000 records at a time (operator, 3 December 2026).
 
 Tide adds **one** row to the BH family when it reports: Tide v1's PTAB final-written-decision arm, primary sample,
 decided jointly with Tide v2 under the v2 draft's joint rule (one hypothesis, not two). The institution arm (secondary)
-and the Earth arm (companion) add no rows. m moves from 113 (after Moon-T) to 114. Under Moon-T rule 15, Moon-T was not
+and the Earth arm (companion) add no rows. It is stated against the m recorded at the freeze: 113 after Moon-T's row (governance v1.55), so 114 unless another thread's row is entered first. Under Moon-T rule 15, Moon-T was not
 supported, so Tide is tested at 0.05.
