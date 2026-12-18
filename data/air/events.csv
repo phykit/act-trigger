@@ -1,3 +1,4 @@
 event_id,court,decision_date,docket,case_name,outcome,ticker,role,side,category,detected_utc,minute_captured_utc,daily_captured_utc,note
 FC-25-1458-VFC,cafc,2026-11-17,25-1458,"Cocona, Inc. v. Vf Outdoor, LLC",,VFC,parent,second-named,mechanical,2026-11-18T03:48:58Z,2026-11-18T03:48:59Z,2026-12-03T21:46:26Z,
 SC-25-459-PSKY,scotus,2026-12-09,25-459,Salazar v. Paramount Global,,PSKY,parent,respondent,b,2026-12-10T10:43:04Z,,,minute capture missed (more than seven days after decision)
+FC-24-2350-AMZN,cafc,2026-12-17,24-2350,"Kove Io, Inc. v. Amazon Web Services, Inc.",,AMZN,parent,second-named,mechanical,2026-12-18T01:40:26Z,2026-12-18T01:40:28Z,,
